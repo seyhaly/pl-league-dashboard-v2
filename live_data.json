@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T18:54:26Z",
+  "lastUpdated": "2026-11-30T01:11:03Z",
   "currentGw": 12,
   "eventStatuses": {
     "1": {
@@ -1639,7 +1639,7 @@
       "team_name": "Aston Villa",
       "team_id": 2,
       "event_points": 0,
-      "now_cost": "4.4",
+      "now_cost": "4.3",
       "code": 487992,
       "opponent": "IPS",
       "opponent_short": "IPS",
@@ -2247,7 +2247,7 @@
       "team_name": "Bournemouth",
       "team_id": 3,
       "event_points": 7,
-      "now_cost": "6.6",
+      "now_cost": "6.7",
       "code": 444102,
       "opponent": "FUL",
       "opponent_short": "FUL",
@@ -3297,7 +3297,7 @@
       "opponent": "NEW",
       "opponent_short": "NEW",
       "difficulty": 3,
-      "minutes": 33,
+      "minutes": 32,
       "match_status": "played",
       "status_label": "✓ Played"
     },
@@ -5268,7 +5268,7 @@
       "team_name": "Crystal Palace",
       "team_id": 8,
       "event_points": 0,
-      "now_cost": "4.3",
+      "now_cost": "4.2",
       "code": 108413,
       "opponent": "HUL",
       "opponent_short": "HUL",
@@ -6142,7 +6142,7 @@
       "team_name": "Everton",
       "team_id": 9,
       "event_points": 0,
-      "now_cost": "4.5",
+      "now_cost": "4.4",
       "code": 154043,
       "opponent": "LIV",
       "opponent_short": "LIV",
@@ -6598,7 +6598,7 @@
       "team_name": "Fulham",
       "team_id": 10,
       "event_points": 1,
-      "now_cost": "5.0",
+      "now_cost": "4.9",
       "code": 463210,
       "opponent": "BOU",
       "opponent_short": "BOU",
@@ -6863,7 +6863,7 @@
       "team": "HUL",
       "team_name": "Hull City",
       "team_id": 11,
-      "event_points": 1,
+      "event_points": 3,
       "now_cost": "4.2",
       "code": 146426,
       "opponent": "CRY",
@@ -7548,7 +7548,7 @@
       "team_name": "Ipswich Town",
       "team_id": 12,
       "event_points": 1,
-      "now_cost": "3.9",
+      "now_cost": "3.8",
       "code": 219924,
       "opponent": "AVL",
       "opponent_short": "AVL",
@@ -9334,7 +9334,7 @@
       "team_name": "Liverpool",
       "team_id": 14,
       "event_points": 1,
-      "now_cost": "6.5",
+      "now_cost": "6.4",
       "code": 551499,
       "opponent": "EVE",
       "opponent_short": "EVE",
@@ -9809,7 +9809,7 @@
       "team_name": "Man City",
       "team_id": 15,
       "event_points": 0,
-      "now_cost": "7.8",
+      "now_cost": "7.7",
       "code": 466052,
       "opponent": "ARS",
       "opponent_short": "ARS",
@@ -10493,7 +10493,7 @@
       "team_name": "Man Utd",
       "team_id": 16,
       "event_points": 1,
-      "now_cost": "7.8",
+      "now_cost": "7.7",
       "code": 446008,
       "opponent": "BRE",
       "opponent_short": "BRE",
@@ -10721,7 +10721,7 @@
       "team_name": "Man Utd",
       "team_id": 16,
       "event_points": 0,
-      "now_cost": "6.9",
+      "now_cost": "6.8",
       "code": 485711,
       "opponent": "BRE",
       "opponent_short": "BRE",
@@ -11994,7 +11994,7 @@
       "team_name": "Spurs",
       "team_id": 19,
       "event_points": 7,
-      "now_cost": "5.2",
+      "now_cost": "5.3",
       "code": 469142,
       "opponent": "SUN",
       "opponent_short": "SUN",
@@ -13210,7 +13210,7 @@
       "team_name": "Sunderland",
       "team_id": 20,
       "event_points": 1,
-      "now_cost": "5.0",
+      "now_cost": "4.9",
       "code": 536661,
       "opponent": "TOT",
       "opponent_short": "TOT",
@@ -13364,6 +13364,25 @@
       "event_points": 0,
       "now_cost": "4.5",
       "code": 171422,
+      "opponent": "TOT",
+      "opponent_short": "TOT",
+      "difficulty": 3,
+      "minutes": 0,
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
+    },
+    "675": {
+      "id": 675,
+      "web_name": "Proctor",
+      "first_name": "Tom",
+      "second_name": "Proctor",
+      "element_type": 3,
+      "team": "SUN",
+      "team_name": "Sunderland",
+      "team_id": 20,
+      "event_points": 0,
+      "now_cost": "4.5",
+      "code": 629583,
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
@@ -20910,7 +20929,7 @@
       "276": 0,
       "277": 0,
       "278": 0,
-      "279": 1,
+      "279": 3,
       "280": 0,
       "281": 0,
       "282": 0,
@@ -21305,7 +21324,8 @@
       "671": 0,
       "672": 0,
       "673": 0,
-      "674": 0
+      "674": 0,
+      "675": 0
     }
   },
   "fixtures": [
@@ -23314,7 +23334,7 @@
               "element": 567
             },
             {
-              "value": 29,
+              "value": 30,
               "element": 449
             },
             {
@@ -23330,7 +23350,7 @@
               "element": 445
             },
             {
-              "value": 22,
+              "value": 21,
               "element": 448
             },
             {
@@ -23342,7 +23362,7 @@
               "element": 454
             },
             {
-              "value": 10,
+              "value": 12,
               "element": 456
             },
             {
@@ -23376,24 +23396,28 @@
               "element": 129
             },
             {
-              "value": 16,
+              "value": 15,
               "element": 125
+            },
+            {
+              "value": 14,
+              "element": 127
+            },
+            {
+              "value": 13,
+              "element": 113
             },
             {
               "value": 13,
               "element": 639
             },
             {
-              "value": 10,
-              "element": 113
-            },
-            {
-              "value": 10,
-              "element": 127
+              "value": 9,
+              "element": 120
             },
             {
               "value": 9,
-              "element": 120
+              "element": 124
             },
             {
               "value": 8,
@@ -23402,10 +23426,6 @@
             {
               "value": 8,
               "element": 122
-            },
-            {
-              "value": 8,
-              "element": 124
             },
             {
               "value": 4,
@@ -23457,7 +23477,7 @@
               "element": 449
             },
             {
-              "value": 8,
+              "value": 9,
               "element": 448
             },
             {
@@ -23481,16 +23501,16 @@
               "element": 460
             },
             {
-              "value": 4,
+              "value": 3,
               "element": 464
             },
             {
               "value": 2,
-              "element": 593
+              "element": 465
             },
             {
-              "value": 1,
-              "element": 465
+              "value": 2,
+              "element": 593
             }
           ],
           "h": [
@@ -23499,12 +23519,16 @@
               "element": 639
             },
             {
-              "value": 9,
+              "value": 10,
               "element": 127
             },
             {
-              "value": 6,
+              "value": 7,
               "element": 124
+            },
+            {
+              "value": 5,
+              "element": 113
             },
             {
               "value": 4,
@@ -23513,10 +23537,6 @@
             {
               "value": 4,
               "element": 138
-            },
-            {
-              "value": 3,
-              "element": 113
             },
             {
               "value": 3,
@@ -23715,7 +23735,7 @@
               "element": 295
             },
             {
-              "value": 43,
+              "value": 40,
               "element": 290
             },
             {
@@ -23723,7 +23743,7 @@
               "element": 642
             },
             {
-              "value": 13,
+              "value": 16,
               "element": 576
             },
             {
@@ -23744,6 +23764,10 @@
             },
             {
               "value": 3,
+              "element": 586
+            },
+            {
+              "value": 3,
               "element": 617
             },
             {
@@ -23761,10 +23785,6 @@
             {
               "value": 2,
               "element": 279
-            },
-            {
-              "value": 1,
-              "element": 586
             },
             {
               "value": -3,
@@ -23789,19 +23809,19 @@
               "element": 644
             },
             {
-              "value": 16,
-              "element": 42
+              "value": 18,
+              "element": 214
             },
             {
-              "value": 15,
-              "element": 214
+              "value": 16,
+              "element": 42
             },
             {
               "value": 13,
               "element": 647
             },
             {
-              "value": 11,
+              "value": 12,
               "element": 207
             },
             {
@@ -23813,7 +23833,7 @@
               "element": 198
             },
             {
-              "value": 4,
+              "value": 5,
               "element": 202
             },
             {
@@ -23826,15 +23846,15 @@
             },
             {
               "value": 2,
-              "element": 204
-            },
-            {
-              "value": 2,
               "element": 595
             },
             {
               "value": -2,
               "element": 588
+            },
+            {
+              "value": -3,
+              "element": 153
             }
           ]
         },
@@ -23842,7 +23862,7 @@
           "identifier": "defensive_contribution",
           "a": [
             {
-              "value": 9,
+              "value": 10,
               "element": 279
             },
             {
@@ -23859,14 +23879,14 @@
             },
             {
               "value": 8,
-              "element": 638
-            },
-            {
-              "value": 6,
               "element": 290
             },
             {
-              "value": 6,
+              "value": 8,
+              "element": 638
+            },
+            {
+              "value": 5,
               "element": 295
             },
             {
@@ -23908,7 +23928,7 @@
               "element": 207
             },
             {
-              "value": 7,
+              "value": 6,
               "element": 204
             },
             {
@@ -24106,11 +24126,11 @@
             },
             {
               "value": 19,
-              "element": 566
+              "element": 70
             },
             {
               "value": 17,
-              "element": 70
+              "element": 566
             },
             {
               "value": 14,
@@ -24121,20 +24141,16 @@
               "element": 57
             },
             {
-              "value": 11,
-              "element": 75
-            },
-            {
               "value": 10,
               "element": 60
             },
             {
               "value": 9,
-              "element": 67
+              "element": 75
             },
             {
-              "value": 6,
-              "element": 61
+              "value": 8,
+              "element": 67
             },
             {
               "value": 6,
@@ -24143,6 +24159,10 @@
             {
               "value": 5,
               "element": 74
+            },
+            {
+              "value": 4,
+              "element": 61
             },
             {
               "value": 3,
@@ -24175,7 +24195,7 @@
               "element": 250
             },
             {
-              "value": 11,
+              "value": 13,
               "element": 580
             },
             {
@@ -24228,7 +24248,7 @@
           "identifier": "defensive_contribution",
           "a": [
             {
-              "value": 14,
+              "value": 15,
               "element": 60
             },
             {
@@ -24264,7 +24284,7 @@
               "element": 64
             },
             {
-              "value": 3,
+              "value": 2,
               "element": 70
             },
             {
@@ -24286,7 +24306,7 @@
           ],
           "h": [
             {
-              "value": 11,
+              "value": 12,
               "element": 256
             },
             {
@@ -24327,15 +24347,15 @@
             },
             {
               "value": 2,
-              "element": 266
-            },
-            {
-              "value": 2,
               "element": 271
             },
             {
               "value": 1,
               "element": 258
+            },
+            {
+              "value": 1,
+              "element": 266
             }
           ]
         }
@@ -24468,7 +24488,7 @@
               "element": 515
             },
             {
-              "value": 37,
+              "value": 39,
               "element": 502
             },
             {
@@ -24508,7 +24528,7 @@
               "element": 601
             },
             {
-              "value": 6,
+              "value": 4,
               "element": 526
             },
             {
@@ -24534,7 +24554,7 @@
               "element": 613
             },
             {
-              "value": 8,
+              "value": 9,
               "element": 539
             },
             {
@@ -24543,23 +24563,27 @@
             },
             {
               "value": 8,
-              "element": 553
-            },
-            {
-              "value": 7,
-              "element": 533
-            },
-            {
-              "value": 7,
               "element": 545
+            },
+            {
+              "value": 8,
+              "element": 553
             },
             {
               "value": 6,
               "element": 529
             },
             {
+              "value": 6,
+              "element": 533
+            },
+            {
               "value": 5,
               "element": 536
+            },
+            {
+              "value": 5,
+              "element": 549
             },
             {
               "value": 3,
@@ -24572,10 +24596,6 @@
             {
               "value": 3,
               "element": 646
-            },
-            {
-              "value": 2,
-              "element": 549
             },
             {
               "value": 2,
@@ -24600,11 +24620,11 @@
             },
             {
               "value": 9,
-              "element": 512
+              "element": 112
             },
             {
-              "value": 7,
-              "element": 112
+              "value": 8,
+              "element": 512
             },
             {
               "value": 7,
@@ -24627,6 +24647,10 @@
               "element": 502
             },
             {
+              "value": 3,
+              "element": 526
+            },
+            {
               "value": 2,
               "element": 515
             },
@@ -24637,10 +24661,6 @@
             {
               "value": 2,
               "element": 525
-            },
-            {
-              "value": 2,
-              "element": 526
             },
             {
               "value": 2,
@@ -24657,7 +24677,7 @@
           ],
           "h": [
             {
-              "value": 10,
+              "value": 11,
               "element": 539
             },
             {
@@ -24674,11 +24694,11 @@
             },
             {
               "value": 6,
-              "element": 545
+              "element": 533
             },
             {
               "value": 5,
-              "element": 533
+              "element": 545
             },
             {
               "value": 4,
@@ -24697,12 +24717,12 @@
               "element": 549
             },
             {
-              "value": 1,
-              "element": 550
+              "value": 2,
+              "element": 551
             },
             {
               "value": 1,
-              "element": 551
+              "element": 550
             }
           ]
         }
@@ -24877,12 +24897,12 @@
               "element": 616
             },
             {
-              "value": 27,
-              "element": 155
+              "value": 25,
+              "element": 237
             },
             {
               "value": 24,
-              "element": 237
+              "element": 155
             },
             {
               "value": 15,
@@ -24931,24 +24951,24 @@
               "element": 16
             },
             {
-              "value": 15,
-              "element": 14
-            },
-            {
-              "value": 15,
+              "value": 17,
               "element": 452
             },
             {
-              "value": 13,
-              "element": 5
+              "value": 15,
+              "element": 14
             },
             {
               "value": 13,
               "element": 17
             },
             {
-              "value": 10,
+              "value": 12,
               "element": 1
+            },
+            {
+              "value": 11,
+              "element": 5
             },
             {
               "value": 9,
@@ -24959,7 +24979,7 @@
               "element": 7
             },
             {
-              "value": 7,
+              "value": 8,
               "element": 31
             },
             {
@@ -24967,7 +24987,7 @@
               "element": 15
             },
             {
-              "value": 3,
+              "value": 4,
               "element": 4
             },
             {
@@ -24975,7 +24995,7 @@
               "element": 20
             },
             {
-              "value": -1,
+              "value": 1,
               "element": 9
             },
             {
@@ -25025,11 +25045,11 @@
             },
             {
               "value": 3,
-              "element": 389
+              "element": 237
             },
             {
-              "value": 2,
-              "element": 237
+              "value": 3,
+              "element": 389
             },
             {
               "value": 1,
@@ -25051,11 +25071,11 @@
             },
             {
               "value": 6,
-              "element": 31
+              "element": 4
             },
             {
-              "value": 4,
-              "element": 4
+              "value": 6,
+              "element": 31
             },
             {
               "value": 4,
@@ -25083,15 +25103,15 @@
             },
             {
               "value": 3,
+              "element": 17
+            },
+            {
+              "value": 3,
               "element": 25
             },
             {
               "value": 3,
               "element": 557
-            },
-            {
-              "value": 2,
-              "element": 17
             },
             {
               "value": 2,
@@ -58442,7 +58462,7 @@
         ],
         [
           "defensive_contribution",
-          14,
+          15,
           2
         ]
       ],
@@ -58830,6 +58850,11 @@
           "goals_conceded",
           2,
           -1
+        ],
+        [
+          "defensive_contribution",
+          10,
+          2
         ]
       ],
       "282": [
