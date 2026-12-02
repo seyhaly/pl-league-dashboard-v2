@@ -5606,6 +5606,28 @@
     1
    ]
   ],
+  "332": [
+   [
+    "minutes",
+    90,
+    2
+   ],
+   [
+    "clean_sheets",
+    1,
+    4
+   ],
+   [
+    "bonus",
+    1,
+    1
+   ],
+   [
+    "defensive_contribution",
+    10,
+    2
+   ]
+  ],
   "334": [
    [
     "minutes",
@@ -6080,6 +6102,7 @@
     1
    ]
   ],
+  "515": [],
   "526": [
    [
     "minutes",
@@ -6332,6 +6355,28 @@
     "minutes",
     58,
     1
+   ]
+  ],
+  "87": [
+   [
+    "minutes",
+    90,
+    2
+   ],
+   [
+    "goals_conceded",
+    2,
+    -1
+   ],
+   [
+    "yellow_cards",
+    1,
+    -1
+   ],
+   [
+    "defensive_contribution",
+    10,
+    2
    ]
   ],
   "88": [

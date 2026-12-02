@@ -5630,6 +5630,18 @@
     2
    ]
   ],
+  "332": [
+   [
+    "minutes",
+    90,
+    2
+   ],
+   [
+    "clean_sheets",
+    1,
+    4
+   ]
+  ],
   "334": [
    [
     "minutes",
@@ -6163,6 +6175,28 @@
    ]
   ],
   "51": [],
+  "515": [
+   [
+    "minutes",
+    70,
+    2
+   ],
+   [
+    "goals_scored",
+    2,
+    10
+   ],
+   [
+    "clean_sheets",
+    1,
+    1
+   ],
+   [
+    "bonus",
+    3,
+    3
+   ]
+  ],
   "526": [
    [
     "minutes",
@@ -6384,6 +6418,28 @@
     "clean_sheets",
     1,
     1
+   ]
+  ],
+  "87": [
+   [
+    "minutes",
+    90,
+    2
+   ],
+   [
+    "goals_scored",
+    1,
+    6
+   ],
+   [
+    "clean_sheets",
+    1,
+    4
+   ],
+   [
+    "defensive_contribution",
+    10,
+    2
    ]
   ],
   "88": [
