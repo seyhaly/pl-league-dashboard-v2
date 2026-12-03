@@ -277,16 +277,16 @@
   "390100": {
    "managers": [
     {
-     "avatar": "SE",
-     "id": 2019453,
-     "name": "Seyha ly",
-     "teamName": "The Red Devil"
-    },
-    {
      "avatar": "HO",
      "id": 145847,
      "name": "Hokheng Ker",
      "teamName": "Undefeated"
+    },
+    {
+     "avatar": "SE",
+     "id": 2019453,
+     "name": "Seyha ly",
+     "teamName": "The Red Devil"
     }
    ],
    "months": [
