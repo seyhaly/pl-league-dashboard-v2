@@ -141,6 +141,12 @@
   "389585": {
    "managers": [
     {
+     "avatar": "MO",
+     "id": 2023789,
+     "name": "Monor Noem",
+     "teamName": "NORA FC"
+    },
+    {
      "avatar": "SE",
      "id": 2019453,
      "name": "Seyha ly",
@@ -151,12 +157,6 @@
      "id": 2067578,
      "name": "Kun Phaktra",
      "teamName": "The Blue Warriors"
-    },
-    {
-     "avatar": "MO",
-     "id": 2023789,
-     "name": "Monor Noem",
-     "teamName": "NORA FC"
     },
     {
      "avatar": "PI",
