@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T23:43:30Z",
+  "lastUpdated": "2026-12-09T08:00:01Z",
   "currentGw": 14,
   "eventStatuses": {
     "1": {
@@ -1177,7 +1177,7 @@
       "team_name": "Aston Villa",
       "team_id": 2,
       "event_points": 0,
-      "now_cost": "4.5",
+      "now_cost": "4.4",
       "code": 149484,
       "opponent": "CRY",
       "opponent_short": "CRY",
@@ -2450,7 +2450,7 @@
       "team_name": "Brentford",
       "team_id": 4,
       "event_points": 2,
-      "now_cost": "5.5",
+      "now_cost": "5.6",
       "code": 249231,
       "opponent": "MCI",
       "opponent_short": "MCI",
