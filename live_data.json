@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T23:21:36Z",
+  "lastUpdated": "2026-12-10T11:27:39Z",
   "currentGw": 14,
   "eventStatuses": {
     "1": {
@@ -702,7 +702,7 @@
       "team_name": "Arsenal",
       "team_id": 1,
       "event_points": 2,
-      "now_cost": "5.7",
+      "now_cost": "5.6",
       "code": 466075,
       "opponent": "TOT",
       "opponent_short": "TOT",
@@ -5072,7 +5072,7 @@
       "team_name": "Crystal Palace",
       "team_id": 8,
       "event_points": 0,
-      "now_cost": "4.5",
+      "now_cost": "4.4",
       "code": 121709,
       "opponent": "AVL",
       "opponent_short": "AVL",
@@ -5832,7 +5832,7 @@
       "team_name": "Everton",
       "team_id": 9,
       "event_points": 1,
-      "now_cost": "4.7",
+      "now_cost": "4.6",
       "code": 106611,
       "opponent": "FUL",
       "opponent_short": "FUL",
@@ -6003,7 +6003,7 @@
       "team_name": "Everton",
       "team_id": 9,
       "event_points": 0,
-      "now_cost": "4.8",
+      "now_cost": "4.7",
       "code": 502697,
       "opponent": "FUL",
       "opponent_short": "FUL",
