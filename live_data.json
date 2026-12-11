@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T11:27:39Z",
+  "lastUpdated": "2026-12-11T04:40:13Z",
   "currentGw": 14,
   "eventStatuses": {
     "1": {
@@ -3780,7 +3780,7 @@
       "team_name": "Chelsea",
       "team_id": 6,
       "event_points": 1,
-      "now_cost": "4.8",
+      "now_cost": "4.7",
       "code": 482609,
       "opponent": "LIV",
       "opponent_short": "LIV",
@@ -5091,7 +5091,7 @@
       "team_name": "Crystal Palace",
       "team_id": 8,
       "event_points": 1,
-      "now_cost": "4.9",
+      "now_cost": "4.8",
       "code": 427623,
       "opponent": "AVL",
       "opponent_short": "AVL",
