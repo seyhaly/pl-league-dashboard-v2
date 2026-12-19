@@ -143,16 +143,16 @@
   "389585": {
    "managers": [
     {
-     "avatar": "MO",
-     "id": 2023789,
-     "name": "Monor Noem",
-     "teamName": "NORA FC"
-    },
-    {
      "avatar": "SE",
      "id": 2019453,
      "name": "Seyha ly",
      "teamName": "The Red Devil"
+    },
+    {
+     "avatar": "MO",
+     "id": 2023789,
+     "name": "Monor Noem",
+     "teamName": "NORA FC"
     },
     {
      "avatar": "KU",
@@ -167,16 +167,16 @@
      "teamName": "The White Emperor"
     },
     {
-     "avatar": "PI",
-     "id": 2026160,
-     "name": "Piseth Nhim",
-     "teamName": "DESSTRo"
-    },
-    {
      "avatar": "នរ",
      "id": 2023013,
      "name": "នរ សិង្ហ កន្សៃ",
      "teamName": "G.O.A.T"
+    },
+    {
+     "avatar": "PI",
+     "id": 2026160,
+     "name": "Piseth Nhim",
+     "teamName": "DESSTRo"
     },
     {
      "avatar": "BO",
