@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T19:51:38Z",
+  "lastUpdated": "2026-12-20T23:11:03Z",
   "currentGw": 16,
   "eventStatuses": {
     "1": {
@@ -176,7 +176,7 @@
       "is_next": false,
       "deadline_time": "2026-12-19T11:00:00Z",
       "bonus_added": false,
-      "leagues": "Updating",
+      "leagues": "",
       "points": "",
       "daily_status": [
         {
@@ -11860,7 +11860,7 @@
       "team": "NFO",
       "team_name": "Nott'm Forest",
       "team_id": 18,
-      "event_points": 3,
+      "event_points": 2,
       "now_cost": "8.0",
       "code": 222531,
       "opponent": "EVE",
@@ -12088,7 +12088,7 @@
       "team": "NFO",
       "team_name": "Nott'm Forest",
       "team_id": 18,
-      "event_points": 2,
+      "event_points": 4,
       "now_cost": "4.9",
       "code": 204561,
       "opponent": "EVE",
@@ -24061,7 +24061,7 @@
       "477": 0,
       "478": 2,
       "479": 0,
-      "480": 3,
+      "480": 2,
       "481": 5,
       "482": 0,
       "483": 7,
@@ -24139,7 +24139,7 @@
       "555": 0,
       "556": 0,
       "557": 6,
-      "558": 2,
+      "558": 4,
       "559": 1,
       "560": 0,
       "561": 0,
@@ -26321,12 +26321,12 @@
               "element": 591
             },
             {
-              "value": 8,
-              "element": 300
+              "value": 9,
+              "element": 315
             },
             {
               "value": 8,
-              "element": 315
+              "element": 300
             },
             {
               "value": 7,
@@ -26361,7 +26361,7 @@
               "element": 259
             },
             {
-              "value": -3,
+              "value": -4,
               "element": 304
             },
             {
@@ -26395,7 +26395,7 @@
               "element": 124
             },
             {
-              "value": 30,
+              "value": 31,
               "element": 113
             },
             {
@@ -26411,7 +26411,7 @@
               "element": 122
             },
             {
-              "value": 21,
+              "value": 23,
               "element": 328
             },
             {
@@ -26456,11 +26456,11 @@
               "element": 259
             },
             {
-              "value": 12,
+              "value": 11,
               "element": 304
             },
             {
-              "value": 8,
+              "value": 9,
               "element": 310
             },
             {
@@ -26514,16 +26514,16 @@
               "element": 114
             },
             {
+              "value": 7,
+              "element": 639
+            },
+            {
               "value": 6,
               "element": 138
             },
             {
               "value": 6,
               "element": 504
-            },
-            {
-              "value": 6,
-              "element": 639
             },
             {
               "value": 3,
@@ -26699,10 +26699,6 @@
             {
               "value": 2,
               "element": 488
-            },
-            {
-              "value": 1,
-              "element": 480
             }
           ]
         },
@@ -26726,7 +26722,7 @@
               "element": 236
             },
             {
-              "value": 13,
+              "value": 14,
               "element": 238
             },
             {
@@ -26734,8 +26730,12 @@
               "element": 233
             },
             {
-              "value": 10,
+              "value": 11,
               "element": 230
+            },
+            {
+              "value": 6,
+              "element": 242
             },
             {
               "value": 6,
@@ -26747,15 +26747,11 @@
             },
             {
               "value": 5,
-              "element": 242
-            },
-            {
-              "value": 5,
               "element": 245
             },
             {
-              "value": 4,
-              "element": 246
+              "value": 3,
+              "element": 232
             },
             {
               "value": 2,
@@ -26763,11 +26759,7 @@
             },
             {
               "value": 2,
-              "element": 232
-            },
-            {
-              "value": 1,
-              "element": 249
+              "element": 246
             }
           ],
           "h": [
@@ -26780,19 +26772,19 @@
               "element": 488
             },
             {
-              "value": 28,
+              "value": 27,
               "element": 480
             },
             {
-              "value": 24,
+              "value": 25,
               "element": 483
             },
             {
-              "value": 22,
+              "value": 23,
               "element": 471
             },
             {
-              "value": 19,
+              "value": 21,
               "element": 558
             },
             {
@@ -26895,15 +26887,15 @@
               "element": 201
             },
             {
-              "value": 11,
+              "value": 12,
               "element": 558
             },
             {
-              "value": 11,
+              "value": 12,
               "element": 581
             },
             {
-              "value": 8,
+              "value": 9,
               "element": 471
             },
             {
@@ -27137,7 +27129,7 @@
           ],
           "h": [
             {
-              "value": 31,
+              "value": 28,
               "element": 534
             },
             {
@@ -27149,7 +27141,7 @@
               "element": 533
             },
             {
-              "value": 15,
+              "value": 17,
               "element": 613
             },
             {
@@ -27173,12 +27165,12 @@
               "element": 536
             },
             {
-              "value": 6,
-              "element": 551
+              "value": 5,
+              "element": 550
             },
             {
               "value": 5,
-              "element": 550
+              "element": 551
             },
             {
               "value": 3,
@@ -27260,7 +27252,7 @@
               "element": 613
             },
             {
-              "value": 7,
+              "value": 8,
               "element": 539
             },
             {
@@ -27276,16 +27268,16 @@
               "element": 668
             },
             {
-              "value": 4,
-              "element": 543
-            },
-            {
-              "value": 4,
+              "value": 5,
               "element": 551
             },
             {
               "value": 3,
               "element": 534
+            },
+            {
+              "value": 3,
+              "element": 543
             },
             {
               "value": 2,
@@ -30069,12 +30061,12 @@
         "entry_history": {
           "event": 16,
           "points": 81,
-          "total_points": 825,
+          "total_points": 853,
           "rank": 2290068,
           "rank_sort": 2297886,
-          "overall_rank": 5224438,
+          "overall_rank": 5105210,
           "percentile_rank": 25,
-          "overall_rank_percentage": "46",
+          "overall_rank_percentage": "45",
           "bank": 2,
           "value": 1026,
           "event_transfers": 2,
@@ -32408,10 +32400,10 @@
         "entry_history": {
           "event": 16,
           "points": 96,
-          "total_points": 901,
+          "total_points": 931,
           "rank": 536519,
           "rank_sort": 542750,
-          "overall_rank": 2301939,
+          "overall_rank": 2241170,
           "percentile_rank": 5,
           "overall_rank_percentage": "20",
           "bank": 37,
@@ -34700,12 +34692,12 @@
         "entry_history": {
           "event": 16,
           "points": 101,
-          "total_points": 930,
+          "total_points": 973,
           "rank": 287260,
           "rank_sort": 291462,
-          "overall_rank": 1400572,
+          "overall_rank": 1057300,
           "percentile_rank": 5,
-          "overall_rank_percentage": "12",
+          "overall_rank_percentage": "9",
           "bank": 0,
           "value": 1025,
           "event_transfers": 1,
@@ -37007,12 +36999,12 @@
         "entry_history": {
           "event": 16,
           "points": 73,
-          "total_points": 821,
+          "total_points": 855,
           "rank": 3591657,
           "rank_sort": 3610500,
-          "overall_rank": 5383196,
+          "overall_rank": 5040769,
           "percentile_rank": 35,
-          "overall_rank_percentage": "47",
+          "overall_rank_percentage": "44",
           "bank": 7,
           "value": 1015,
           "event_transfers": 0,
@@ -39345,10 +39337,10 @@
         "entry_history": {
           "event": 16,
           "points": 81,
-          "total_points": 829,
+          "total_points": 856,
           "rank": 2248810,
           "rank_sort": 2262086,
-          "overall_rank": 5068503,
+          "overall_rank": 4992249,
           "percentile_rank": 20,
           "overall_rank_percentage": "44",
           "bank": 24,
@@ -41645,12 +41637,12 @@
         "entry_history": {
           "event": 16,
           "points": 99,
-          "total_points": 933,
+          "total_points": 948,
           "rank": 399936,
           "rank_sort": 400184,
-          "overall_rank": 1317422,
+          "overall_rank": 1707531,
           "percentile_rank": 5,
-          "overall_rank_percentage": "12",
+          "overall_rank_percentage": "15",
           "bank": 46,
           "value": 1019,
           "event_transfers": 4,
@@ -43924,12 +43916,12 @@
         "entry_history": {
           "event": 16,
           "points": 72,
-          "total_points": 548,
+          "total_points": 581,
           "rank": 3909993,
           "rank_sort": 3922333,
-          "overall_rank": 10611825,
+          "overall_rank": 10539688,
           "percentile_rank": 35,
-          "overall_rank_percentage": "93",
+          "overall_rank_percentage": "92",
           "bank": 117,
           "value": 1051,
           "event_transfers": 1,
@@ -46224,12 +46216,12 @@
         "entry_history": {
           "event": 16,
           "points": 64,
-          "total_points": 886,
+          "total_points": 904,
           "rank": 5472957,
           "rank_sort": 5473924,
-          "overall_rank": 2829466,
+          "overall_rank": 3181347,
           "percentile_rank": 50,
-          "overall_rank_percentage": "25",
+          "overall_rank_percentage": "28",
           "bank": 2,
           "value": 1023,
           "event_transfers": 0,
@@ -50319,13 +50311,13 @@
             "2026160": "wildcard"
           },
           "seasonTotals": {
-            "2023789": 930,
-            "2019453": 933,
-            "2067578": 901,
-            "2024611": 829,
-            "2026160": 821,
-            "2023013": 825,
-            "2026484": 548
+            "2023789": 973,
+            "2019453": 948,
+            "2067578": 931,
+            "2024611": 856,
+            "2026160": 855,
+            "2023013": 853,
+            "2026484": 581
           }
         },
         {
@@ -51115,8 +51107,8 @@
           },
           "chipsUsed": {},
           "seasonTotals": {
-            "2019453": 933,
-            "145847": 886
+            "2019453": 948,
+            "145847": 904
           }
         },
         {
@@ -72998,7 +72990,7 @@
         ],
         [
           "defensive_contribution",
-          12,
+          11,
           2
         ]
       ],
@@ -73432,11 +73424,6 @@
           "minutes",
           90,
           2
-        ],
-        [
-          "bonus",
-          1,
-          1
         ]
       ],
       "481": [
