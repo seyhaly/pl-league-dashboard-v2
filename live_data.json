@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T09:18:13Z",
+  "lastUpdated": "2026-12-21T19:15:06Z",
   "currentGw": 16,
   "eventStatuses": {
     "1": {
@@ -24532,6 +24532,10 @@
             {
               "value": 3,
               "element": 620
+            },
+            {
+              "value": 2,
+              "element": 83
             },
             {
               "value": 1,
