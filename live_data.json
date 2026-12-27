@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T01:28:57Z",
+  "lastUpdated": "2026-12-27T07:43:15Z",
   "currentGw": 17,
   "eventStatuses": {
     "1": {
@@ -27306,7 +27306,7 @@
               "element": 391
             },
             {
-              "value": 17,
+              "value": 20,
               "element": 481
             },
             {
@@ -27334,15 +27334,15 @@
               "element": 237
             },
             {
-              "value": 9,
-              "element": 390
-            },
-            {
-              "value": 5,
+              "value": 8,
               "element": 397
             },
             {
-              "value": 1,
+              "value": 6,
+              "element": 390
+            },
+            {
+              "value": 4,
               "element": 399
             }
           ],
@@ -27421,7 +27421,7 @@
               "element": 481
             },
             {
-              "value": 10,
+              "value": 9,
               "element": 616
             },
             {
