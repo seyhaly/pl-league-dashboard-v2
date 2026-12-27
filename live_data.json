@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T19:29:01Z",
+  "lastUpdated": "2026-12-27T23:11:22Z",
   "currentGw": 17,
   "eventStatuses": {
     "1": {
@@ -188,7 +188,7 @@
       "deadline_time": "2026-12-26T11:00:00Z",
       "bonus_added": false,
       "leagues": "",
-      "points": "l",
+      "points": "p",
       "daily_status": [
         {
           "bonus_added": false,
@@ -200,7 +200,7 @@
           "bonus_added": false,
           "date": "2026-12-27",
           "event": 17,
-          "points": "l"
+          "points": "p"
         }
       ]
     },
@@ -568,15 +568,15 @@
       "team": "ARS",
       "team_name": "Arsenal",
       "team_id": 1,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "6.2",
       "code": 154561,
       "opponent": "CRY",
       "opponent_short": "CRY",
       "difficulty": 2,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "2": {
       "id": 2,
@@ -594,8 +594,8 @@
       "opponent_short": "CRY",
       "difficulty": 2,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "3": {
       "id": 3,
@@ -613,8 +613,8 @@
       "opponent_short": "CRY",
       "difficulty": 2,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "4": {
       "id": 4,
@@ -625,15 +625,15 @@
       "team": "ARS",
       "team_name": "Arsenal",
       "team_id": 1,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "8.4",
       "code": 226597,
       "opponent": "CRY",
       "opponent_short": "CRY",
       "difficulty": 2,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "5": {
       "id": 5,
@@ -644,15 +644,15 @@
       "team": "ARS",
       "team_name": "Arsenal",
       "team_id": 1,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "6.5",
       "code": 445122,
       "opponent": "CRY",
       "opponent_short": "CRY",
       "difficulty": 2,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 34,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "6": {
       "id": 6,
@@ -663,15 +663,15 @@
       "team": "ARS",
       "team_name": "Arsenal",
       "team_id": 1,
-      "event_points": 1,
+      "event_points": 4,
       "now_cost": "5.9",
       "code": 462424,
       "opponent": "CRY",
       "opponent_short": "CRY",
       "difficulty": 2,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "7": {
       "id": 7,
@@ -689,8 +689,8 @@
       "opponent_short": "CRY",
       "difficulty": 2,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "8": {
       "id": 8,
@@ -701,15 +701,15 @@
       "team": "ARS",
       "team_name": "Arsenal",
       "team_id": 1,
-      "event_points": 1,
+      "event_points": 0,
       "now_cost": "5.5",
       "code": 466075,
       "opponent": "CRY",
       "opponent_short": "CRY",
       "difficulty": 2,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 56,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "9": {
       "id": 9,
@@ -720,15 +720,15 @@
       "team": "ARS",
       "team_name": "Arsenal",
       "team_id": 1,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.2",
       "code": 448104,
       "opponent": "CRY",
       "opponent_short": "CRY",
       "difficulty": 2,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 34,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "10": {
       "id": 10,
@@ -739,15 +739,15 @@
       "team": "ARS",
       "team_name": "Arsenal",
       "team_id": 1,
-      "event_points": 1,
+      "event_points": 0,
       "now_cost": "5.2",
       "code": 198869,
       "opponent": "CRY",
       "opponent_short": "CRY",
       "difficulty": 2,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 55,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "11": {
       "id": 11,
@@ -765,8 +765,8 @@
       "opponent_short": "CRY",
       "difficulty": 2,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "12": {
       "id": 12,
@@ -784,8 +784,8 @@
       "opponent_short": "CRY",
       "difficulty": 2,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "13": {
       "id": 13,
@@ -796,15 +796,15 @@
       "team": "ARS",
       "team_name": "Arsenal",
       "team_id": 1,
-      "event_points": 4,
+      "event_points": 2,
       "now_cost": "7.4",
       "code": 204480,
       "opponent": "CRY",
       "opponent_short": "CRY",
       "difficulty": 2,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "14": {
       "id": 14,
@@ -815,15 +815,15 @@
       "team": "ARS",
       "team_name": "Arsenal",
       "team_id": 1,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "6.2",
       "code": 232413,
       "opponent": "CRY",
       "opponent_short": "CRY",
       "difficulty": 2,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 20,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "15": {
       "id": 15,
@@ -834,15 +834,15 @@
       "team": "ARS",
       "team_name": "Arsenal",
       "team_id": 1,
-      "event_points": 3,
+      "event_points": 6,
       "now_cost": "6.8",
       "code": 184029,
       "opponent": "CRY",
       "opponent_short": "CRY",
       "difficulty": 2,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "16": {
       "id": 16,
@@ -853,15 +853,15 @@
       "team": "ARS",
       "team_name": "Arsenal",
       "team_id": 1,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "6.2",
       "code": 248857,
       "opponent": "CRY",
       "opponent_short": "CRY",
       "difficulty": 2,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 33,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "17": {
       "id": 17,
@@ -872,15 +872,15 @@
       "team": "ARS",
       "team_name": "Arsenal",
       "team_id": 1,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "5.6",
       "code": 195384,
       "opponent": "CRY",
       "opponent_short": "CRY",
       "difficulty": 2,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "18": {
       "id": 18,
@@ -898,8 +898,8 @@
       "opponent_short": "CRY",
       "difficulty": 2,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "19": {
       "id": 19,
@@ -917,8 +917,8 @@
       "opponent_short": "CRY",
       "difficulty": 2,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "20": {
       "id": 20,
@@ -929,15 +929,15 @@
       "team": "ARS",
       "team_name": "Arsenal",
       "team_id": 1,
-      "event_points": 1,
+      "event_points": 0,
       "now_cost": "5.2",
       "code": 616077,
       "opponent": "CRY",
       "opponent_short": "CRY",
       "difficulty": 2,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 56,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "22": {
       "id": 22,
@@ -955,8 +955,8 @@
       "opponent_short": "CRY",
       "difficulty": 2,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "23": {
       "id": 23,
@@ -974,8 +974,8 @@
       "opponent_short": "CRY",
       "difficulty": 2,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "24": {
       "id": 24,
@@ -993,8 +993,8 @@
       "opponent_short": "CRY",
       "difficulty": 2,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "25": {
       "id": 25,
@@ -1005,15 +1005,15 @@
       "team": "ARS",
       "team_name": "Arsenal",
       "team_id": 1,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "6.9",
       "code": 224117,
       "opponent": "CRY",
       "opponent_short": "CRY",
       "difficulty": 2,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 4,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "26": {
       "id": 26,
@@ -1024,15 +1024,15 @@
       "team": "ARS",
       "team_name": "Arsenal",
       "team_id": 1,
-      "event_points": 1,
+      "event_points": 9,
       "now_cost": "7.5",
       "code": 219847,
       "opponent": "CRY",
       "opponent_short": "CRY",
       "difficulty": 2,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 85,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "27": {
       "id": 27,
@@ -1050,8 +1050,8 @@
       "opponent_short": "CRY",
       "difficulty": 2,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "31": {
       "id": 31,
@@ -1069,8 +1069,8 @@
       "opponent_short": "CRY",
       "difficulty": 2,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "452": {
       "id": 452,
@@ -1088,8 +1088,8 @@
       "opponent_short": "CRY",
       "difficulty": 2,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "557": {
       "id": 557,
@@ -1100,15 +1100,15 @@
       "team": "ARS",
       "team_name": "Arsenal",
       "team_id": 1,
-      "event_points": 1,
+      "event_points": 3,
       "now_cost": "6.0",
       "code": 439509,
       "opponent": "CRY",
       "opponent_short": "CRY",
       "difficulty": 2,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 69,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "29": {
       "id": 29,
@@ -4302,6 +4302,25 @@
       "match_status": "dnp",
       "status_label": "✕ DNP (0m)"
     },
+    "690": {
+      "id": 690,
+      "web_name": "Watson",
+      "first_name": "Reggie",
+      "second_name": "Watson",
+      "element_type": 3,
+      "team": "CHE",
+      "team_name": "Chelsea",
+      "team_id": 6,
+      "event_points": 0,
+      "now_cost": "4.5",
+      "code": 666276,
+      "opponent": "COV",
+      "opponent_short": "COV",
+      "difficulty": 2,
+      "minutes": 0,
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
+    },
     "91": {
       "id": 91,
       "web_name": "Pinnock",
@@ -5014,15 +5033,15 @@
       "team": "CRY",
       "team_name": "Crystal Palace",
       "team_id": 8,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.3",
       "code": 485337,
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 1,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "153": {
       "id": 153,
@@ -5033,15 +5052,15 @@
       "team": "CRY",
       "team_name": "Crystal Palace",
       "team_id": 8,
-      "event_points": 1,
+      "event_points": 8,
       "now_cost": "4.4",
       "code": 220362,
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 4,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "198": {
       "id": 198,
@@ -5052,15 +5071,15 @@
       "team": "CRY",
       "team_name": "Crystal Palace",
       "team_id": 8,
-      "event_points": 1,
+      "event_points": 4,
       "now_cost": "4.9",
       "code": 172649,
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 4,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "199": {
       "id": 199,
@@ -5078,8 +5097,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "202": {
       "id": 202,
@@ -5090,15 +5109,15 @@
       "team": "CRY",
       "team_name": "Crystal Palace",
       "team_id": 8,
-      "event_points": 0,
+      "event_points": 3,
       "now_cost": "4.8",
       "code": 427623,
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 4,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "203": {
       "id": 203,
@@ -5109,15 +5128,15 @@
       "team": "CRY",
       "team_name": "Crystal Palace",
       "team_id": 8,
-      "event_points": 3,
+      "event_points": 2,
       "now_cost": "4.7",
       "code": 651426,
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 4,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 86,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "204": {
       "id": 204,
@@ -5128,15 +5147,15 @@
       "team": "CRY",
       "team_name": "Crystal Palace",
       "team_id": 8,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "4.2",
       "code": 244723,
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 4,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "205": {
       "id": 205,
@@ -5154,8 +5173,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "206": {
       "id": 206,
@@ -5173,8 +5192,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "207": {
       "id": 207,
@@ -5192,8 +5211,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "208": {
       "id": 208,
@@ -5211,8 +5230,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "210": {
       "id": 210,
@@ -5223,15 +5242,15 @@
       "team": "CRY",
       "team_name": "Crystal Palace",
       "team_id": 8,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "5.2",
       "code": 496221,
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 4,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "211": {
       "id": 211,
@@ -5242,15 +5261,15 @@
       "team": "CRY",
       "team_name": "Crystal Palace",
       "team_id": 8,
-      "event_points": 1,
+      "event_points": 4,
       "now_cost": "5.5",
       "code": 488024,
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 4,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "212": {
       "id": 212,
@@ -5268,8 +5287,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "213": {
       "id": 213,
@@ -5280,15 +5299,15 @@
       "team": "CRY",
       "team_name": "Crystal Palace",
       "team_id": 8,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "4.8",
       "code": 152551,
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 3,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "214": {
       "id": 214,
@@ -5299,15 +5318,15 @@
       "team": "CRY",
       "team_name": "Crystal Palace",
       "team_id": 8,
-      "event_points": 1,
+      "event_points": 7,
       "now_cost": "5.0",
       "code": 209400,
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 4,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "215": {
       "id": 215,
@@ -5325,8 +5344,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "216": {
       "id": 216,
@@ -5344,8 +5363,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "217": {
       "id": 217,
@@ -5363,8 +5382,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "218": {
       "id": 218,
@@ -5382,8 +5401,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "219": {
       "id": 219,
@@ -5401,8 +5420,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "220": {
       "id": 220,
@@ -5420,8 +5439,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "221": {
       "id": 221,
@@ -5439,8 +5458,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "222": {
       "id": 222,
@@ -5451,15 +5470,15 @@
       "team": "CRY",
       "team_name": "Crystal Palace",
       "team_id": 8,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.9",
       "code": 247412,
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 23,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "223": {
       "id": 223,
@@ -5477,8 +5496,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "224": {
       "id": 224,
@@ -5489,15 +5508,15 @@
       "team": "CRY",
       "team_name": "Crystal Palace",
       "team_id": 8,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "5.2",
       "code": 205533,
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 4,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 66,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "225": {
       "id": 225,
@@ -5515,8 +5534,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "241": {
       "id": 241,
@@ -5534,8 +5553,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "555": {
       "id": 555,
@@ -5553,8 +5572,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "577": {
       "id": 577,
@@ -5572,8 +5591,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "588": {
       "id": 588,
@@ -5584,15 +5603,15 @@
       "team": "CRY",
       "team_name": "Crystal Palace",
       "team_id": 8,
-      "event_points": 1,
+      "event_points": 4,
       "now_cost": "4.9",
       "code": 570794,
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 4,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "595": {
       "id": 595,
@@ -5603,15 +5622,15 @@
       "team": "CRY",
       "team_name": "Crystal Palace",
       "team_id": 8,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "4.8",
       "code": 559152,
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 3,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "633": {
       "id": 633,
@@ -5629,8 +5648,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "643": {
       "id": 643,
@@ -5648,8 +5667,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "644": {
       "id": 644,
@@ -5667,8 +5686,8 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "647": {
       "id": 647,
@@ -5685,9 +5704,9 @@
       "opponent": "ARS",
       "opponent_short": "ARS",
       "difficulty": 4,
-      "minutes": 26,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 86,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "686": {
       "id": 686,
@@ -5705,8 +5724,27 @@
       "opponent_short": "ARS",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
+    },
+    "691": {
+      "id": 691,
+      "web_name": "Benamar",
+      "first_name": "Dean",
+      "second_name": "Benamar",
+      "element_type": 2,
+      "team": "CRY",
+      "team_name": "Crystal Palace",
+      "team_id": 8,
+      "event_points": 0,
+      "now_cost": "4.0",
+      "code": 643426,
+      "opponent": "ARS",
+      "opponent_short": "ARS",
+      "difficulty": 4,
+      "minutes": 0,
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "21": {
       "id": 21,
@@ -24321,32 +24359,32 @@
       "686": 0
     },
     "17": {
-      "1": 1,
+      "1": 2,
       "2": 0,
       "3": 0,
-      "4": 1,
-      "5": 0,
-      "6": 1,
+      "4": 2,
+      "5": 1,
+      "6": 4,
       "7": 0,
-      "8": 1,
-      "9": 0,
-      "10": 1,
+      "8": 0,
+      "9": 1,
+      "10": 0,
       "11": 0,
       "12": 0,
-      "13": 4,
-      "14": 0,
-      "15": 3,
-      "16": 0,
-      "17": 1,
+      "13": 2,
+      "14": 1,
+      "15": 6,
+      "16": 1,
+      "17": 2,
       "18": 0,
       "19": 0,
-      "20": 1,
+      "20": 0,
       "21": 0,
       "22": 0,
       "23": 0,
       "24": 0,
-      "25": 0,
-      "26": 1,
+      "25": 1,
+      "26": 9,
       "27": 0,
       "28": 3,
       "29": 0,
@@ -24362,7 +24400,7 @@
       "39": 0,
       "40": 5,
       "41": 3,
-      "42": 0,
+      "42": 1,
       "43": 9,
       "44": 0,
       "45": 3,
@@ -24473,7 +24511,7 @@
       "150": 0,
       "151": 2,
       "152": 0,
-      "153": 1,
+      "153": 8,
       "154": 6,
       "155": 2,
       "156": 2,
@@ -24518,23 +24556,23 @@
       "195": 0,
       "196": 0,
       "197": 0,
-      "198": 1,
+      "198": 4,
       "199": 0,
       "200": 3,
       "201": 1,
-      "202": 0,
-      "203": 3,
-      "204": 1,
+      "202": 3,
+      "203": 2,
+      "204": 2,
       "205": 0,
       "206": 0,
       "207": 0,
       "208": 0,
       "209": 0,
-      "210": 1,
-      "211": 1,
+      "210": 2,
+      "211": 4,
       "212": 0,
-      "213": 0,
-      "214": 1,
+      "213": 1,
+      "214": 7,
       "215": 0,
       "216": 0,
       "217": 0,
@@ -24542,9 +24580,9 @@
       "219": 0,
       "220": 0,
       "221": 0,
-      "222": 0,
+      "222": 1,
       "223": 0,
-      "224": 1,
+      "224": 2,
       "225": 0,
       "226": 2,
       "227": 0,
@@ -24877,7 +24915,7 @@
       "554": 0,
       "555": 0,
       "556": 0,
-      "557": 1,
+      "557": 3,
       "558": 2,
       "559": 0,
       "560": 0,
@@ -24908,14 +24946,14 @@
       "585": 0,
       "586": 1,
       "587": 0,
-      "588": 1,
+      "588": 4,
       "589": 3,
       "590": 0,
       "591": 1,
       "592": 11,
       "593": 1,
       "594": 0,
-      "595": 0,
+      "595": 1,
       "596": 1,
       "597": 8,
       "598": 3,
@@ -25009,7 +25047,9 @@
       "686": 0,
       "687": 0,
       "688": 0,
-      "689": 0
+      "689": 0,
+      "690": 0,
+      "691": 0
     }
   },
   "fixtures": [
@@ -27674,7 +27714,7 @@
               "element": 165
             },
             {
-              "value": 36,
+              "value": 35,
               "element": 144
             },
             {
@@ -27682,7 +27722,7 @@
               "element": 154
             },
             {
-              "value": 26,
+              "value": 29,
               "element": 40
             },
             {
@@ -27694,7 +27734,7 @@
               "element": 28
             },
             {
-              "value": 15,
+              "value": 16,
               "element": 159
             },
             {
@@ -27802,19 +27842,19 @@
             },
             {
               "value": 8,
+              "element": 40
+            },
+            {
+              "value": 8,
               "element": 101
             },
             {
-              "value": 7,
-              "element": 40
+              "value": 8,
+              "element": 159
             },
             {
               "value": 7,
               "element": 156
-            },
-            {
-              "value": 7,
-              "element": 159
             },
             {
               "value": 7,
@@ -27837,16 +27877,12 @@
               "element": 145
             },
             {
-              "value": 1,
-              "element": 144
-            },
-            {
-              "value": 1,
+              "value": 2,
               "element": 154
             },
             {
               "value": 1,
-              "element": 568
+              "element": 144
             }
           ],
           "h": [
@@ -27863,12 +27899,16 @@
               "element": 173
             },
             {
-              "value": 7,
+              "value": 8,
               "element": 91
             },
             {
               "value": 5,
               "element": 185
+            },
+            {
+              "value": 5,
+              "element": 655
             },
             {
               "value": 4,
@@ -27877,10 +27917,6 @@
             {
               "value": 4,
               "element": 188
-            },
-            {
-              "value": 4,
-              "element": 655
             },
             {
               "value": 4,
@@ -28040,7 +28076,7 @@
               "element": 488
             },
             {
-              "value": 10,
+              "value": 12,
               "element": 480
             },
             {
@@ -28049,11 +28085,11 @@
             },
             {
               "value": 7,
-              "element": 486
+              "element": 201
             },
             {
-              "value": 6,
-              "element": 201
+              "value": 7,
+              "element": 486
             },
             {
               "value": 6,
@@ -28279,26 +28315,46 @@
       "code": 2645357,
       "event": 17,
       "finished": false,
-      "finished_provisional": false,
+      "finished_provisional": true,
       "id": 163,
       "kickoff_time": "2026-12-27T19:00:00Z",
-      "minutes": 27,
+      "minutes": 90,
       "provisional_start_time": false,
       "started": true,
       "team_a": 1,
-      "team_a_score": 0,
+      "team_a_score": 1,
       "team_h": 8,
-      "team_h_score": 0,
+      "team_h_score": 1,
       "stats": [
         {
           "identifier": "goals_scored",
-          "a": [],
-          "h": []
+          "a": [
+            {
+              "value": 1,
+              "element": 26
+            }
+          ],
+          "h": [
+            {
+              "value": 1,
+              "element": 153
+            }
+          ]
         },
         {
           "identifier": "assists",
-          "a": [],
-          "h": []
+          "a": [
+            {
+              "value": 1,
+              "element": 15
+            }
+          ],
+          "h": [
+            {
+              "value": 1,
+              "element": 214
+            }
+          ]
         },
         {
           "identifier": "own_goals",
@@ -28317,11 +28373,28 @@
         },
         {
           "identifier": "yellow_cards",
-          "a": [],
+          "a": [
+            {
+              "value": 1,
+              "element": 8
+            },
+            {
+              "value": 1,
+              "element": 10
+            },
+            {
+              "value": 1,
+              "element": 20
+            }
+          ],
           "h": [
             {
               "value": 1,
               "element": 202
+            },
+            {
+              "value": 1,
+              "element": 647
             }
           ]
         },
@@ -28335,7 +28408,7 @@
           "a": [],
           "h": [
             {
-              "value": 1,
+              "value": 6,
               "element": 198
             }
           ]
@@ -28345,17 +28418,17 @@
           "a": [
             {
               "value": 3,
-              "element": 13
+              "element": 26
             },
             {
-              "value": 2,
+              "value": 1,
               "element": 15
             }
           ],
           "h": [
             {
               "value": 2,
-              "element": 203
+              "element": 214
             }
           ]
         },
@@ -28363,90 +28436,130 @@
           "identifier": "bps",
           "a": [
             {
-              "value": 13,
-              "element": 13
+              "value": 34,
+              "element": 26
             },
             {
-              "value": 9,
+              "value": 28,
               "element": 15
             },
             {
-              "value": 6,
-              "element": 8
+              "value": 21,
+              "element": 13
             },
             {
-              "value": 5,
+              "value": 16,
+              "element": 17
+            },
+            {
+              "value": 15,
               "element": 6
             },
             {
-              "value": 5,
+              "value": 14,
               "element": 557
             },
             {
+              "value": 12,
+              "element": 4
+            },
+            {
+              "value": 11,
+              "element": 10
+            },
+            {
+              "value": 7,
+              "element": 9
+            },
+            {
+              "value": 5,
+              "element": 8
+            },
+            {
               "value": 4,
+              "element": 1
+            },
+            {
+              "value": 4,
+              "element": 16
+            },
+            {
+              "value": 3,
+              "element": 14
+            },
+            {
+              "value": 3,
               "element": 20
             },
             {
               "value": 3,
-              "element": 1
+              "element": 25
             },
             {
-              "value": 3,
-              "element": 4
-            },
-            {
-              "value": 3,
-              "element": 10
-            },
-            {
-              "value": 3,
-              "element": 26
-            },
-            {
-              "value": 2,
-              "element": 17
+              "value": 1,
+              "element": 5
             }
           ],
           "h": [
             {
-              "value": 9,
-              "element": 203
-            },
-            {
-              "value": 6,
-              "element": 204
-            },
-            {
-              "value": 5,
-              "element": 198
-            },
-            {
-              "value": 5,
-              "element": 211
-            },
-            {
-              "value": 4,
-              "element": 153
-            },
-            {
-              "value": 3,
-              "element": 210
-            },
-            {
-              "value": 3,
+              "value": 31,
               "element": 214
             },
             {
-              "value": 2,
-              "element": 224
+              "value": 22,
+              "element": 198
             },
             {
-              "value": 2,
+              "value": 18,
+              "element": 204
+            },
+            {
+              "value": 16,
+              "element": 153
+            },
+            {
+              "value": 14,
+              "element": 203
+            },
+            {
+              "value": 12,
+              "element": 211
+            },
+            {
+              "value": 10,
+              "element": 210
+            },
+            {
+              "value": 8,
               "element": 647
             },
             {
-              "value": 1,
+              "value": 6,
               "element": 588
+            },
+            {
+              "value": 3,
+              "element": 42
+            },
+            {
+              "value": 3,
+              "element": 213
+            },
+            {
+              "value": 3,
+              "element": 222
+            },
+            {
+              "value": 3,
+              "element": 224
+            },
+            {
+              "value": 3,
+              "element": 595
+            },
+            {
+              "value": 1,
+              "element": 202
             }
           ]
         },
@@ -28454,66 +28567,102 @@
           "identifier": "defensive_contribution",
           "a": [
             {
-              "value": 2,
-              "element": 20
-            },
-            {
-              "value": 2,
-              "element": 557
-            },
-            {
-              "value": 1,
-              "element": 4
-            },
-            {
-              "value": 1,
+              "value": 10,
               "element": 6
             },
             {
-              "value": 1,
+              "value": 9,
+              "element": 17
+            },
+            {
+              "value": 8,
+              "element": 4
+            },
+            {
+              "value": 7,
+              "element": 557
+            },
+            {
+              "value": 5,
+              "element": 10
+            },
+            {
+              "value": 5,
+              "element": 16
+            },
+            {
+              "value": 4,
               "element": 15
             },
             {
+              "value": 4,
+              "element": 20
+            },
+            {
+              "value": 3,
+              "element": 13
+            },
+            {
+              "value": 2,
+              "element": 9
+            },
+            {
               "value": 1,
-              "element": 17
+              "element": 5
+            },
+            {
+              "value": 1,
+              "element": 8
+            },
+            {
+              "value": 1,
+              "element": 26
             }
           ],
           "h": [
             {
-              "value": 5,
+              "value": 15,
               "element": 211
             },
             {
-              "value": 4,
-              "element": 153
+              "value": 13,
+              "element": 588
             },
             {
-              "value": 3,
+              "value": 11,
+              "element": 214
+            },
+            {
+              "value": 10,
               "element": 202
             },
             {
-              "value": 3,
-              "element": 203
+              "value": 8,
+              "element": 153
             },
             {
-              "value": 3,
+              "value": 8,
               "element": 647
             },
             {
-              "value": 2,
+              "value": 7,
+              "element": 203
+            },
+            {
+              "value": 7,
+              "element": 210
+            },
+            {
+              "value": 6,
               "element": 204
             },
             {
               "value": 2,
-              "element": 210
+              "element": 595
             },
             {
-              "value": 2,
-              "element": 214
-            },
-            {
-              "value": 2,
-              "element": 588
+              "value": 1,
+              "element": 213
             },
             {
               "value": 1,
@@ -31029,13 +31178,13 @@
         "active_chip": null,
         "entry_history": {
           "event": 17,
-          "points": 53,
-          "total_points": 908,
-          "rank": 3095174,
-          "rank_sort": 3107190,
-          "overall_rank": 4969818,
-          "percentile_rank": 30,
-          "overall_rank_percentage": "44",
+          "points": 61,
+          "total_points": 916,
+          "rank": 5078690,
+          "rank_sort": 5089643,
+          "overall_rank": 5179581,
+          "percentile_rank": 45,
+          "overall_rank_percentage": "45",
           "bank": 2,
           "value": 1026,
           "event_transfers": 2,
@@ -33511,16 +33660,16 @@
           "event": 17,
           "points": 66,
           "total_points": 999,
-          "rank": 537442,
-          "rank_sort": 544209,
-          "overall_rank": 1869784,
-          "percentile_rank": 5,
-          "overall_rank_percentage": "16",
+          "rank": 3360169,
+          "rank_sort": 3376395,
+          "overall_rank": 2274259,
+          "percentile_rank": 30,
+          "overall_rank_percentage": "20",
           "bank": 39,
           "value": 1042,
           "event_transfers": 1,
           "event_transfers_cost": 0,
-          "points_on_bench": 24
+          "points_on_bench": 26
         },
         "automatic_subs": []
       }
@@ -35942,13 +36091,13 @@
         "active_chip": null,
         "entry_history": {
           "event": 17,
-          "points": 51,
-          "total_points": 1024,
-          "rank": 3712838,
-          "rank_sort": 3725686,
-          "overall_rank": 1197512,
-          "percentile_rank": 35,
-          "overall_rank_percentage": "10",
+          "points": 70,
+          "total_points": 1043,
+          "rank": 2295995,
+          "rank_sort": 2304451,
+          "overall_rank": 1065059,
+          "percentile_rank": 25,
+          "overall_rank_percentage": "9",
           "bank": 28,
           "value": 1026,
           "event_transfers": 2,
@@ -38390,18 +38539,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 17,
-          "points": 72,
-          "total_points": 931,
-          "rank": 184045,
-          "rank_sort": 186647,
-          "overall_rank": 4184558,
-          "percentile_rank": 5,
-          "overall_rank_percentage": "37",
+          "points": 74,
+          "total_points": 933,
+          "rank": 1415784,
+          "rank_sort": 1425449,
+          "overall_rank": 4591816,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "40",
           "bank": 6,
           "value": 1019,
           "event_transfers": 1,
           "event_transfers_cost": 0,
-          "points_on_bench": 6
+          "points_on_bench": 17
         },
         "automatic_subs": []
       }
@@ -40876,18 +41025,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 17,
-          "points": 43,
-          "total_points": 908,
-          "rank": 6129808,
-          "rank_sort": 6138922,
-          "overall_rank": 4966918,
-          "percentile_rank": 55,
-          "overall_rank_percentage": "44",
+          "points": 47,
+          "total_points": 912,
+          "rank": 9102368,
+          "rank_sort": 9105871,
+          "overall_rank": 5312757,
+          "percentile_rank": 80,
+          "overall_rank_percentage": "46",
           "bank": 28,
           "value": 1037,
           "event_transfers": 2,
           "event_transfers_cost": 0,
-          "points_on_bench": 18
+          "points_on_bench": 20
         },
         "automatic_subs": []
       }
@@ -43317,18 +43466,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 17,
-          "points": 54,
-          "total_points": 1002,
-          "rank": 2596617,
-          "rank_sort": 2622111,
-          "overall_rank": 1776513,
-          "percentile_rank": 25,
-          "overall_rank_percentage": "16",
+          "points": 57,
+          "total_points": 1005,
+          "rank": 6171793,
+          "rank_sort": 6203450,
+          "overall_rank": 2080249,
+          "percentile_rank": 55,
+          "overall_rank_percentage": "18",
           "bank": 46,
           "value": 1023,
           "event_transfers": 0,
           "event_transfers_cost": 0,
-          "points_on_bench": 12
+          "points_on_bench": 13
         },
         "automatic_subs": []
       }
@@ -45737,11 +45886,11 @@
         "active_chip": null,
         "entry_history": {
           "event": 17,
-          "points": 74,
-          "total_points": 655,
-          "rank": 125770,
-          "rank_sort": 127597,
-          "overall_rank": 10231349,
+          "points": 83,
+          "total_points": 664,
+          "rank": 389629,
+          "rank_sort": 393625,
+          "overall_rank": 10320682,
           "percentile_rank": 5,
           "overall_rank_percentage": "90",
           "bank": 25,
@@ -48185,13 +48334,13 @@
         "active_chip": null,
         "entry_history": {
           "event": 17,
-          "points": 43,
-          "total_points": 951,
-          "rank": 5885985,
-          "rank_sort": 5887492,
-          "overall_rank": 3456702,
-          "percentile_rank": 55,
-          "overall_rank_percentage": "30",
+          "points": 59,
+          "total_points": 967,
+          "rank": 5490004,
+          "rank_sort": 5492009,
+          "overall_rank": 3351486,
+          "percentile_rank": 50,
+          "overall_rank_percentage": "29",
           "bank": 2,
           "value": 1023,
           "event_transfers": 0,
@@ -52374,13 +52523,13 @@
         {
           "gw": 17,
           "scores": {
-            "2023789": 51,
-            "2019453": 54,
+            "2023789": 70,
+            "2019453": 57,
             "2067578": 66,
-            "2026160": 72,
-            "2023013": 53,
-            "2024611": 43,
-            "2026484": 74
+            "2026160": 74,
+            "2023013": 61,
+            "2024611": 47,
+            "2026484": 83
           },
           "hits": {
             "2023789": 0,
@@ -52402,11 +52551,11 @@
           },
           "benchPoints": {
             "2023789": 18,
-            "2019453": 12,
-            "2067578": 24,
-            "2026160": 6,
+            "2019453": 13,
+            "2067578": 26,
+            "2026160": 17,
             "2023013": 12,
-            "2024611": 18,
+            "2024611": 20,
             "2026484": 9
           },
           "captainPoints": {
@@ -52420,13 +52569,13 @@
           },
           "chipsUsed": {},
           "seasonTotals": {
-            "2023789": 1024,
-            "2019453": 1002,
+            "2023789": 1043,
+            "2019453": 1005,
             "2067578": 999,
-            "2026160": 931,
-            "2023013": 908,
-            "2024611": 908,
-            "2026484": 655
+            "2026160": 933,
+            "2023013": 916,
+            "2024611": 912,
+            "2026484": 664
           }
         },
         {
@@ -53213,8 +53362,8 @@
         {
           "gw": 17,
           "scores": {
-            "2019453": 54,
-            "145847": 43
+            "2019453": 57,
+            "145847": 59
           },
           "hits": {
             "2019453": 0,
@@ -53225,7 +53374,7 @@
             "145847": 0
           },
           "benchPoints": {
-            "2019453": 12,
+            "2019453": 13,
             "145847": 12
           },
           "captainPoints": {
@@ -53234,8 +53383,8 @@
           },
           "chipsUsed": {},
           "seasonTotals": {
-            "2019453": 1002,
-            "145847": 951
+            "2019453": 1005,
+            "145847": 967
           }
         },
         {
@@ -76014,57 +76163,90 @@
       "1": [
         [
           "minutes",
-          26,
-          1
+          90,
+          2
         ]
       ],
       "4": [
         [
           "minutes",
-          26,
+          90,
+          2
+        ]
+      ],
+      "5": [
+        [
+          "minutes",
+          34,
           1
         ]
       ],
-      "5": [],
       "8": [
         [
           "minutes",
-          26,
+          56,
           1
+        ],
+        [
+          "yellow_cards",
+          1,
+          -1
         ]
       ],
       "12": [],
       "13": [
         [
           "minutes",
-          26,
+          90,
+          2
+        ]
+      ],
+      "14": [
+        [
+          "minutes",
+          20,
           1
+        ]
+      ],
+      "15": [
+        [
+          "minutes",
+          90,
+          2
+        ],
+        [
+          "assists",
+          1,
+          3
+        ],
+        [
+          "bonus",
+          1,
+          1
+        ]
+      ],
+      "25": [
+        [
+          "minutes",
+          4,
+          1
+        ]
+      ],
+      "26": [
+        [
+          "minutes",
+          85,
+          2
+        ],
+        [
+          "goals_scored",
+          1,
+          4
         ],
         [
           "bonus",
           3,
           3
-        ]
-      ],
-      "14": [],
-      "15": [
-        [
-          "minutes",
-          26,
-          1
-        ],
-        [
-          "bonus",
-          2,
-          2
-        ]
-      ],
-      "25": [],
-      "26": [
-        [
-          "minutes",
-          26,
-          1
         ]
       ],
       "28": [
@@ -76483,8 +76665,8 @@
       "204": [
         [
           "minutes",
-          26,
-          1
+          90,
+          2
         ]
       ],
       "212": [],
@@ -76492,8 +76674,8 @@
       "224": [
         [
           "minutes",
-          26,
-          1
+          66,
+          2
         ]
       ],
       "226": [
@@ -77150,7 +77332,12 @@
       "557": [
         [
           "minutes",
-          26,
+          69,
+          2
+        ],
+        [
+          "clean_sheets",
+          1,
           1
         ]
       ],
