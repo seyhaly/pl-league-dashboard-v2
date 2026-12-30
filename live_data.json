@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T20:10:47Z",
+  "lastUpdated": "2026-12-30T01:23:10Z",
   "currentGw": 18,
   "eventStatuses": {
     "1": {
@@ -205,7 +205,7 @@
           "bonus_added": false,
           "date": "2026-12-29",
           "event": 18,
-          "points": "l"
+          "points": "p"
         },
         {
           "bonus_added": false,
@@ -835,7 +835,7 @@
       "team_name": "Arsenal",
       "team_id": 1,
       "event_points": 0,
-      "now_cost": "6.8",
+      "now_cost": "6.9",
       "code": 184029,
       "opponent": "FUL",
       "opponent_short": "FUL",
@@ -1025,7 +1025,7 @@
       "team_name": "Arsenal",
       "team_id": 1,
       "event_points": 0,
-      "now_cost": "7.5",
+      "now_cost": "7.6",
       "code": 219847,
       "opponent": "FUL",
       "opponent_short": "FUL",
@@ -2241,7 +2241,7 @@
       "team_name": "Bournemouth",
       "team_id": 3,
       "event_points": 0,
-      "now_cost": "6.6",
+      "now_cost": "6.5",
       "code": 444102,
       "opponent": "CRY",
       "opponent_short": "CRY",
@@ -2773,7 +2773,7 @@
       "team_name": "Brentford",
       "team_id": 4,
       "event_points": 0,
-      "now_cost": "7.9",
+      "now_cost": "8.0",
       "code": 502500,
       "opponent": "COV",
       "opponent_short": "COV",
@@ -2924,15 +2924,15 @@
       "team": "BHA",
       "team_name": "Brighton",
       "team_id": 5,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "5.0",
       "code": 489639,
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "111": {
       "id": 111,
@@ -2950,8 +2950,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "113": {
       "id": 113,
@@ -2962,15 +2962,15 @@
       "team": "BHA",
       "team_name": "Brighton",
       "team_id": 5,
-      "event_points": 0,
+      "event_points": 3,
       "now_cost": "4.3",
       "code": 231416,
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 76,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "114": {
       "id": 114,
@@ -2988,8 +2988,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "115": {
       "id": 115,
@@ -3000,15 +3000,15 @@
       "team": "BHA",
       "team_name": "Brighton",
       "team_id": 5,
-      "event_points": 1,
-      "now_cost": "5.8",
+      "event_points": 2,
+      "now_cost": "5.9",
       "code": 465730,
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 67,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "116": {
       "id": 116,
@@ -3026,8 +3026,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "117": {
       "id": 117,
@@ -3045,8 +3045,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "118": {
       "id": 118,
@@ -3064,8 +3064,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "119": {
       "id": 119,
@@ -3076,15 +3076,15 @@
       "team": "BHA",
       "team_name": "Brighton",
       "team_id": 5,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "4.5",
       "code": 451490,
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 13,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "120": {
       "id": 120,
@@ -3102,8 +3102,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "121": {
       "id": 121,
@@ -3121,8 +3121,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "122": {
       "id": 122,
@@ -3133,15 +3133,15 @@
       "team": "BHA",
       "team_name": "Brighton",
       "team_id": 5,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.8",
       "code": 592031,
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 13,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "123": {
       "id": 123,
@@ -3152,15 +3152,15 @@
       "team": "BHA",
       "team_name": "Brighton",
       "team_id": 5,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "5.8",
       "code": 532529,
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 66,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "124": {
       "id": 124,
@@ -3171,15 +3171,15 @@
       "team": "BHA",
       "team_name": "Brighton",
       "team_id": 5,
-      "event_points": 4,
+      "event_points": 5,
       "now_cost": "6.4",
       "code": 60307,
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "125": {
       "id": 125,
@@ -3190,15 +3190,15 @@
       "team": "BHA",
       "team_name": "Brighton",
       "team_id": 5,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.1",
       "code": 463067,
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 8,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "126": {
       "id": 126,
@@ -3216,8 +3216,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "127": {
       "id": 127,
@@ -3228,15 +3228,15 @@
       "team": "BHA",
       "team_name": "Brighton",
       "team_id": 5,
-      "event_points": 1,
+      "event_points": 3,
       "now_cost": "5.1",
       "code": 514254,
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 76,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "128": {
       "id": 128,
@@ -3254,8 +3254,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "129": {
       "id": 129,
@@ -3266,15 +3266,15 @@
       "team": "BHA",
       "team_name": "Brighton",
       "team_id": 5,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.2",
       "code": 509416,
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 23,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "130": {
       "id": 130,
@@ -3291,9 +3291,9 @@
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 22,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "132": {
       "id": 132,
@@ -3311,8 +3311,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "133": {
       "id": 133,
@@ -3330,8 +3330,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "134": {
       "id": 134,
@@ -3343,14 +3343,14 @@
       "team_name": "Brighton",
       "team_id": 5,
       "event_points": 0,
-      "now_cost": "4.3",
+      "now_cost": "4.2",
       "code": 556637,
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "135": {
       "id": 135,
@@ -3368,8 +3368,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "137": {
       "id": 137,
@@ -3387,8 +3387,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "138": {
       "id": 138,
@@ -3405,9 +3405,9 @@
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 81,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "139": {
       "id": 139,
@@ -3425,8 +3425,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "328": {
       "id": 328,
@@ -3437,15 +3437,15 @@
       "team": "BHA",
       "team_name": "Brighton",
       "team_id": 5,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "4.9",
       "code": 222694,
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "504": {
       "id": 504,
@@ -3456,15 +3456,15 @@
       "team": "BHA",
       "team_name": "Brighton",
       "team_id": 5,
-      "event_points": 1,
-      "now_cost": "5.6",
+      "event_points": 4,
+      "now_cost": "5.7",
       "code": 610799,
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "594": {
       "id": 594,
@@ -3482,8 +3482,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "600": {
       "id": 600,
@@ -3501,8 +3501,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "605": {
       "id": 605,
@@ -3520,8 +3520,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "614": {
       "id": 614,
@@ -3532,15 +3532,15 @@
       "team": "BHA",
       "team_name": "Brighton",
       "team_id": 5,
-      "event_points": 1,
+      "event_points": 6,
       "now_cost": "4.5",
       "code": 512123,
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "624": {
       "id": 624,
@@ -3558,8 +3558,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "639": {
       "id": 639,
@@ -3570,15 +3570,15 @@
       "team": "BHA",
       "team_name": "Brighton",
       "team_id": 5,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "5.5",
       "code": 592984,
       "opponent": "TOT",
       "opponent_short": "TOT",
       "difficulty": 3,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "652": {
       "id": 652,
@@ -3596,8 +3596,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "658": {
       "id": 658,
@@ -3615,8 +3615,8 @@
       "opponent_short": "TOT",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "28": {
       "id": 28,
@@ -5680,7 +5680,7 @@
       "team_name": "Crystal Palace",
       "team_id": 8,
       "event_points": 0,
-      "now_cost": "4.9",
+      "now_cost": "4.8",
       "code": 450063,
       "opponent": "BOU",
       "opponent_short": "BOU",
@@ -5762,8 +5762,8 @@
       "opponent_short": "MCI",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "209": {
       "id": 209,
@@ -5774,15 +5774,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 3,
       "now_cost": "5.7",
       "code": 242898,
       "opponent": "MCI",
       "opponent_short": "MCI",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 78,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "226": {
       "id": 226,
@@ -5793,15 +5793,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
-      "now_cost": "5.5",
+      "event_points": 6,
+      "now_cost": "5.4",
       "code": 111234,
       "opponent": "MCI",
       "opponent_short": "MCI",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "227": {
       "id": 227,
@@ -5819,8 +5819,8 @@
       "opponent_short": "MCI",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "228": {
       "id": 228,
@@ -5838,8 +5838,8 @@
       "opponent_short": "MCI",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "229": {
       "id": 229,
@@ -5850,15 +5850,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 8,
       "now_cost": "6.1",
       "code": 17761,
       "opponent": "MCI",
       "opponent_short": "MCI",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "230": {
       "id": 230,
@@ -5869,15 +5869,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 6,
       "now_cost": "5.5",
       "code": 480455,
       "opponent": "MCI",
       "opponent_short": "MCI",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "231": {
       "id": 231,
@@ -5895,8 +5895,8 @@
       "opponent_short": "MCI",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "232": {
       "id": 232,
@@ -5907,15 +5907,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 6,
       "now_cost": "4.8",
       "code": 512462,
       "opponent": "MCI",
       "opponent_short": "MCI",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "233": {
       "id": 233,
@@ -5926,15 +5926,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 6,
       "now_cost": "4.4",
       "code": 224967,
       "opponent": "MCI",
       "opponent_short": "MCI",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "234": {
       "id": 234,
@@ -5952,8 +5952,8 @@
       "opponent_short": "MCI",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "235": {
       "id": 235,
@@ -5971,8 +5971,8 @@
       "opponent_short": "MCI",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "236": {
       "id": 236,
@@ -5983,15 +5983,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 3,
       "now_cost": "6.6",
       "code": 215413,
       "opponent": "MCI",
       "opponent_short": "MCI",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "238": {
       "id": 238,
@@ -6009,8 +6009,8 @@
       "opponent_short": "MCI",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "239": {
       "id": 239,
@@ -6021,15 +6021,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 3,
       "now_cost": "6.0",
       "code": 232928,
       "opponent": "MCI",
       "opponent_short": "MCI",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "242": {
       "id": 242,
@@ -6040,15 +6040,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 3,
       "now_cost": "5.4",
       "code": 550615,
       "opponent": "MCI",
       "opponent_short": "MCI",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "243": {
       "id": 243,
@@ -6059,15 +6059,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 3,
       "now_cost": "4.7",
       "code": 502697,
       "opponent": "MCI",
       "opponent_short": "MCI",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 84,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "244": {
       "id": 244,
@@ -6078,15 +6078,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 3,
       "now_cost": "5.0",
       "code": 609873,
       "opponent": "MCI",
       "opponent_short": "MCI",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 78,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "245": {
       "id": 245,
@@ -6104,8 +6104,8 @@
       "opponent_short": "MCI",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "246": {
       "id": 246,
@@ -6116,15 +6116,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "4.9",
       "code": 513466,
       "opponent": "MCI",
       "opponent_short": "MCI",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 5,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "247": {
       "id": 247,
@@ -6135,15 +6135,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.2",
       "code": 244860,
       "opponent": "MCI",
       "opponent_short": "MCI",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 11,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "248": {
       "id": 248,
@@ -6161,8 +6161,8 @@
       "opponent_short": "MCI",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "249": {
       "id": 249,
@@ -6173,15 +6173,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
-      "now_cost": "5.7",
+      "event_points": 1,
+      "now_cost": "5.6",
       "code": 586309,
       "opponent": "MCI",
       "opponent_short": "MCI",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 11,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "649": {
       "id": 649,
@@ -6199,8 +6199,8 @@
       "opponent_short": "MCI",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "654": {
       "id": 654,
@@ -6218,8 +6218,8 @@
       "opponent_short": "MCI",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "676": {
       "id": 676,
@@ -6237,8 +6237,8 @@
       "opponent_short": "MCI",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "250": {
       "id": 250,
@@ -6402,7 +6402,7 @@
       "team_name": "Fulham",
       "team_id": 10,
       "event_points": 0,
-      "now_cost": "4.5",
+      "now_cost": "4.4",
       "code": 166477,
       "opponent": "ARS",
       "opponent_short": "ARS",
@@ -6535,7 +6535,7 @@
       "team_name": "Fulham",
       "team_id": 10,
       "event_points": 0,
-      "now_cost": "5.1",
+      "now_cost": "5.0",
       "code": 577725,
       "opponent": "ARS",
       "opponent_short": "ARS",
@@ -6763,7 +6763,7 @@
       "team_name": "Fulham",
       "team_id": 10,
       "event_points": 0,
-      "now_cost": "4.3",
+      "now_cost": "4.2",
       "code": 442299,
       "opponent": "ARS",
       "opponent_short": "ARS",
@@ -6826,8 +6826,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "273": {
       "id": 273,
@@ -6845,8 +6845,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "274": {
       "id": 274,
@@ -6864,8 +6864,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "275": {
       "id": 275,
@@ -6883,8 +6883,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "276": {
       "id": 276,
@@ -6902,8 +6902,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "277": {
       "id": 277,
@@ -6914,15 +6914,15 @@
       "team": "HUL",
       "team_name": "Hull City",
       "team_id": 11,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "3.9",
       "code": 108416,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 68,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "278": {
       "id": 278,
@@ -6939,9 +6939,9 @@
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 45,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "279": {
       "id": 279,
@@ -6952,15 +6952,15 @@
       "team": "HUL",
       "team_name": "Hull City",
       "team_id": 11,
-      "event_points": 0,
+      "event_points": -1,
       "now_cost": "4.2",
       "code": 146426,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "280": {
       "id": 280,
@@ -6978,8 +6978,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "281": {
       "id": 281,
@@ -6997,8 +6997,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "282": {
       "id": 282,
@@ -7015,9 +7015,9 @@
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "283": {
       "id": 283,
@@ -7035,8 +7035,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "284": {
       "id": 284,
@@ -7054,8 +7054,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "285": {
       "id": 285,
@@ -7072,9 +7072,9 @@
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "286": {
       "id": 286,
@@ -7091,9 +7091,9 @@
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 57,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "287": {
       "id": 287,
@@ -7111,8 +7111,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "288": {
       "id": 288,
@@ -7130,8 +7130,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "289": {
       "id": 289,
@@ -7142,15 +7142,15 @@
       "team": "HUL",
       "team_name": "Hull City",
       "team_id": 11,
-      "event_points": 1,
+      "event_points": 3,
       "now_cost": "4.3",
       "code": 101282,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "290": {
       "id": 290,
@@ -7161,15 +7161,15 @@
       "team": "HUL",
       "team_name": "Hull City",
       "team_id": 11,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "4.5",
       "code": 243413,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "291": {
       "id": 291,
@@ -7187,8 +7187,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "292": {
       "id": 292,
@@ -7206,8 +7206,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "293": {
       "id": 293,
@@ -7225,8 +7225,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "294": {
       "id": 294,
@@ -7244,8 +7244,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "295": {
       "id": 295,
@@ -7263,8 +7263,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "296": {
       "id": 296,
@@ -7282,8 +7282,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "297": {
       "id": 297,
@@ -7301,8 +7301,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "298": {
       "id": 298,
@@ -7320,8 +7320,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "299": {
       "id": 299,
@@ -7339,8 +7339,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "340": {
       "id": 340,
@@ -7351,15 +7351,15 @@
       "team": "HUL",
       "team_name": "Hull City",
       "team_id": 11,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "5.0",
       "code": 462635,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 76,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "556": {
       "id": 556,
@@ -7377,8 +7377,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "563": {
       "id": 563,
@@ -7396,8 +7396,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "572": {
       "id": 572,
@@ -7409,14 +7409,14 @@
       "team_name": "Hull City",
       "team_id": 11,
       "event_points": 0,
-      "now_cost": "4.7",
+      "now_cost": "4.8",
       "code": 473284,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "574": {
       "id": 574,
@@ -7427,15 +7427,15 @@
       "team": "HUL",
       "team_name": "Hull City",
       "team_id": 11,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "4.7",
       "code": 552946,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 32,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "576": {
       "id": 576,
@@ -7453,8 +7453,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "585": {
       "id": 585,
@@ -7471,9 +7471,9 @@
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 21,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "586": {
       "id": 586,
@@ -7491,8 +7491,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "589": {
       "id": 589,
@@ -7510,8 +7510,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "617": {
       "id": 617,
@@ -7522,15 +7522,15 @@
       "team": "HUL",
       "team_name": "Hull City",
       "team_id": 11,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.0",
       "code": 490884,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 45,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "632": {
       "id": 632,
@@ -7547,9 +7547,9 @@
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 45,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "637": {
       "id": 637,
@@ -7567,8 +7567,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "638": {
       "id": 638,
@@ -7586,8 +7586,8 @@
       "opponent_short": "LEE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "642": {
       "id": 642,
@@ -7604,9 +7604,9 @@
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 45,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "645": {
       "id": 645,
@@ -7617,15 +7617,34 @@
       "team": "HUL",
       "team_name": "Hull City",
       "team_id": 11,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.0",
       "code": 647839,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 3,
+      "minutes": 14,
+      "match_status": "played",
+      "status_label": "✓ Played"
+    },
+    "692": {
+      "id": 692,
+      "web_name": "Robinson",
+      "first_name": "Ben",
+      "second_name": "Robinson",
+      "element_type": 2,
+      "team": "HUL",
+      "team_name": "Hull City",
+      "team_id": 11,
+      "event_points": 0,
+      "now_cost": "4.0",
+      "code": 669042,
+      "opponent": "LEE",
+      "opponent_short": "LEE",
+      "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "259": {
       "id": 259,
@@ -7979,7 +7998,7 @@
       "team_name": "Ipswich Town",
       "team_id": 12,
       "event_points": 0,
-      "now_cost": "5.3",
+      "now_cost": "5.2",
       "code": 543968,
       "opponent": "CHE",
       "opponent_short": "CHE",
@@ -8074,7 +8093,7 @@
       "team_name": "Ipswich Town",
       "team_id": 12,
       "event_points": 0,
-      "now_cost": "4.3",
+      "now_cost": "4.2",
       "code": 557012,
       "opponent": "CHE",
       "opponent_short": "CHE",
@@ -8320,15 +8339,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 0,
+      "event_points": 4,
       "now_cost": "6.1",
       "code": 153682,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 29,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "326": {
       "id": 326,
@@ -8346,8 +8365,8 @@
       "opponent_short": "HUL",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "327": {
       "id": 327,
@@ -8358,15 +8377,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "4.8",
       "code": 434752,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 11,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "329": {
       "id": 329,
@@ -8377,15 +8396,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 1,
+      "event_points": 6,
       "now_cost": "4.2",
       "code": 214225,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "330": {
       "id": 330,
@@ -8396,15 +8415,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 1,
+      "event_points": 6,
       "now_cost": "4.9",
       "code": 226182,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "331": {
       "id": 331,
@@ -8415,15 +8434,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "4.5",
       "code": 243526,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 23,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "332": {
       "id": 332,
@@ -8434,15 +8453,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 10,
+      "event_points": 12,
       "now_cost": "4.6",
       "code": 220627,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 66,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "333": {
       "id": 333,
@@ -8460,8 +8479,8 @@
       "opponent_short": "HUL",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "334": {
       "id": 334,
@@ -8472,15 +8491,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 1,
+      "event_points": 6,
       "now_cost": "5.5",
       "code": 522047,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "335": {
       "id": 335,
@@ -8491,15 +8510,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 0,
+      "event_points": 14,
       "now_cost": "5.9",
       "code": 466525,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 29,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "336": {
       "id": 336,
@@ -8510,15 +8529,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 1,
+      "event_points": 3,
       "now_cost": "5.6",
       "code": 435997,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 60,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "337": {
       "id": 337,
@@ -8536,8 +8555,8 @@
       "opponent_short": "HUL",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "338": {
       "id": 338,
@@ -8548,15 +8567,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 1,
+      "event_points": 3,
       "now_cost": "5.3",
       "code": 199598,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "339": {
       "id": 339,
@@ -8567,15 +8586,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 1,
+      "event_points": 11,
       "now_cost": "4.8",
       "code": 180135,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "341": {
       "id": 341,
@@ -8593,8 +8612,8 @@
       "opponent_short": "HUL",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "342": {
       "id": 342,
@@ -8612,8 +8631,8 @@
       "opponent_short": "HUL",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "343": {
       "id": 343,
@@ -8631,8 +8650,8 @@
       "opponent_short": "HUL",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "344": {
       "id": 344,
@@ -8650,8 +8669,8 @@
       "opponent_short": "HUL",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "345": {
       "id": 345,
@@ -8662,15 +8681,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 1,
+      "event_points": 3,
       "now_cost": "4.9",
       "code": 248056,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 60,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "346": {
       "id": 346,
@@ -8681,15 +8700,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 7,
-      "now_cost": "6.5",
+      "event_points": 6,
+      "now_cost": "6.6",
       "code": 177815,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 66,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "347": {
       "id": 347,
@@ -8700,15 +8719,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.2",
       "code": 174594,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 23,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "348": {
       "id": 348,
@@ -8726,8 +8745,8 @@
       "opponent_short": "HUL",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "349": {
       "id": 349,
@@ -8745,8 +8764,8 @@
       "opponent_short": "HUL",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "385": {
       "id": 385,
@@ -8757,15 +8776,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 1,
+      "event_points": 6,
       "now_cost": "5.2",
       "code": 432720,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "598": {
       "id": 598,
@@ -8776,15 +8795,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 2,
+      "event_points": 14,
       "now_cost": "4.5",
       "code": 173774,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
-      "minutes": 38,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "minutes": 78,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "603": {
       "id": 603,
@@ -8796,14 +8815,14 @@
       "team_name": "Leeds",
       "team_id": 13,
       "event_points": 0,
-      "now_cost": "4.0",
+      "now_cost": "3.9",
       "code": 643970,
       "opponent": "HUL",
       "opponent_short": "HUL",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "604": {
       "id": 604,
@@ -8821,8 +8840,8 @@
       "opponent_short": "HUL",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "625": {
       "id": 625,
@@ -8840,8 +8859,8 @@
       "opponent_short": "HUL",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "629": {
       "id": 629,
@@ -8859,8 +8878,8 @@
       "opponent_short": "HUL",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "641": {
       "id": 641,
@@ -8878,8 +8897,8 @@
       "opponent_short": "HUL",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "648": {
       "id": 648,
@@ -8897,8 +8916,8 @@
       "opponent_short": "HUL",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "687": {
       "id": 687,
@@ -8916,8 +8935,8 @@
       "opponent_short": "HUL",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (38')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "350": {
       "id": 350,
@@ -9233,7 +9252,7 @@
       "team_name": "Liverpool",
       "team_id": 14,
       "event_points": 0,
-      "now_cost": "8.1",
+      "now_cost": "8.0",
       "code": 494595,
       "opponent": "AVL",
       "opponent_short": "AVL",
@@ -9675,9 +9694,9 @@
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 26,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "237": {
       "id": 237,
@@ -9688,15 +9707,15 @@
       "team": "MCI",
       "team_name": "Man City",
       "team_id": 15,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.6",
       "code": 440993,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 26,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "384": {
       "id": 384,
@@ -9714,8 +9733,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "386": {
       "id": 386,
@@ -9733,8 +9752,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "387": {
       "id": 387,
@@ -9745,15 +9764,15 @@
       "team": "MCI",
       "team_name": "Man City",
       "team_id": 15,
-      "event_points": 0,
+      "event_points": 6,
       "now_cost": "6.1",
       "code": 472769,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "388": {
       "id": 388,
@@ -9764,15 +9783,15 @@
       "team": "MCI",
       "team_name": "Man City",
       "team_id": 15,
-      "event_points": 0,
+      "event_points": 10,
       "now_cost": "5.8",
       "code": 209036,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "389": {
       "id": 389,
@@ -9783,15 +9802,15 @@
       "team": "MCI",
       "team_name": "Man City",
       "team_id": 15,
-      "event_points": 0,
+      "event_points": 6,
       "now_cost": "5.9",
       "code": 465351,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 63,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "390": {
       "id": 390,
@@ -9802,15 +9821,15 @@
       "team": "MCI",
       "team_name": "Man City",
       "team_id": 15,
-      "event_points": 0,
+      "event_points": 7,
       "now_cost": "5.4",
       "code": 171314,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "391": {
       "id": 391,
@@ -9828,8 +9847,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "392": {
       "id": 392,
@@ -9847,8 +9866,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "393": {
       "id": 393,
@@ -9859,15 +9878,15 @@
       "team": "MCI",
       "team_name": "Man City",
       "team_id": 15,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.3",
       "code": 578153,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 26,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "394": {
       "id": 394,
@@ -9885,8 +9904,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "395": {
       "id": 395,
@@ -9904,8 +9923,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "396": {
       "id": 396,
@@ -9923,8 +9942,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "397": {
       "id": 397,
@@ -9935,15 +9954,15 @@
       "team": "MCI",
       "team_name": "Man City",
       "team_id": 15,
-      "event_points": 0,
+      "event_points": 3,
       "now_cost": "8.1",
       "code": 437730,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "398": {
       "id": 398,
@@ -9961,8 +9980,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "399": {
       "id": 399,
@@ -9973,15 +9992,15 @@
       "team": "MCI",
       "team_name": "Man City",
       "team_id": 15,
-      "event_points": 0,
+      "event_points": 3,
       "now_cost": "7.4",
       "code": 466052,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 63,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "400": {
       "id": 400,
@@ -9992,15 +10011,15 @@
       "team": "MCI",
       "team_name": "Man City",
       "team_id": 15,
-      "event_points": 0,
+      "event_points": 2,
       "now_cost": "7.4",
       "code": 248875,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 63,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "402": {
       "id": 402,
@@ -10018,8 +10037,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "404": {
       "id": 404,
@@ -10037,8 +10056,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "406": {
       "id": 406,
@@ -10056,8 +10075,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "407": {
       "id": 407,
@@ -10075,8 +10094,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "408": {
       "id": 408,
@@ -10094,8 +10113,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "409": {
       "id": 409,
@@ -10113,8 +10132,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "410": {
       "id": 410,
@@ -10132,8 +10151,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "411": {
       "id": 411,
@@ -10144,15 +10163,15 @@
       "team": "MCI",
       "team_name": "Man City",
       "team_id": 15,
-      "event_points": 0,
+      "event_points": 2,
       "now_cost": "15.9",
       "code": 223094,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "481": {
       "id": 481,
@@ -10163,15 +10182,15 @@
       "team": "MCI",
       "team_name": "Man City",
       "team_id": 15,
-      "event_points": 0,
+      "event_points": 3,
       "now_cost": "6.2",
       "code": 215379,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "587": {
       "id": 587,
@@ -10182,15 +10201,15 @@
       "team": "MCI",
       "team_name": "Man City",
       "team_id": 15,
-      "event_points": 0,
+      "event_points": 10,
       "now_cost": "4.9",
       "code": 106921,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "616": {
       "id": 616,
@@ -10201,15 +10220,15 @@
       "team": "MCI",
       "team_name": "Man City",
       "team_id": 15,
-      "event_points": 0,
+      "event_points": 3,
       "now_cost": "5.5",
       "code": 637238,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "621": {
       "id": 621,
@@ -10227,8 +10246,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "622": {
       "id": 622,
@@ -10246,8 +10265,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "628": {
       "id": 628,
@@ -10265,8 +10284,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "653": {
       "id": 653,
@@ -10284,8 +10303,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "yet_to_play",
-      "status_label": "⏳ Yet to Play"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "43": {
       "id": 43,
@@ -10639,7 +10658,7 @@
       "team_name": "Man Utd",
       "team_id": 16,
       "event_points": 0,
-      "now_cost": "11.7",
+      "now_cost": "11.8",
       "code": 141746,
       "opponent": "SUN",
       "opponent_short": "SUN",
@@ -10696,7 +10715,7 @@
       "team_name": "Man Utd",
       "team_id": 16,
       "event_points": 0,
-      "now_cost": "6.8",
+      "now_cost": "6.9",
       "code": 176297,
       "opponent": "SUN",
       "opponent_short": "SUN",
@@ -11095,7 +11114,7 @@
       "team_name": "Newcastle",
       "team_id": 17,
       "event_points": 0,
-      "now_cost": "5.0",
+      "now_cost": "4.9",
       "code": 220237,
       "opponent": "NFO",
       "opponent_short": "NFO",
@@ -11133,7 +11152,7 @@
       "team_name": "Newcastle",
       "team_id": 17,
       "event_points": 0,
-      "now_cost": "5.2",
+      "now_cost": "5.3",
       "code": 487838,
       "opponent": "NFO",
       "opponent_short": "NFO",
@@ -12234,15 +12253,15 @@
       "team": "TOT",
       "team_name": "Spurs",
       "team_id": 19,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "5.1",
       "code": 469142,
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "147": {
       "id": 147,
@@ -12260,8 +12279,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "401": {
       "id": 401,
@@ -12272,15 +12291,15 @@
       "team": "TOT",
       "team_name": "Spurs",
       "team_id": 19,
-      "event_points": 6,
+      "event_points": 7,
       "now_cost": "7.0",
       "code": 438234,
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 72,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "403": {
       "id": 403,
@@ -12298,8 +12317,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "455": {
       "id": 455,
@@ -12317,8 +12336,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "494": {
       "id": 494,
@@ -12336,8 +12355,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "495": {
       "id": 495,
@@ -12355,8 +12374,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "496": {
       "id": 496,
@@ -12367,15 +12386,15 @@
       "team": "TOT",
       "team_name": "Spurs",
       "team_id": 19,
-      "event_points": 2,
+      "event_points": 3,
       "now_cost": "4.5",
       "code": 485055,
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "497": {
       "id": 497,
@@ -12393,8 +12412,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "498": {
       "id": 498,
@@ -12405,15 +12424,15 @@
       "team": "TOT",
       "team_name": "Spurs",
       "team_id": 19,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.6",
       "code": 221466,
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 11,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "499": {
       "id": 499,
@@ -12430,9 +12449,9 @@
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "500": {
       "id": 500,
@@ -12450,8 +12469,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "502": {
       "id": 502,
@@ -12462,15 +12481,15 @@
       "team": "TOT",
       "team_name": "Spurs",
       "team_id": 19,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "4.3",
       "code": 122798,
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 78,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "503": {
       "id": 503,
@@ -12481,15 +12500,15 @@
       "team": "TOT",
       "team_name": "Spurs",
       "team_id": 19,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "5.0",
       "code": 491279,
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "505": {
       "id": 505,
@@ -12507,8 +12526,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "506": {
       "id": 506,
@@ -12526,8 +12545,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "507": {
       "id": 507,
@@ -12545,8 +12564,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "508": {
       "id": 508,
@@ -12564,8 +12583,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "509": {
       "id": 509,
@@ -12583,8 +12602,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "510": {
       "id": 510,
@@ -12602,8 +12621,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "511": {
       "id": 511,
@@ -12621,8 +12640,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "512": {
       "id": 512,
@@ -12640,8 +12659,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "513": {
       "id": 513,
@@ -12659,8 +12678,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "514": {
       "id": 514,
@@ -12677,9 +12696,9 @@
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 72,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "515": {
       "id": 515,
@@ -12696,9 +12715,9 @@
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 17,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "516": {
       "id": 516,
@@ -12709,15 +12728,15 @@
       "team": "TOT",
       "team_name": "Spurs",
       "team_id": 19,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.4",
       "code": 202993,
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 45,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "517": {
       "id": 517,
@@ -12735,8 +12754,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "518": {
       "id": 518,
@@ -12754,8 +12773,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "519": {
       "id": 519,
@@ -12772,9 +12791,9 @@
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 45,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "520": {
       "id": 520,
@@ -12785,15 +12804,15 @@
       "team": "TOT",
       "team_name": "Spurs",
       "team_id": 19,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "5.3",
       "code": 570526,
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 72,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "521": {
       "id": 521,
@@ -12811,8 +12830,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "522": {
       "id": 522,
@@ -12823,15 +12842,15 @@
       "team": "TOT",
       "team_name": "Spurs",
       "team_id": 19,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "4.8",
       "code": 547701,
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "523": {
       "id": 523,
@@ -12849,8 +12868,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "524": {
       "id": 524,
@@ -12868,8 +12887,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "525": {
       "id": 525,
@@ -12880,15 +12899,15 @@
       "team": "TOT",
       "team_name": "Spurs",
       "team_id": 19,
-      "event_points": 1,
+      "event_points": 4,
       "now_cost": "5.5",
       "code": 551226,
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
-      "minutes": 39,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "526": {
       "id": 526,
@@ -12899,15 +12918,15 @@
       "team": "TOT",
       "team_name": "Spurs",
       "team_id": 19,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.8",
       "code": 154566,
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 18,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "527": {
       "id": 527,
@@ -12925,8 +12944,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "528": {
       "id": 528,
@@ -12944,8 +12963,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "578": {
       "id": 578,
@@ -12963,8 +12982,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "601": {
       "id": 601,
@@ -12975,15 +12994,15 @@
       "team": "TOT",
       "team_name": "Spurs",
       "team_id": 19,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "4.4",
       "code": 611917,
       "opponent": "BHA",
       "opponent_short": "BHA",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "minutes": 17,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "671": {
       "id": 671,
@@ -13001,8 +13020,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "689": {
       "id": 689,
@@ -13020,8 +13039,8 @@
       "opponent_short": "BHA",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (39')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "501": {
       "id": 501,
@@ -25160,27 +25179,27 @@
       "106": 0,
       "107": 0,
       "108": 0,
-      "109": 1,
+      "109": 2,
       "110": 0,
       "111": 0,
-      "112": 1,
-      "113": 0,
+      "112": 2,
+      "113": 3,
       "114": 0,
-      "115": 1,
+      "115": 2,
       "116": 0,
       "117": 0,
       "118": 0,
-      "119": 0,
+      "119": 1,
       "120": 0,
       "121": 0,
-      "122": 0,
-      "123": 1,
-      "124": 4,
-      "125": 0,
+      "122": 1,
+      "123": 2,
+      "124": 5,
+      "125": 1,
       "126": 0,
-      "127": 1,
+      "127": 3,
       "128": 0,
-      "129": 0,
+      "129": 1,
       "130": 0,
       "131": 0,
       "132": 0,
@@ -25260,7 +25279,7 @@
       "206": 0,
       "207": 0,
       "208": 0,
-      "209": 0,
+      "209": 3,
       "210": 0,
       "211": 0,
       "212": 0,
@@ -25277,30 +25296,30 @@
       "223": 0,
       "224": 0,
       "225": 0,
-      "226": 0,
+      "226": 6,
       "227": 0,
       "228": 0,
-      "229": 0,
-      "230": 0,
+      "229": 8,
+      "230": 6,
       "231": 0,
-      "232": 0,
-      "233": 0,
+      "232": 6,
+      "233": 6,
       "234": 0,
       "235": 0,
-      "236": 0,
-      "237": 0,
+      "236": 3,
+      "237": 1,
       "238": 0,
-      "239": 0,
+      "239": 3,
       "240": 0,
       "241": 0,
-      "242": 0,
-      "243": 0,
-      "244": 0,
+      "242": 3,
+      "243": 3,
+      "244": 3,
       "245": 0,
-      "246": 0,
-      "247": 0,
+      "246": 1,
+      "247": 1,
       "248": 0,
-      "249": 0,
+      "249": 1,
       "250": 0,
       "251": 0,
       "252": 0,
@@ -25311,7 +25330,7 @@
       "257": 0,
       "258": 0,
       "259": 0,
-      "260": 0,
+      "260": 4,
       "261": 0,
       "262": 0,
       "263": 0,
@@ -25328,9 +25347,9 @@
       "274": 0,
       "275": 0,
       "276": 0,
-      "277": 0,
+      "277": 1,
       "278": 0,
-      "279": 0,
+      "279": -1,
       "280": 0,
       "281": 0,
       "282": 0,
@@ -25340,8 +25359,8 @@
       "286": 1,
       "287": 0,
       "288": 0,
-      "289": 1,
-      "290": 1,
+      "289": 3,
+      "290": 2,
       "291": 0,
       "292": 0,
       "293": 0,
@@ -25378,27 +25397,27 @@
       "324": 0,
       "325": 0,
       "326": 0,
-      "327": 0,
-      "328": 1,
-      "329": 1,
-      "330": 1,
-      "331": 0,
-      "332": 10,
+      "327": 1,
+      "328": 2,
+      "329": 6,
+      "330": 6,
+      "331": 1,
+      "332": 12,
       "333": 0,
-      "334": 1,
-      "335": 0,
-      "336": 1,
+      "334": 6,
+      "335": 14,
+      "336": 3,
       "337": 0,
-      "338": 1,
-      "339": 1,
-      "340": 1,
+      "338": 3,
+      "339": 11,
+      "340": 2,
       "341": 0,
       "342": 0,
       "343": 0,
       "344": 0,
-      "345": 1,
-      "346": 7,
-      "347": 0,
+      "345": 3,
+      "346": 6,
+      "347": 1,
       "348": 0,
       "349": 0,
       "350": 0,
@@ -25436,23 +25455,23 @@
       "382": 0,
       "383": 0,
       "384": 0,
-      "385": 1,
+      "385": 6,
       "386": 0,
-      "387": 0,
-      "388": 0,
-      "389": 0,
-      "390": 0,
+      "387": 6,
+      "388": 10,
+      "389": 6,
+      "390": 7,
       "391": 0,
       "392": 0,
-      "393": 0,
+      "393": 1,
       "394": 0,
       "395": 0,
       "396": 0,
-      "397": 0,
+      "397": 3,
       "398": 0,
-      "399": 0,
-      "400": 0,
-      "401": 6,
+      "399": 3,
+      "400": 2,
+      "401": 7,
       "402": 0,
       "403": 0,
       "404": 0,
@@ -25462,7 +25481,7 @@
       "408": 0,
       "409": 0,
       "410": 0,
-      "411": 0,
+      "411": 2,
       "412": 0,
       "413": 0,
       "414": 0,
@@ -25532,7 +25551,7 @@
       "478": 0,
       "479": 0,
       "480": 0,
-      "481": 0,
+      "481": 3,
       "482": 0,
       "483": 0,
       "484": 0,
@@ -25547,15 +25566,15 @@
       "493": 0,
       "494": 0,
       "495": 0,
-      "496": 2,
+      "496": 3,
       "497": 0,
-      "498": 0,
+      "498": 1,
       "499": 1,
       "500": 0,
       "501": 0,
-      "502": 1,
-      "503": 1,
-      "504": 1,
+      "502": 2,
+      "503": 2,
+      "504": 4,
       "505": 0,
       "506": 0,
       "507": 0,
@@ -25567,17 +25586,17 @@
       "513": 0,
       "514": 5,
       "515": 0,
-      "516": 0,
+      "516": 1,
       "517": 0,
       "518": 0,
       "519": 0,
-      "520": 1,
+      "520": 2,
       "521": 0,
-      "522": 1,
+      "522": 2,
       "523": 0,
       "524": 0,
-      "525": 1,
-      "526": 0,
+      "525": 4,
+      "526": 1,
       "527": 0,
       "528": 0,
       "529": 0,
@@ -25625,7 +25644,7 @@
       "571": 0,
       "572": 0,
       "573": 0,
-      "574": 0,
+      "574": 1,
       "575": 0,
       "576": 0,
       "577": 0,
@@ -25638,7 +25657,7 @@
       "584": 0,
       "585": 0,
       "586": 0,
-      "587": 0,
+      "587": 10,
       "588": 0,
       "589": 0,
       "590": 0,
@@ -25649,10 +25668,10 @@
       "595": 0,
       "596": 0,
       "597": 0,
-      "598": 2,
+      "598": 14,
       "599": 0,
       "600": 0,
-      "601": 0,
+      "601": 1,
       "602": 0,
       "603": 0,
       "604": 0,
@@ -25665,10 +25684,10 @@
       "611": 0,
       "612": 0,
       "613": 0,
-      "614": 1,
+      "614": 6,
       "615": 0,
-      "616": 0,
-      "617": 0,
+      "616": 3,
+      "617": 1,
       "618": 0,
       "619": 0,
       "620": 0,
@@ -25690,13 +25709,13 @@
       "636": 0,
       "637": 0,
       "638": 0,
-      "639": 1,
+      "639": 2,
       "640": 0,
       "641": 0,
       "642": 0,
       "643": 0,
       "644": 0,
-      "645": 0,
+      "645": 1,
       "646": 0,
       "647": 0,
       "648": 0,
@@ -25742,7 +25761,8 @@
       "688": 0,
       "689": 0,
       "690": 0,
-      "691": 0
+      "691": 0,
+      "692": 0
     }
   },
   "fixtures": [
@@ -25750,14 +25770,14 @@
       "code": 2645370,
       "event": 18,
       "finished": false,
-      "finished_provisional": false,
+      "finished_provisional": true,
       "id": 176,
       "kickoff_time": "2026-12-29T19:30:00Z",
-      "minutes": 38,
+      "minutes": 90,
       "provisional_start_time": false,
       "started": true,
       "team_a": 13,
-      "team_a_score": 2,
+      "team_a_score": 5,
       "team_h": 11,
       "team_h_score": 0,
       "stats": [
@@ -25765,19 +25785,36 @@
           "identifier": "goals_scored",
           "a": [
             {
+              "value": 2,
+              "element": 335
+            },
+            {
               "value": 1,
               "element": 332
             },
             {
               "value": 1,
               "element": 346
+            },
+            {
+              "value": 1,
+              "element": 598
             }
           ],
           "h": []
         },
         {
           "identifier": "assists",
-          "a": [],
+          "a": [
+            {
+              "value": 2,
+              "element": 339
+            },
+            {
+              "value": 1,
+              "element": 260
+            }
+          ],
           "h": []
         },
         {
@@ -25801,6 +25838,14 @@
           "h": [
             {
               "value": 1,
+              "element": 279
+            },
+            {
+              "value": 1,
+              "element": 289
+            },
+            {
+              "value": 1,
               "element": 642
             }
           ]
@@ -25814,7 +25859,7 @@
           "identifier": "saves",
           "a": [
             {
-              "value": 1,
+              "value": 2,
               "element": 385
             }
           ],
@@ -25830,14 +25875,14 @@
           "a": [
             {
               "value": 3,
-              "element": 332
+              "element": 335
             },
             {
               "value": 2,
-              "element": 346
+              "element": 339
             },
             {
-              "value": 1,
+              "value": 2,
               "element": 598
             }
           ],
@@ -25847,70 +25892,98 @@
           "identifier": "bps",
           "a": [
             {
-              "value": 22,
-              "element": 332
+              "value": 45,
+              "element": 335
             },
             {
-              "value": 20,
-              "element": 346
+              "value": 41,
+              "element": 339
             },
             {
-              "value": 10,
+              "value": 41,
               "element": 598
             },
             {
-              "value": 9,
-              "element": 334
+              "value": 37,
+              "element": 332
             },
             {
-              "value": 8,
-              "element": 345
-            },
-            {
-              "value": 7,
-              "element": 338
-            },
-            {
-              "value": 7,
-              "element": 385
-            },
-            {
-              "value": 6,
-              "element": 336
-            },
-            {
-              "value": 5,
+              "value": 35,
               "element": 330
             },
             {
-              "value": 4,
+              "value": 30,
+              "element": 385
+            },
+            {
+              "value": 29,
               "element": 329
             },
             {
+              "value": 26,
+              "element": 334
+            },
+            {
+              "value": 23,
+              "element": 346
+            },
+            {
+              "value": 15,
+              "element": 260
+            },
+            {
+              "value": 14,
+              "element": 338
+            },
+            {
+              "value": 10,
+              "element": 336
+            },
+            {
+              "value": 10,
+              "element": 345
+            },
+            {
+              "value": 4,
+              "element": 331
+            },
+            {
               "value": 3,
-              "element": 339
+              "element": 327
             }
           ],
           "h": [
+            {
+              "value": 10,
+              "element": 340
+            },
+            {
+              "value": 8,
+              "element": 290
+            },
+            {
+              "value": 7,
+              "element": 286
+            },
             {
               "value": 7,
               "element": 632
             },
             {
               "value": 5,
-              "element": 340
+              "element": 617
             },
             {
               "value": 4,
-              "element": 286
+              "element": 289
+            },
+            {
+              "value": 4,
+              "element": 645
             },
             {
               "value": 3,
-              "element": 290
-            },
-            {
-              "value": 1,
-              "element": 572
+              "element": 574
             },
             {
               "value": -2,
@@ -25918,18 +25991,26 @@
             },
             {
               "value": -3,
-              "element": 282
-            },
-            {
-              "value": -3,
-              "element": 285
-            },
-            {
-              "value": -4,
               "element": 277
             },
             {
-              "value": -4,
+              "value": -6,
+              "element": 585
+            },
+            {
+              "value": -7,
+              "element": 572
+            },
+            {
+              "value": -8,
+              "element": 282
+            },
+            {
+              "value": -11,
+              "element": 285
+            },
+            {
+              "value": -16,
               "element": 279
             }
           ]
@@ -25938,70 +26019,110 @@
           "identifier": "defensive_contribution",
           "a": [
             {
-              "value": 5,
-              "element": 338
+              "value": 9,
+              "element": 339
             },
             {
-              "value": 2,
+              "value": 8,
               "element": 330
             },
             {
-              "value": 2,
+              "value": 7,
+              "element": 338
+            },
+            {
+              "value": 6,
               "element": 598
             },
             {
-              "value": 1,
-              "element": 329
-            },
-            {
-              "value": 1,
+              "value": 5,
               "element": 334
             },
             {
+              "value": 3,
+              "element": 329
+            },
+            {
+              "value": 3,
+              "element": 336
+            },
+            {
+              "value": 2,
+              "element": 331
+            },
+            {
+              "value": 2,
+              "element": 345
+            },
+            {
               "value": 1,
-              "element": 339
+              "element": 332
+            },
+            {
+              "value": 1,
+              "element": 335
             }
           ],
           "h": [
             {
-              "value": 4,
+              "value": 12,
+              "element": 289
+            },
+            {
+              "value": 7,
+              "element": 278
+            },
+            {
+              "value": 7,
+              "element": 290
+            },
+            {
+              "value": 6,
               "element": 277
             },
             {
-              "value": 4,
+              "value": 6,
               "element": 279
             },
             {
-              "value": 4,
-              "element": 642
-            },
-            {
-              "value": 3,
-              "element": 285
-            },
-            {
-              "value": 3,
+              "value": 6,
               "element": 286
             },
             {
-              "value": 3,
-              "element": 289
+              "value": 6,
+              "element": 642
+            },
+            {
+              "value": 5,
+              "element": 340
+            },
+            {
+              "value": 4,
+              "element": 282
+            },
+            {
+              "value": 4,
+              "element": 285
+            },
+            {
+              "value": 4,
+              "element": 574
             },
             {
               "value": 3,
               "element": 632
             },
             {
-              "value": 2,
-              "element": 340
+              "value": 1,
+              "element": 585
             },
             {
               "value": 1,
-              "element": 282
+              "element": 617
             },
             {
               "value": 1,
-              "element": 290
+              "element": 645
             }
           ]
         }
@@ -26014,10 +26135,10 @@
       "code": 2645374,
       "event": 18,
       "finished": false,
-      "finished_provisional": false,
+      "finished_provisional": true,
       "id": 180,
       "kickoff_time": "2026-12-29T19:30:00Z",
-      "minutes": 39,
+      "minutes": 90,
       "provisional_start_time": false,
       "started": true,
       "team_a": 5,
@@ -26076,12 +26197,32 @@
             {
               "value": 1,
               "element": 113
+            },
+            {
+              "value": 1,
+              "element": 127
+            },
+            {
+              "value": 1,
+              "element": 130
+            },
+            {
+              "value": 1,
+              "element": 138
             }
           ],
           "h": [
             {
               "value": 1,
               "element": 401
+            },
+            {
+              "value": 1,
+              "element": 499
+            },
+            {
+              "value": 1,
+              "element": 515
             },
             {
               "value": 1,
@@ -26096,10 +26237,15 @@
         },
         {
           "identifier": "saves",
-          "a": [],
+          "a": [
+            {
+              "value": 2,
+              "element": 109
+            }
+          ],
           "h": [
             {
-              "value": 3,
+              "value": 4,
               "element": 496
             }
           ]
@@ -26110,16 +26256,16 @@
             {
               "value": 3,
               "element": 138
+            },
+            {
+              "value": 2,
+              "element": 614
             }
           ],
           "h": [
             {
               "value": 2,
               "element": 401
-            },
-            {
-              "value": 1,
-              "element": 514
             }
           ]
         },
@@ -26127,48 +26273,68 @@
           "identifier": "bps",
           "a": [
             {
-              "value": 31,
+              "value": 36,
               "element": 138
             },
             {
-              "value": 14,
+              "value": 28,
               "element": 614
             },
             {
-              "value": 13,
+              "value": 23,
               "element": 124
             },
             {
-              "value": 5,
+              "value": 14,
+              "element": 504
+            },
+            {
+              "value": 13,
+              "element": 639
+            },
+            {
+              "value": 12,
+              "element": 113
+            },
+            {
+              "value": 11,
+              "element": 109
+            },
+            {
+              "value": 9,
+              "element": 115
+            },
+            {
+              "value": 8,
+              "element": 123
+            },
+            {
+              "value": 7,
+              "element": 328
+            },
+            {
+              "value": 6,
+              "element": 122
+            },
+            {
+              "value": 6,
               "element": 127
             },
             {
               "value": 4,
-              "element": 639
+              "element": 119
+            },
+            {
+              "value": 4,
+              "element": 125
             },
             {
               "value": 3,
-              "element": 115
+              "element": 129
             },
             {
-              "value": 1,
-              "element": 113
-            },
-            {
-              "value": 1,
-              "element": 123
-            },
-            {
-              "value": -1,
-              "element": 109
-            },
-            {
-              "value": -1,
-              "element": 328
-            },
-            {
-              "value": -1,
-              "element": 504
+              "value": 3,
+              "element": 130
             }
           ],
           "h": [
@@ -26177,39 +26343,59 @@
               "element": 401
             },
             {
-              "value": 21,
+              "value": 27,
               "element": 514
             },
             {
-              "value": 11,
+              "value": 20,
               "element": 496
             },
             {
-              "value": 5,
+              "value": 17,
               "element": 503
             },
             {
-              "value": 4,
+              "value": 14,
               "element": 525
             },
             {
-              "value": 3,
+              "value": 13,
               "element": 112
             },
             {
-              "value": 3,
+              "value": 11,
+              "element": 502
+            },
+            {
+              "value": 10,
               "element": 522
             },
             {
-              "value": 2,
+              "value": 8,
               "element": 520
             },
             {
-              "value": 1,
+              "value": 6,
               "element": 499
             },
             {
-              "value": -2,
+              "value": 5,
+              "element": 516
+            },
+            {
+              "value": 4,
+              "element": 498
+            },
+            {
+              "value": 3,
+              "element": 526
+            },
+            {
+              "value": 1,
+              "element": 601
+            },
+            {
+              "value": -1,
               "element": 519
             }
           ]
@@ -26218,49 +26404,81 @@
           "identifier": "defensive_contribution",
           "a": [
             {
-              "value": 8,
-              "element": 127
-            },
-            {
-              "value": 4,
-              "element": 113
-            },
-            {
-              "value": 4,
+              "value": 16,
               "element": 614
             },
             {
-              "value": 3,
-              "element": 138
+              "value": 14,
+              "element": 127
             },
             {
-              "value": 3,
+              "value": 12,
+              "element": 113
+            },
+            {
+              "value": 11,
               "element": 504
             },
             {
-              "value": 2,
+              "value": 8,
+              "element": 138
+            },
+            {
+              "value": 7,
               "element": 124
             },
             {
-              "value": 2,
+              "value": 7,
+              "element": 639
+            },
+            {
+              "value": 5,
               "element": 328
             },
             {
-              "value": 1,
+              "value": 4,
               "element": 123
             },
             {
+              "value": 3,
+              "element": 115
+            },
+            {
+              "value": 2,
+              "element": 129
+            },
+            {
+              "value": 2,
+              "element": 130
+            },
+            {
               "value": 1,
-              "element": 639
+              "element": 119
+            },
+            {
+              "value": 1,
+              "element": 122
             }
           ],
           "h": [
             {
-              "value": 6,
+              "value": 13,
+              "element": 525
+            },
+            {
+              "value": 10,
+              "element": 522
+            },
+            {
+              "value": 9,
               "element": 112
             },
             {
-              "value": 5,
+              "value": 9,
+              "element": 503
+            },
+            {
+              "value": 7,
               "element": 502
             },
             {
@@ -26269,31 +26487,35 @@
             },
             {
               "value": 5,
-              "element": 525
+              "element": 516
             },
             {
-              "value": 4,
+              "value": 5,
               "element": 520
             },
             {
-              "value": 3,
-              "element": 503
-            },
-            {
-              "value": 2,
+              "value": 4,
               "element": 401
             },
             {
-              "value": 2,
+              "value": 4,
               "element": 519
             },
             {
-              "value": 2,
-              "element": 522
+              "value": 3,
+              "element": 498
+            },
+            {
+              "value": 3,
+              "element": 499
             },
             {
               "value": 1,
-              "element": 499
+              "element": 515
+            },
+            {
+              "value": 1,
+              "element": 526
             }
           ]
         }
@@ -26306,17 +26528,317 @@
       "code": 2645368,
       "event": 18,
       "finished": false,
-      "finished_provisional": false,
+      "finished_provisional": true,
       "id": 174,
       "kickoff_time": "2026-12-29T20:15:00Z",
-      "minutes": 0,
+      "minutes": 90,
       "provisional_start_time": false,
-      "started": false,
+      "started": true,
       "team_a": 15,
-      "team_a_score": null,
+      "team_a_score": 0,
       "team_h": 9,
-      "team_h_score": null,
-      "stats": [],
+      "team_h_score": 0,
+      "stats": [
+        {
+          "identifier": "goals_scored",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "assists",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "own_goals",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "penalties_saved",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "penalties_missed",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "yellow_cards",
+          "a": [
+            {
+              "value": 1,
+              "element": 155
+            },
+            {
+              "value": 1,
+              "element": 400
+            }
+          ],
+          "h": []
+        },
+        {
+          "identifier": "red_cards",
+          "a": [],
+          "h": []
+        },
+        {
+          "identifier": "saves",
+          "a": [
+            {
+              "value": 3,
+              "element": 587
+            }
+          ],
+          "h": [
+            {
+              "value": 2,
+              "element": 226
+            }
+          ]
+        },
+        {
+          "identifier": "bonus",
+          "a": [
+            {
+              "value": 3,
+              "element": 587
+            },
+            {
+              "value": 2,
+              "element": 388
+            },
+            {
+              "value": 1,
+              "element": 390
+            }
+          ],
+          "h": []
+        },
+        {
+          "identifier": "bps",
+          "a": [
+            {
+              "value": 33,
+              "element": 587
+            },
+            {
+              "value": 30,
+              "element": 388
+            },
+            {
+              "value": 29,
+              "element": 390
+            },
+            {
+              "value": 26,
+              "element": 387
+            },
+            {
+              "value": 22,
+              "element": 389
+            },
+            {
+              "value": 20,
+              "element": 481
+            },
+            {
+              "value": 14,
+              "element": 399
+            },
+            {
+              "value": 13,
+              "element": 616
+            },
+            {
+              "value": 7,
+              "element": 237
+            },
+            {
+              "value": 7,
+              "element": 397
+            },
+            {
+              "value": 5,
+              "element": 411
+            },
+            {
+              "value": 4,
+              "element": 393
+            },
+            {
+              "value": 4,
+              "element": 400
+            },
+            {
+              "value": 1,
+              "element": 155
+            }
+          ],
+          "h": [
+            {
+              "value": 27,
+              "element": 226
+            },
+            {
+              "value": 24,
+              "element": 229
+            },
+            {
+              "value": 23,
+              "element": 233
+            },
+            {
+              "value": 22,
+              "element": 230
+            },
+            {
+              "value": 21,
+              "element": 232
+            },
+            {
+              "value": 18,
+              "element": 236
+            },
+            {
+              "value": 18,
+              "element": 242
+            },
+            {
+              "value": 17,
+              "element": 239
+            },
+            {
+              "value": 12,
+              "element": 243
+            },
+            {
+              "value": 11,
+              "element": 244
+            },
+            {
+              "value": 5,
+              "element": 209
+            },
+            {
+              "value": 3,
+              "element": 247
+            },
+            {
+              "value": 3,
+              "element": 249
+            },
+            {
+              "value": 2,
+              "element": 246
+            }
+          ]
+        },
+        {
+          "identifier": "defensive_contribution",
+          "a": [
+            {
+              "value": 10,
+              "element": 388
+            },
+            {
+              "value": 9,
+              "element": 390
+            },
+            {
+              "value": 9,
+              "element": 616
+            },
+            {
+              "value": 7,
+              "element": 387
+            },
+            {
+              "value": 6,
+              "element": 155
+            },
+            {
+              "value": 6,
+              "element": 399
+            },
+            {
+              "value": 6,
+              "element": 481
+            },
+            {
+              "value": 5,
+              "element": 411
+            },
+            {
+              "value": 4,
+              "element": 400
+            },
+            {
+              "value": 3,
+              "element": 237
+            },
+            {
+              "value": 3,
+              "element": 397
+            },
+            {
+              "value": 2,
+              "element": 389
+            }
+          ],
+          "h": [
+            {
+              "value": 13,
+              "element": 229
+            },
+            {
+              "value": 10,
+              "element": 236
+            },
+            {
+              "value": 10,
+              "element": 239
+            },
+            {
+              "value": 10,
+              "element": 242
+            },
+            {
+              "value": 10,
+              "element": 244
+            },
+            {
+              "value": 8,
+              "element": 243
+            },
+            {
+              "value": 4,
+              "element": 233
+            },
+            {
+              "value": 3,
+              "element": 230
+            },
+            {
+              "value": 2,
+              "element": 232
+            },
+            {
+              "value": 2,
+              "element": 247
+            },
+            {
+              "value": 1,
+              "element": 209
+            },
+            {
+              "value": 1,
+              "element": 246
+            }
+          ]
+        }
+      ],
       "team_h_difficulty": 4,
       "team_a_difficulty": 3,
       "pulse_id": 0
@@ -29098,18 +29620,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 18,
-          "points": 0,
-          "total_points": 916,
-          "rank": null,
-          "rank_sort": null,
-          "overall_rank": 5259600,
-          "percentile_rank": null,
-          "overall_rank_percentage": null,
+          "points": 17,
+          "total_points": 933,
+          "rank": 4222473,
+          "rank_sort": 4300869,
+          "overall_rank": 5209290,
+          "percentile_rank": 40,
+          "overall_rank_percentage": "46",
           "bank": 2,
           "value": 1026,
           "event_transfers": 0,
           "event_transfers_cost": 0,
-          "points_on_bench": 0
+          "points_on_bench": 5
         },
         "automatic_subs": []
       }
@@ -31719,18 +32241,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 18,
-          "points": 0,
-          "total_points": 999,
-          "rank": null,
-          "rank_sort": null,
-          "overall_rank": 2316150,
-          "percentile_rank": null,
-          "overall_rank_percentage": null,
+          "points": 15,
+          "total_points": 1010,
+          "rank": 5944733,
+          "rank_sort": 5960596,
+          "overall_rank": 2502183,
+          "percentile_rank": 55,
+          "overall_rank_percentage": "22",
           "bank": 36,
           "value": 1042,
           "event_transfers": 2,
           "event_transfers_cost": 4,
-          "points_on_bench": 0
+          "points_on_bench": 15
         },
         "automatic_subs": []
       }
@@ -34293,13 +34815,13 @@
         "active_chip": null,
         "entry_history": {
           "event": 18,
-          "points": 0,
-          "total_points": 1043,
-          "rank": null,
-          "rank_sort": null,
-          "overall_rank": 1086497,
-          "percentile_rank": null,
-          "overall_rank_percentage": null,
+          "points": 27,
+          "total_points": 1070,
+          "rank": 794040,
+          "rank_sort": 804799,
+          "overall_rank": 877102,
+          "percentile_rank": 10,
+          "overall_rank_percentage": "8",
           "bank": 12,
           "value": 1027,
           "event_transfers": 1,
@@ -36882,18 +37404,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 18,
-          "points": 0,
-          "total_points": 933,
-          "rank": null,
-          "rank_sort": null,
-          "overall_rank": 4665549,
-          "percentile_rank": null,
-          "overall_rank_percentage": null,
+          "points": 25,
+          "total_points": 958,
+          "rank": 1224481,
+          "rank_sort": 1242626,
+          "overall_rank": 4341085,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "38",
           "bank": 21,
           "value": 1014,
           "event_transfers": 1,
           "event_transfers_cost": 0,
-          "points_on_bench": 0
+          "points_on_bench": 2
         },
         "automatic_subs": []
       }
@@ -39516,18 +40038,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 18,
-          "points": 0,
-          "total_points": 915,
-          "rank": null,
-          "rank_sort": null,
-          "overall_rank": 5291474,
-          "percentile_rank": null,
-          "overall_rank_percentage": null,
+          "points": 11,
+          "total_points": 926,
+          "rank": 7879860,
+          "rank_sort": 7942374,
+          "overall_rank": 5443260,
+          "percentile_rank": 70,
+          "overall_rank_percentage": "48",
           "bank": 28,
           "value": 1035,
           "event_transfers": 0,
           "event_transfers_cost": 0,
-          "points_on_bench": 0
+          "points_on_bench": 8
         },
         "automatic_subs": []
       }
@@ -42098,18 +42620,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 18,
-          "points": 0,
-          "total_points": 1005,
-          "rank": null,
-          "rank_sort": null,
-          "overall_rank": 2119051,
-          "percentile_rank": null,
-          "overall_rank_percentage": null,
+          "points": 24,
+          "total_points": 1029,
+          "rank": 1497595,
+          "rank_sort": 1506255,
+          "overall_rank": 1894104,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "17",
           "bank": 9,
           "value": 1018,
           "event_transfers": 1,
           "event_transfers_cost": 0,
-          "points_on_bench": 0
+          "points_on_bench": 11
         },
         "automatic_subs": []
       }
@@ -44659,18 +45181,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 18,
-          "points": 0,
-          "total_points": 664,
-          "rank": null,
-          "rank_sort": null,
-          "overall_rank": 10363900,
-          "percentile_rank": null,
-          "overall_rank_percentage": null,
+          "points": 26,
+          "total_points": 690,
+          "rank": 866682,
+          "rank_sort": 884041,
+          "overall_rank": 10253923,
+          "percentile_rank": 10,
+          "overall_rank_percentage": "90",
           "bank": 25,
           "value": 1052,
           "event_transfers": 0,
           "event_transfers_cost": 0,
-          "points_on_bench": 0
+          "points_on_bench": 1
         },
         "automatic_subs": []
       }
@@ -47248,18 +47770,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 18,
-          "points": 0,
-          "total_points": 967,
-          "rank": null,
-          "rank_sort": null,
-          "overall_rank": 3410037,
-          "percentile_rank": null,
-          "overall_rank_percentage": null,
+          "points": 1,
+          "total_points": 968,
+          "rank": 11347092,
+          "rank_sort": 11347097,
+          "overall_rank": 3965148,
+          "percentile_rank": 100,
+          "overall_rank_percentage": "35",
           "bank": 0,
           "value": 1023,
           "event_transfers": 3,
           "event_transfers_cost": 0,
-          "points_on_bench": 0
+          "points_on_bench": 5
         },
         "automatic_subs": []
       }
@@ -51567,13 +52089,13 @@
         {
           "gw": 18,
           "scores": {
-            "2023789": 0,
-            "2019453": 0,
-            "2067578": 0,
-            "2026160": 0,
-            "2023013": 0,
-            "2024611": 0,
-            "2026484": 0
+            "2023789": 27,
+            "2019453": 24,
+            "2067578": 15,
+            "2026160": 25,
+            "2023013": 17,
+            "2024611": 11,
+            "2026484": 26
           },
           "hits": {
             "2023789": 0,
@@ -51595,31 +52117,31 @@
           },
           "benchPoints": {
             "2023789": 0,
-            "2019453": 0,
-            "2067578": 0,
-            "2026160": 0,
-            "2023013": 0,
-            "2024611": 0,
-            "2026484": 0
+            "2019453": 11,
+            "2067578": 15,
+            "2026160": 2,
+            "2023013": 5,
+            "2024611": 8,
+            "2026484": 1
           },
           "captainPoints": {
-            "2023789": 0,
-            "2019453": 0,
-            "2067578": 0,
-            "2026160": 0,
-            "2023013": 0,
-            "2024611": 0,
-            "2026484": 0
+            "2023789": 4,
+            "2019453": 4,
+            "2067578": 4,
+            "2026160": 4,
+            "2023013": 4,
+            "2024611": 4,
+            "2026484": 4
           },
           "chipsUsed": {},
           "seasonTotals": {
-            "2023789": 1043,
-            "2019453": 1005,
-            "2067578": 999,
-            "2026160": 933,
-            "2023013": 916,
-            "2024611": 915,
-            "2026484": 664
+            "2023789": 1070,
+            "2019453": 1029,
+            "2067578": 1010,
+            "2026160": 958,
+            "2023013": 933,
+            "2024611": 926,
+            "2026484": 690
           }
         },
         {
@@ -52424,8 +52946,8 @@
         {
           "gw": 18,
           "scores": {
-            "2019453": 0,
-            "145847": 0
+            "2019453": 24,
+            "145847": 1
           },
           "hits": {
             "2019453": 0,
@@ -52436,17 +52958,17 @@
             "145847": 3
           },
           "benchPoints": {
-            "2019453": 0,
-            "145847": 0
+            "2019453": 11,
+            "145847": 5
           },
           "captainPoints": {
-            "2019453": 0,
+            "2019453": 4,
             "145847": 0
           },
           "chipsUsed": {},
           "seasonTotals": {
-            "2019453": 1005,
-            "145847": 967
+            "2019453": 1029,
+            "145847": 968
           }
         },
         {
@@ -76593,30 +77115,30 @@
       "109": [
         [
           "minutes",
-          39,
-          1
+          90,
+          2
         ]
       ],
       "111": [],
       "112": [
         [
           "minutes",
-          39,
-          1
+          90,
+          2
         ]
       ],
       "115": [
         [
           "minutes",
-          39,
-          1
+          67,
+          2
         ]
       ],
       "124": [
         [
           "minutes",
-          39,
-          1
+          90,
+          2
         ],
         [
           "assists",
@@ -76627,20 +77149,35 @@
       "127": [
         [
           "minutes",
-          39,
-          1
+          76,
+          2
+        ],
+        [
+          "yellow_cards",
+          1,
+          -1
+        ],
+        [
+          "defensive_contribution",
+          14,
+          2
         ]
       ],
       "138": [
         [
           "minutes",
-          39,
-          1
+          81,
+          2
         ],
         [
           "goals_scored",
           1,
           4
+        ],
+        [
+          "yellow_cards",
+          1,
+          -1
         ],
         [
           "bonus",
@@ -76665,57 +77202,134 @@
       "212": [],
       "223": [],
       "224": [],
-      "226": [],
-      "229": [],
+      "226": [
+        [
+          "minutes",
+          90,
+          2
+        ],
+        [
+          "clean_sheets",
+          1,
+          4
+        ]
+      ],
+      "229": [
+        [
+          "minutes",
+          90,
+          2
+        ],
+        [
+          "clean_sheets",
+          1,
+          4
+        ],
+        [
+          "defensive_contribution",
+          13,
+          2
+        ]
+      ],
       "231": [],
-      "233": [],
-      "237": [],
-      "244": [],
-      "249": [],
+      "233": [
+        [
+          "minutes",
+          90,
+          2
+        ],
+        [
+          "clean_sheets",
+          1,
+          4
+        ]
+      ],
+      "237": [
+        [
+          "minutes",
+          26,
+          1
+        ]
+      ],
+      "244": [
+        [
+          "minutes",
+          78,
+          2
+        ],
+        [
+          "clean_sheets",
+          1,
+          1
+        ]
+      ],
+      "249": [
+        [
+          "minutes",
+          11,
+          1
+        ]
+      ],
       "250": [],
       "259": [],
-      "260": [],
+      "260": [
+        [
+          "minutes",
+          29,
+          1
+        ],
+        [
+          "assists",
+          1,
+          3
+        ]
+      ],
       "272": [],
       "277": [
         [
           "minutes",
-          38,
-          1
+          68,
+          2
         ],
         [
           "goals_conceded",
-          2,
+          3,
           -1
         ]
       ],
       "279": [
         [
           "minutes",
-          38,
-          1
+          90,
+          2
         ],
         [
           "goals_conceded",
-          2,
+          5,
+          -2
+        ],
+        [
+          "yellow_cards",
+          1,
           -1
         ]
       ],
       "282": [
         [
           "minutes",
-          38,
-          1
+          90,
+          2
         ],
         [
           "goals_conceded",
-          2,
-          -1
+          5,
+          -2
         ]
       ],
       "286": [
         [
           "minutes",
-          38,
+          57,
           1
         ]
       ],
@@ -76730,16 +77344,27 @@
       "330": [
         [
           "minutes",
-          38,
+          90,
+          2
+        ],
+        [
+          "clean_sheets",
+          1,
+          4
+        ]
+      ],
+      "331": [
+        [
+          "minutes",
+          23,
           1
         ]
       ],
-      "331": [],
       "332": [
         [
           "minutes",
-          38,
-          1
+          66,
+          2
         ],
         [
           "goals_scored",
@@ -76747,41 +77372,56 @@
           6
         ],
         [
-          "bonus",
-          3,
-          3
+          "clean_sheets",
+          1,
+          4
         ]
       ],
       "334": [
         [
           "minutes",
-          38,
-          1
+          90,
+          2
+        ],
+        [
+          "clean_sheets",
+          1,
+          4
         ]
       ],
       "337": [],
       "339": [
         [
           "minutes",
-          38,
-          1
-        ]
-      ],
-      "346": [
-        [
-          "minutes",
-          38,
-          1
+          90,
+          2
         ],
         [
-          "goals_scored",
+          "assists",
+          2,
+          6
+        ],
+        [
+          "clean_sheets",
           1,
-          4
+          1
         ],
         [
           "bonus",
           2,
           2
+        ]
+      ],
+      "346": [
+        [
+          "minutes",
+          66,
+          2
+        ],
+        [
+          "goals_scored",
+          1,
+          4
         ]
       ],
       "356": [],
@@ -76795,17 +77435,82 @@
       "385": [
         [
           "minutes",
-          38,
+          90,
+          2
+        ],
+        [
+          "clean_sheets",
+          1,
+          4
+        ]
+      ],
+      "387": [
+        [
+          "minutes",
+          90,
+          2
+        ],
+        [
+          "clean_sheets",
+          1,
+          4
+        ]
+      ],
+      "388": [
+        [
+          "minutes",
+          90,
+          2
+        ],
+        [
+          "clean_sheets",
+          1,
+          4
+        ],
+        [
+          "bonus",
+          2,
+          2
+        ],
+        [
+          "defensive_contribution",
+          10,
+          2
+        ]
+      ],
+      "391": [],
+      "397": [
+        [
+          "minutes",
+          90,
+          2
+        ],
+        [
+          "clean_sheets",
+          1,
           1
         ]
       ],
-      "387": [],
-      "388": [],
-      "391": [],
-      "397": [],
       "398": [],
-      "399": [],
-      "411": [],
+      "399": [
+        [
+          "minutes",
+          63,
+          2
+        ],
+        [
+          "clean_sheets",
+          1,
+          1
+        ]
+      ],
+      "411": [
+        [
+          "minutes",
+          90,
+          2
+        ]
+      ],
       "412": [],
       "418": [],
       "423": [],
@@ -76822,45 +77527,89 @@
       "464": [],
       "469": [],
       "480": [],
-      "481": [],
+      "481": [
+        [
+          "minutes",
+          90,
+          2
+        ],
+        [
+          "clean_sheets",
+          1,
+          1
+        ]
+      ],
       "494": [],
       "496": [
         [
           "minutes",
-          39,
-          1
+          90,
+          2
         ],
         [
           "saves",
-          3,
+          4,
           1
         ]
       ],
       "497": [],
-      "498": [],
+      "498": [
+        [
+          "minutes",
+          11,
+          1
+        ]
+      ],
       "499": [
         [
           "minutes",
-          39,
-          1
+          90,
+          2
+        ],
+        [
+          "yellow_cards",
+          1,
+          -1
         ]
       ],
       "502": [
         [
           "minutes",
-          39,
-          1
+          78,
+          2
         ]
       ],
       "504": [
         [
           "minutes",
-          39,
+          90,
+          2
+        ],
+        [
+          "defensive_contribution",
+          11,
+          2
+        ]
+      ],
+      "515": [
+        [
+          "minutes",
+          17,
+          1
+        ],
+        [
+          "yellow_cards",
+          1,
+          -1
+        ]
+      ],
+      "526": [
+        [
+          "minutes",
+          18,
           1
         ]
       ],
-      "515": [],
-      "526": [],
       "529": [],
       "542": [],
       "552": [],
@@ -76872,13 +77621,13 @@
       "572": [
         [
           "minutes",
-          38,
-          1
+          90,
+          2
         ],
         [
           "goals_conceded",
-          2,
-          -1
+          5,
+          -2
         ]
       ],
       "579": [],
