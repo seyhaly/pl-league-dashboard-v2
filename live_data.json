@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T01:23:10Z",
+  "lastUpdated": "2026-12-30T08:23:04Z",
   "currentGw": 18,
   "eventStatuses": {
     "1": {
@@ -3532,7 +3532,7 @@
       "team": "BHA",
       "team_name": "Brighton",
       "team_id": 5,
-      "event_points": 6,
+      "event_points": 4,
       "now_cost": "4.5",
       "code": 512123,
       "opponent": "TOT",
@@ -12690,7 +12690,7 @@
       "team": "TOT",
       "team_name": "Spurs",
       "team_id": 19,
-      "event_points": 5,
+      "event_points": 6,
       "now_cost": "5.6",
       "code": 511499,
       "opponent": "BHA",
@@ -25584,7 +25584,7 @@
       "511": 0,
       "512": 0,
       "513": 0,
-      "514": 5,
+      "514": 6,
       "515": 0,
       "516": 1,
       "517": 0,
@@ -25684,7 +25684,7 @@
       "611": 0,
       "612": 0,
       "613": 0,
-      "614": 6,
+      "614": 4,
       "615": 0,
       "616": 3,
       "617": 1,
@@ -26256,16 +26256,16 @@
             {
               "value": 3,
               "element": 138
-            },
-            {
-              "value": 2,
-              "element": 614
             }
           ],
           "h": [
             {
               "value": 2,
               "element": 401
+            },
+            {
+              "value": 1,
+              "element": 514
             }
           ]
         },
@@ -26273,11 +26273,11 @@
           "identifier": "bps",
           "a": [
             {
-              "value": 36,
+              "value": 34,
               "element": 138
             },
             {
-              "value": 28,
+              "value": 26,
               "element": 614
             },
             {
@@ -26301,7 +26301,7 @@
               "element": 109
             },
             {
-              "value": 9,
+              "value": 10,
               "element": 115
             },
             {
@@ -26333,7 +26333,7 @@
               "element": 129
             },
             {
-              "value": 3,
+              "value": 1,
               "element": 130
             }
           ],
@@ -26363,12 +26363,12 @@
               "element": 112
             },
             {
-              "value": 11,
-              "element": 502
+              "value": 12,
+              "element": 522
             },
             {
-              "value": 10,
-              "element": 522
+              "value": 11,
+              "element": 502
             },
             {
               "value": 8,
@@ -26388,15 +26388,15 @@
             },
             {
               "value": 3,
+              "element": 519
+            },
+            {
+              "value": 3,
               "element": 526
             },
             {
               "value": 1,
               "element": 601
-            },
-            {
-              "value": -1,
-              "element": 519
             }
           ]
         },
@@ -26404,7 +26404,7 @@
           "identifier": "defensive_contribution",
           "a": [
             {
-              "value": 16,
+              "value": 15,
               "element": 614
             },
             {
@@ -26412,7 +26412,7 @@
               "element": 127
             },
             {
-              "value": 12,
+              "value": 13,
               "element": 113
             },
             {
@@ -26448,21 +26448,21 @@
               "element": 129
             },
             {
-              "value": 2,
-              "element": 130
-            },
-            {
               "value": 1,
               "element": 119
             },
             {
               "value": 1,
               "element": 122
+            },
+            {
+              "value": 1,
+              "element": 130
             }
           ],
           "h": [
             {
-              "value": 13,
+              "value": 14,
               "element": 525
             },
             {
@@ -26478,12 +26478,8 @@
               "element": 503
             },
             {
-              "value": 7,
+              "value": 8,
               "element": 502
-            },
-            {
-              "value": 5,
-              "element": 514
             },
             {
               "value": 5,
@@ -26495,11 +26491,15 @@
             },
             {
               "value": 4,
-              "element": 401
+              "element": 514
             },
             {
               "value": 4,
               "element": 519
+            },
+            {
+              "value": 3,
+              "element": 401
             },
             {
               "value": 3,
