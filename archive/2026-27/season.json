@@ -163,12 +163,6 @@
      "teamName": "The Blue Warriors"
     },
     {
-     "avatar": "PI",
-     "id": 2026160,
-     "name": "Piseth Nhim",
-     "teamName": "DESSTRo"
-    },
-    {
      "avatar": "នរ",
      "id": 2023013,
      "name": "នរ សិង្ហ កន្សៃ",
@@ -179,6 +173,12 @@
      "id": 2024611,
      "name": "Vibol Dang",
      "teamName": "The White Emperor"
+    },
+    {
+     "avatar": "PI",
+     "id": 2026160,
+     "name": "Piseth Nhim",
+     "teamName": "DESSTRo"
     },
     {
      "avatar": "BO",
