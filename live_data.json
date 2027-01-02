@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T20:28:54Z",
+  "lastUpdated": "2027-01-02T01:32:07Z",
   "currentGw": 19,
   "eventStatuses": {
     "1": {
@@ -216,7 +216,7 @@
           "bonus_added": false,
           "date": "2027-01-01",
           "event": 19,
-          "points": "l"
+          "points": "p"
         },
         {
           "bonus_added": false,
@@ -1886,7 +1886,7 @@
       "team_name": "Bournemouth",
       "team_id": 3,
       "event_points": 0,
-      "now_cost": "6.0",
+      "now_cost": "5.9",
       "code": 463981,
       "opponent": "AVL",
       "opponent_short": "AVL",
@@ -2038,7 +2038,7 @@
       "team_name": "Bournemouth",
       "team_id": 3,
       "event_points": 0,
-      "now_cost": "6.6",
+      "now_cost": "6.5",
       "code": 201658,
       "opponent": "AVL",
       "opponent_short": "AVL",
@@ -2247,7 +2247,7 @@
       "team_name": "Bournemouth",
       "team_id": 3,
       "event_points": 0,
-      "now_cost": "6.5",
+      "now_cost": "6.4",
       "code": 444102,
       "opponent": "AVL",
       "opponent_short": "AVL",
@@ -3273,7 +3273,7 @@
       "team_name": "Brighton",
       "team_id": 5,
       "event_points": 0,
-      "now_cost": "5.2",
+      "now_cost": "5.1",
       "code": 509416,
       "opponent": "MUN",
       "opponent_short": "MUN",
@@ -4090,7 +4090,7 @@
       "team_name": "Chelsea",
       "team_id": 6,
       "event_points": 0,
-      "now_cost": "7.8",
+      "now_cost": "7.9",
       "code": 475168,
       "opponent": "NEW",
       "opponent_short": "NEW",
@@ -4660,7 +4660,7 @@
       "team_name": "Coventry City",
       "team_id": 7,
       "event_points": 0,
-      "now_cost": "4.7",
+      "now_cost": "4.6",
       "code": 168144,
       "opponent": "LIV",
       "opponent_short": "LIV",
@@ -5787,8 +5787,8 @@
       "opponent_short": "LEE",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "209": {
       "id": 209,
@@ -5805,9 +5805,9 @@
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 4,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 45,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "226": {
       "id": 226,
@@ -5818,15 +5818,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 2,
       "now_cost": "5.4",
       "code": 111234,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 4,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "227": {
       "id": 227,
@@ -5844,8 +5844,8 @@
       "opponent_short": "LEE",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "228": {
       "id": 228,
@@ -5863,8 +5863,8 @@
       "opponent_short": "LEE",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "229": {
       "id": 229,
@@ -5875,15 +5875,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "6.1",
       "code": 17761,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 4,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "230": {
       "id": 230,
@@ -5900,9 +5900,9 @@
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 4,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 56,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "231": {
       "id": 231,
@@ -5913,15 +5913,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "4.6",
       "code": 106611,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 33,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "232": {
       "id": 232,
@@ -5932,15 +5932,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "4.8",
       "code": 512462,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 4,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "233": {
       "id": 233,
@@ -5957,9 +5957,9 @@
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 4,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "234": {
       "id": 234,
@@ -5977,8 +5977,8 @@
       "opponent_short": "LEE",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "235": {
       "id": 235,
@@ -5996,8 +5996,8 @@
       "opponent_short": "LEE",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "236": {
       "id": 236,
@@ -6008,15 +6008,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 1,
-      "now_cost": "6.6",
+      "event_points": 2,
+      "now_cost": "6.5",
       "code": 215413,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 4,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 77,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "238": {
       "id": 238,
@@ -6027,15 +6027,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "6.5",
       "code": 114283,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 45,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "239": {
       "id": 239,
@@ -6046,15 +6046,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 1,
+      "event_points": 3,
       "now_cost": "6.0",
       "code": 232928,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 4,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "242": {
       "id": 242,
@@ -6065,15 +6065,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.4",
       "code": 550615,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 12,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "243": {
       "id": 243,
@@ -6084,15 +6084,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 1,
+      "event_points": 8,
       "now_cost": "4.7",
       "code": 502697,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 4,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "244": {
       "id": 244,
@@ -6109,9 +6109,9 @@
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 4,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "245": {
       "id": 245,
@@ -6129,8 +6129,8 @@
       "opponent_short": "LEE",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "246": {
       "id": 246,
@@ -6147,9 +6147,9 @@
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 4,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 45,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "247": {
       "id": 247,
@@ -6167,8 +6167,8 @@
       "opponent_short": "LEE",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "248": {
       "id": 248,
@@ -6186,8 +6186,8 @@
       "opponent_short": "LEE",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "249": {
       "id": 249,
@@ -6198,15 +6198,15 @@
       "team": "EVE",
       "team_name": "Everton",
       "team_id": 9,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.6",
       "code": 586309,
       "opponent": "LEE",
       "opponent_short": "LEE",
       "difficulty": 4,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 45,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "649": {
       "id": 649,
@@ -6224,8 +6224,8 @@
       "opponent_short": "LEE",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "654": {
       "id": 654,
@@ -6243,8 +6243,8 @@
       "opponent_short": "LEE",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "676": {
       "id": 676,
@@ -6262,8 +6262,8 @@
       "opponent_short": "LEE",
       "difficulty": 4,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "250": {
       "id": 250,
@@ -6370,7 +6370,7 @@
       "team_name": "Fulham",
       "team_id": 10,
       "event_points": 0,
-      "now_cost": "4.4",
+      "now_cost": "4.3",
       "code": 246301,
       "opponent": "NFO",
       "opponent_short": "NFO",
@@ -7111,7 +7111,7 @@
       "team_name": "Hull City",
       "team_id": 11,
       "event_points": 0,
-      "now_cost": "5.0",
+      "now_cost": "4.9",
       "code": 540324,
       "opponent": "SUN",
       "opponent_short": "SUN",
@@ -8364,15 +8364,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "6.1",
       "code": 153682,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 20,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "326": {
       "id": 326,
@@ -8390,8 +8390,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "327": {
       "id": 327,
@@ -8409,8 +8409,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "329": {
       "id": 329,
@@ -8421,15 +8421,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "4.2",
       "code": 214225,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 7,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "330": {
       "id": 330,
@@ -8440,15 +8440,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 1,
+      "event_points": 4,
       "now_cost": "5.0",
       "code": 226182,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "331": {
       "id": 331,
@@ -8459,15 +8459,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "4.5",
       "code": 243526,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 82,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "332": {
       "id": 332,
@@ -8478,15 +8478,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "4.6",
       "code": 220627,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "333": {
       "id": 333,
@@ -8504,8 +8504,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "334": {
       "id": 334,
@@ -8516,15 +8516,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "5.6",
       "code": 522047,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "335": {
       "id": 335,
@@ -8535,15 +8535,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.9",
       "code": 466525,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 20,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "336": {
       "id": 336,
@@ -8554,15 +8554,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 9,
+      "event_points": 8,
       "now_cost": "5.6",
       "code": 435997,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 69,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "337": {
       "id": 337,
@@ -8580,8 +8580,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "338": {
       "id": 338,
@@ -8592,15 +8592,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "5.3",
       "code": 199598,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "339": {
       "id": 339,
@@ -8611,15 +8611,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 8,
+      "event_points": 10,
       "now_cost": "4.8",
       "code": 180135,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 69,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "341": {
       "id": 341,
@@ -8637,8 +8637,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "342": {
       "id": 342,
@@ -8656,8 +8656,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "343": {
       "id": 343,
@@ -8668,15 +8668,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "4.9",
       "code": 200617,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 7,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "344": {
       "id": 344,
@@ -8694,8 +8694,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "345": {
       "id": 345,
@@ -8712,9 +8712,9 @@
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 82,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "346": {
       "id": 346,
@@ -8725,15 +8725,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 4,
+      "event_points": 12,
       "now_cost": "6.6",
       "code": 177815,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "347": {
       "id": 347,
@@ -8744,15 +8744,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 0,
+      "event_points": 1,
       "now_cost": "5.2",
       "code": 174594,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 1,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "348": {
       "id": 348,
@@ -8770,8 +8770,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "349": {
       "id": 349,
@@ -8789,8 +8789,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "385": {
       "id": 385,
@@ -8801,15 +8801,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "5.3",
       "code": 432720,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "598": {
       "id": 598,
@@ -8820,15 +8820,15 @@
       "team": "LEE",
       "team_name": "Leeds",
       "team_id": 13,
-      "event_points": 1,
+      "event_points": 2,
       "now_cost": "4.6",
       "code": 173774,
       "opponent": "EVE",
       "opponent_short": "EVE",
       "difficulty": 3,
-      "minutes": 27,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "minutes": 90,
+      "match_status": "played",
+      "status_label": "✓ Played"
     },
     "603": {
       "id": 603,
@@ -8846,8 +8846,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "604": {
       "id": 604,
@@ -8865,8 +8865,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "625": {
       "id": 625,
@@ -8884,8 +8884,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "629": {
       "id": 629,
@@ -8903,8 +8903,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "641": {
       "id": 641,
@@ -8922,8 +8922,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "648": {
       "id": 648,
@@ -8941,8 +8941,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "687": {
       "id": 687,
@@ -8960,8 +8960,8 @@
       "opponent_short": "EVE",
       "difficulty": 3,
       "minutes": 0,
-      "match_status": "live",
-      "status_label": "🟢 Live (27')"
+      "match_status": "dnp",
+      "status_label": "✕ DNP (0m)"
     },
     "350": {
       "id": 350,
@@ -9277,7 +9277,7 @@
       "team_name": "Liverpool",
       "team_id": 14,
       "event_points": 0,
-      "now_cost": "8.1",
+      "now_cost": "8.2",
       "code": 494595,
       "opponent": "COV",
       "opponent_short": "COV",
@@ -9733,7 +9733,7 @@
       "team_name": "Man City",
       "team_id": 15,
       "event_points": 0,
-      "now_cost": "5.6",
+      "now_cost": "5.5",
       "code": 440993,
       "opponent": "TOT",
       "opponent_short": "TOT",
@@ -10322,7 +10322,7 @@
       "team_name": "Man City",
       "team_id": 15,
       "event_points": 0,
-      "now_cost": "4.4",
+      "now_cost": "4.3",
       "code": 595480,
       "opponent": "TOT",
       "opponent_short": "TOT",
@@ -11690,7 +11690,7 @@
       "team_name": "Nott'm Forest",
       "team_id": 18,
       "event_points": 0,
-      "now_cost": "5.3",
+      "now_cost": "5.4",
       "code": 463034,
       "opponent": "FUL",
       "opponent_short": "FUL",
@@ -11709,7 +11709,7 @@
       "team_name": "Nott'm Forest",
       "team_id": 18,
       "event_points": 0,
-      "now_cost": "5.2",
+      "now_cost": "5.1",
       "code": 247348,
       "opponent": "FUL",
       "opponent_short": "FUL",
@@ -13609,7 +13609,7 @@
       "team_name": "Sunderland",
       "team_id": 20,
       "event_points": 0,
-      "now_cost": "5.3",
+      "now_cost": "5.2",
       "code": 549940,
       "opponent": "HUL",
       "opponent_short": "HUL",
@@ -26056,30 +26056,30 @@
       "223": 0,
       "224": 0,
       "225": 0,
-      "226": 0,
+      "226": 2,
       "227": 0,
       "228": 0,
-      "229": 0,
+      "229": 1,
       "230": 0,
-      "231": 0,
-      "232": 0,
+      "231": 1,
+      "232": 1,
       "233": 0,
       "234": 0,
       "235": 0,
-      "236": 1,
+      "236": 2,
       "237": 0,
-      "238": 0,
-      "239": 1,
+      "238": 1,
+      "239": 3,
       "240": 0,
       "241": 0,
-      "242": 0,
-      "243": 1,
+      "242": 1,
+      "243": 8,
       "244": 1,
       "245": 0,
       "246": 1,
       "247": 0,
       "248": 0,
-      "249": 0,
+      "249": 1,
       "250": 0,
       "251": 0,
       "252": 0,
@@ -26090,7 +26090,7 @@
       "257": 0,
       "258": 0,
       "259": 0,
-      "260": 0,
+      "260": 1,
       "261": 0,
       "262": 0,
       "263": 0,
@@ -26159,25 +26159,25 @@
       "326": 0,
       "327": 0,
       "328": 0,
-      "329": 0,
-      "330": 1,
-      "331": 1,
-      "332": 1,
+      "329": 1,
+      "330": 4,
+      "331": 2,
+      "332": 2,
       "333": 0,
-      "334": 1,
-      "335": 0,
-      "336": 9,
+      "334": 2,
+      "335": 1,
+      "336": 8,
       "337": 0,
-      "338": 1,
-      "339": 8,
+      "338": 2,
+      "339": 10,
       "340": 0,
       "341": 0,
       "342": 0,
-      "343": 0,
+      "343": 1,
       "344": 0,
       "345": 5,
-      "346": 4,
-      "347": 0,
+      "346": 12,
+      "347": 1,
       "348": 0,
       "349": 0,
       "350": 0,
@@ -26215,7 +26215,7 @@
       "382": 0,
       "383": 0,
       "384": 0,
-      "385": 1,
+      "385": 2,
       "386": 0,
       "387": 0,
       "388": 0,
@@ -26428,7 +26428,7 @@
       "595": 0,
       "596": 0,
       "597": 0,
-      "598": 1,
+      "598": 2,
       "599": 0,
       "600": 0,
       "601": 0,
@@ -26533,20 +26533,25 @@
       "code": 2645380,
       "event": 19,
       "finished": false,
-      "finished_provisional": false,
+      "finished_provisional": true,
       "id": 186,
       "kickoff_time": "2027-01-01T20:00:00Z",
-      "minutes": 27,
+      "minutes": 90,
       "provisional_start_time": false,
       "started": true,
       "team_a": 9,
-      "team_a_score": 0,
+      "team_a_score": 1,
       "team_h": 13,
-      "team_h_score": 2,
+      "team_h_score": 3,
       "stats": [
         {
           "identifier": "goals_scored",
-          "a": [],
+          "a": [
+            {
+              "value": 1,
+              "element": 243
+            }
+          ],
           "h": [
             {
               "value": 1,
@@ -26555,6 +26560,10 @@
             {
               "value": 1,
               "element": 339
+            },
+            {
+              "value": 1,
+              "element": 346
             }
           ]
         },
@@ -26562,6 +26571,10 @@
           "identifier": "assists",
           "a": [],
           "h": [
+            {
+              "value": 1,
+              "element": 330
+            },
             {
               "value": 1,
               "element": 345
@@ -26589,8 +26602,26 @@
         },
         {
           "identifier": "yellow_cards",
-          "a": [],
-          "h": []
+          "a": [
+            {
+              "value": 1,
+              "element": 233
+            },
+            {
+              "value": 1,
+              "element": 239
+            },
+            {
+              "value": 1,
+              "element": 244
+            }
+          ],
+          "h": [
+            {
+              "value": 1,
+              "element": 330
+            }
+          ]
         },
         {
           "identifier": "red_cards",
@@ -26599,24 +26630,35 @@
         },
         {
           "identifier": "saves",
-          "a": [],
-          "h": []
+          "a": [
+            {
+              "value": 3,
+              "element": 226
+            }
+          ],
+          "h": [
+            {
+              "value": 1,
+              "element": 385
+            }
+          ]
         },
         {
           "identifier": "bonus",
-          "a": [],
+          "a": [
+            {
+              "value": 1,
+              "element": 243
+            }
+          ],
           "h": [
             {
               "value": 3,
-              "element": 336
+              "element": 346
             },
             {
               "value": 2,
               "element": 339
-            },
-            {
-              "value": 1,
-              "element": 345
             }
           ]
         },
@@ -26624,94 +26666,130 @@
           "identifier": "bps",
           "a": [
             {
-              "value": 6,
+              "value": 31,
+              "element": 243
+            },
+            {
+              "value": 14,
               "element": 239
             },
             {
-              "value": 3,
-              "element": 209
+              "value": 10,
+              "element": 244
             },
             {
-              "value": 3,
+              "value": 8,
+              "element": 226
+            },
+            {
+              "value": 7,
+              "element": 238
+            },
+            {
+              "value": 6,
+              "element": 231
+            },
+            {
+              "value": 6,
+              "element": 246
+            },
+            {
+              "value": 4,
               "element": 236
             },
             {
               "value": 3,
-              "element": 243
-            },
-            {
-              "value": 3,
-              "element": 244
-            },
-            {
-              "value": 3,
-              "element": 246
-            },
-            {
-              "value": 1,
               "element": 232
             },
             {
-              "value": -3,
-              "element": 230
+              "value": 3,
+              "element": 242
             },
             {
-              "value": -4,
-              "element": 226
+              "value": 2,
+              "element": 209
             },
             {
-              "value": -5,
+              "value": 1,
               "element": 229
             },
             {
-              "value": -5,
+              "value": -1,
+              "element": 249
+            },
+            {
+              "value": -3,
               "element": 233
+            },
+            {
+              "value": -6,
+              "element": 230
             }
           ],
           "h": [
             {
-              "value": 25,
-              "element": 336
-            },
-            {
-              "value": 23,
-              "element": 339
-            },
-            {
-              "value": 15,
-              "element": 345
-            },
-            {
-              "value": 12,
+              "value": 41,
               "element": 346
             },
             {
-              "value": 8,
-              "element": 332
+              "value": 32,
+              "element": 339
             },
             {
-              "value": 6,
-              "element": 338
+              "value": 26,
+              "element": 336
             },
             {
-              "value": 4,
-              "element": 331
+              "value": 24,
+              "element": 345
             },
             {
-              "value": 4,
-              "element": 334
-            },
-            {
-              "value": 3,
+              "value": 20,
               "element": 330
             },
             {
-              "value": 3,
+              "value": 15,
+              "element": 338
+            },
+            {
+              "value": 14,
+              "element": 334
+            },
+            {
+              "value": 12,
+              "element": 598
+            },
+            {
+              "value": 11,
+              "element": 332
+            },
+            {
+              "value": 9,
+              "element": 331
+            },
+            {
+              "value": 9,
+              "element": 335
+            },
+            {
+              "value": 8,
               "element": 385
             },
             {
+              "value": 5,
+              "element": 343
+            },
+            {
               "value": 3,
-              "element": 598
+              "element": 329
+            },
+            {
+              "value": 3,
+              "element": 347
+            },
+            {
+              "value": -1,
+              "element": 260
             }
           ]
         },
@@ -26719,8 +26797,32 @@
           "identifier": "defensive_contribution",
           "a": [
             {
-              "value": 6,
+              "value": 13,
               "element": 239
+            },
+            {
+              "value": 10,
+              "element": 243
+            },
+            {
+              "value": 8,
+              "element": 229
+            },
+            {
+              "value": 8,
+              "element": 232
+            },
+            {
+              "value": 8,
+              "element": 233
+            },
+            {
+              "value": 5,
+              "element": 244
+            },
+            {
+              "value": 4,
+              "element": 246
             },
             {
               "value": 3,
@@ -26728,15 +26830,11 @@
             },
             {
               "value": 3,
-              "element": 232
+              "element": 231
             },
             {
               "value": 2,
-              "element": 233
-            },
-            {
-              "value": 2,
-              "element": 243
+              "element": 236
             },
             {
               "value": 1,
@@ -26744,53 +26842,69 @@
             },
             {
               "value": 1,
-              "element": 229
+              "element": 238
             },
             {
               "value": 1,
-              "element": 246
+              "element": 242
             }
           ],
           "h": [
             {
-              "value": 5,
+              "value": 11,
               "element": 338
             },
             {
-              "value": 3,
-              "element": 339
-            },
-            {
-              "value": 3,
-              "element": 345
-            },
-            {
-              "value": 2,
-              "element": 330
-            },
-            {
-              "value": 2,
-              "element": 331
-            },
-            {
-              "value": 2,
-              "element": 332
-            },
-            {
-              "value": 2,
+              "value": 9,
               "element": 334
             },
             {
-              "value": 2,
+              "value": 8,
+              "element": 330
+            },
+            {
+              "value": 7,
+              "element": 598
+            },
+            {
+              "value": 6,
+              "element": 345
+            },
+            {
+              "value": 5,
+              "element": 331
+            },
+            {
+              "value": 5,
+              "element": 339
+            },
+            {
+              "value": 4,
+              "element": 332
+            },
+            {
+              "value": 4,
               "element": 336
             },
             {
-              "value": 1,
+              "value": 4,
               "element": 346
             },
             {
+              "value": 3,
+              "element": 260
+            },
+            {
+              "value": 2,
+              "element": 335
+            },
+            {
+              "value": 2,
+              "element": 343
+            },
+            {
               "value": 1,
-              "element": 598
+              "element": 347
             }
           ]
         }
@@ -29755,13 +29869,13 @@
         "active_chip": null,
         "entry_history": {
           "event": 19,
-          "points": 0,
-          "total_points": 988,
-          "rank": null,
-          "rank_sort": null,
-          "overall_rank": 4681339,
-          "percentile_rank": null,
-          "overall_rank_percentage": null,
+          "points": 4,
+          "total_points": 992,
+          "rank": 4349140,
+          "rank_sort": 4374527,
+          "overall_rank": 4734826,
+          "percentile_rank": 40,
+          "overall_rank_percentage": "41",
           "bank": 11,
           "value": 1028,
           "event_transfers": 2,
@@ -32524,13 +32638,13 @@
         "active_chip": null,
         "entry_history": {
           "event": 19,
-          "points": 0,
-          "total_points": 1039,
-          "rank": null,
-          "rank_sort": null,
-          "overall_rank": 2961495,
-          "percentile_rank": null,
-          "overall_rank_percentage": null,
+          "points": 2,
+          "total_points": 1041,
+          "rank": 5812490,
+          "rank_sort": 5894960,
+          "overall_rank": 3109749,
+          "percentile_rank": 55,
+          "overall_rank_percentage": "27",
           "bank": 23,
           "value": 1045,
           "event_transfers": 1,
@@ -35246,13 +35360,13 @@
         "active_chip": null,
         "entry_history": {
           "event": 19,
-          "points": 0,
-          "total_points": 1095,
-          "rank": null,
-          "rank_sort": null,
-          "overall_rank": 1371977,
-          "percentile_rank": null,
-          "overall_rank_percentage": null,
+          "points": 26,
+          "total_points": 1121,
+          "rank": 93274,
+          "rank_sort": 96996,
+          "overall_rank": 984483,
+          "percentile_rank": 1,
+          "overall_rank_percentage": "9",
           "bank": 15,
           "value": 1031,
           "event_transfers": 1,
@@ -37983,13 +38097,13 @@
         "active_chip": null,
         "entry_history": {
           "event": 19,
-          "points": 0,
-          "total_points": 971,
-          "rank": null,
-          "rank_sort": null,
-          "overall_rank": 5259107,
-          "percentile_rank": null,
-          "overall_rank_percentage": null,
+          "points": 14,
+          "total_points": 981,
+          "rank": 1654877,
+          "rank_sort": 1707837,
+          "overall_rank": 5101249,
+          "percentile_rank": 15,
+          "overall_rank_percentage": "44",
           "bank": 1,
           "value": 1018,
           "event_transfers": 2,
@@ -40758,13 +40872,13 @@
         "active_chip": null,
         "entry_history": {
           "event": 19,
-          "points": 0,
-          "total_points": 976,
-          "rank": null,
-          "rank_sort": null,
-          "overall_rank": 5082594,
-          "percentile_rank": null,
-          "overall_rank_percentage": null,
+          "points": 4,
+          "total_points": 980,
+          "rank": 4349140,
+          "rank_sort": 4374543,
+          "overall_rank": 5126780,
+          "percentile_rank": 40,
+          "overall_rank_percentage": "45",
           "bank": 15,
           "value": 1038,
           "event_transfers": 2,
@@ -43481,13 +43595,13 @@
         "active_chip": "freehit",
         "entry_history": {
           "event": 19,
-          "points": 0,
-          "total_points": 1074,
-          "rank": null,
-          "rank_sort": null,
-          "overall_rank": 1897883,
-          "percentile_rank": null,
-          "overall_rank_percentage": null,
+          "points": 16,
+          "total_points": 1090,
+          "rank": 356841,
+          "rank_sort": 406435,
+          "overall_rank": 1663885,
+          "percentile_rank": 5,
+          "overall_rank_percentage": "14",
           "bank": 9,
           "value": 1022,
           "event_transfers": 0,
@@ -46183,18 +46297,18 @@
         "active_chip": null,
         "entry_history": {
           "event": 19,
-          "points": 0,
-          "total_points": 727,
-          "rank": null,
-          "rank_sort": null,
-          "overall_rank": 10243019,
-          "percentile_rank": null,
-          "overall_rank_percentage": null,
+          "points": 14,
+          "total_points": 717,
+          "rank": 1920244,
+          "rank_sort": 1920405,
+          "overall_rank": 10339529,
+          "percentile_rank": 20,
+          "overall_rank_percentage": "90",
           "bank": 7,
           "value": 1050,
           "event_transfers": 8,
           "event_transfers_cost": 24,
-          "points_on_bench": 0
+          "points_on_bench": 2
         },
         "automatic_subs": []
       }
@@ -48922,11 +49036,11 @@
           "event": 19,
           "points": 0,
           "total_points": 1048,
-          "rank": null,
-          "rank_sort": null,
-          "overall_rank": 2659821,
-          "percentile_rank": null,
-          "overall_rank_percentage": null,
+          "rank": 11128608,
+          "rank_sort": 11132116,
+          "overall_rank": 2876323,
+          "percentile_rank": 100,
+          "overall_rank_percentage": "25",
           "bank": 5,
           "value": 1022,
           "event_transfers": 2,
@@ -50089,269 +50203,6 @@
         "time": "2026-08-22T06:44:02.281015Z"
       }
     ],
-    "2024611": [
-      {
-        "element_in": 26,
-        "element_in_cost": 76,
-        "element_out": 224,
-        "element_out_cost": 52,
-        "entry": 2024611,
-        "event": 19,
-        "time": "2026-12-31T11:21:03.518239Z"
-      },
-      {
-        "element_in": 159,
-        "element_in_cost": 53,
-        "element_out": 95,
-        "element_out_cost": 64,
-        "entry": 2024611,
-        "event": 19,
-        "time": "2026-12-31T11:21:03.514691Z"
-      },
-      {
-        "element_in": 95,
-        "element_in_cost": 64,
-        "element_out": 156,
-        "element_out_cost": 65,
-        "entry": 2024611,
-        "event": 17,
-        "time": "2026-12-26T10:26:37.970388Z"
-      },
-      {
-        "element_in": 449,
-        "element_in_cost": 52,
-        "element_out": 8,
-        "element_out_cost": 55,
-        "entry": 2024611,
-        "event": 17,
-        "time": "2026-12-26T10:26:37.966458Z"
-      },
-      {
-        "element_in": 156,
-        "element_in_cost": 65,
-        "element_out": 68,
-        "element_out_cost": 66,
-        "entry": 2024611,
-        "event": 16,
-        "time": "2026-12-19T07:01:43.571289Z"
-      },
-      {
-        "element_in": 183,
-        "element_in_cost": 50,
-        "element_out": 154,
-        "element_out_cost": 96,
-        "entry": 2024611,
-        "event": 14,
-        "time": "2026-12-05T08:42:27.081503Z"
-      },
-      {
-        "element_in": 366,
-        "element_in_cost": 79,
-        "element_out": 286,
-        "element_out_cost": 51,
-        "entry": 2024611,
-        "event": 14,
-        "time": "2026-12-05T08:42:27.078158Z"
-      },
-      {
-        "element_in": 529,
-        "element_in_cost": 48,
-        "element_out": 497,
-        "element_out_cost": 39,
-        "entry": 2024611,
-        "event": 12,
-        "time": "2026-11-27T16:38:44.543739Z"
-      },
-      {
-        "element_in": 112,
-        "element_in_cost": 52,
-        "element_out": 391,
-        "element_out_cost": 55,
-        "entry": 2024611,
-        "event": 12,
-        "time": "2026-11-27T16:38:44.520689Z"
-      },
-      {
-        "element_in": 4,
-        "element_in_cost": 80,
-        "element_out": 282,
-        "element_out_cost": 40,
-        "entry": 2024611,
-        "event": 10,
-        "time": "2026-11-06T11:12:23.659016Z"
-      },
-      {
-        "element_in": 79,
-        "element_in_cost": 62,
-        "element_out": 165,
-        "element_out_cost": 76,
-        "entry": 2024611,
-        "event": 9,
-        "time": "2026-10-29T12:21:47.378041Z"
-      },
-      {
-        "element_in": 68,
-        "element_in_cost": 64,
-        "element_out": 12,
-        "element_out_cost": 95,
-        "entry": 2024611,
-        "event": 9,
-        "time": "2026-10-29T12:21:47.374277Z"
-      },
-      {
-        "element_in": 124,
-        "element_in_cost": 60,
-        "element_out": 51,
-        "element_out_cost": 45,
-        "entry": 2024611,
-        "event": 7,
-        "time": "2026-10-15T16:48:55.739292Z"
-      },
-      {
-        "element_in": 453,
-        "element_in_cost": 61,
-        "element_out": 367,
-        "element_out_cost": 71,
-        "entry": 2024611,
-        "event": 7,
-        "time": "2026-10-15T16:48:55.735631Z"
-      },
-      {
-        "element_in": 286,
-        "element_in_cost": 50,
-        "element_out": 454,
-        "element_out_cost": 61,
-        "entry": 2024611,
-        "event": 5,
-        "time": "2026-09-15T07:32:53.332337Z"
-      },
-      {
-        "element_in": 115,
-        "element_in_cost": 47,
-        "element_out": 643,
-        "element_out_cost": 45,
-        "entry": 2024611,
-        "event": 4,
-        "time": "2026-09-05T23:08:11.880419Z"
-      },
-      {
-        "element_in": 224,
-        "element_in_cost": 55,
-        "element_out": 321,
-        "element_out_cost": 45,
-        "entry": 2024611,
-        "event": 4,
-        "time": "2026-09-05T23:03:24.479214Z"
-      },
-      {
-        "element_in": 330,
-        "element_in_cost": 45,
-        "element_out": 259,
-        "element_out_cost": 40,
-        "entry": 2024611,
-        "event": 4,
-        "time": "2026-09-05T23:03:24.479058Z"
-      },
-      {
-        "element_in": 8,
-        "element_in_cost": 57,
-        "element_out": 423,
-        "element_out_cost": 45,
-        "entry": 2024611,
-        "event": 4,
-        "time": "2026-09-05T23:03:24.478886Z"
-      },
-      {
-        "element_in": 51,
-        "element_in_cost": 45,
-        "element_out": 212,
-        "element_out_cost": 45,
-        "entry": 2024611,
-        "event": 4,
-        "time": "2026-09-05T23:03:24.478731Z"
-      },
-      {
-        "element_in": 454,
-        "element_in_cost": 61,
-        "element_out": 368,
-        "element_out_cost": 70,
-        "entry": 2024611,
-        "event": 4,
-        "time": "2026-09-05T23:03:24.478574Z"
-      },
-      {
-        "element_in": 12,
-        "element_in_cost": 95,
-        "element_out": 480,
-        "element_out_cost": 79,
-        "entry": 2024611,
-        "event": 4,
-        "time": "2026-09-05T23:03:24.478410Z"
-      },
-      {
-        "element_in": 154,
-        "element_in_cost": 96,
-        "element_out": 40,
-        "element_out_cost": 75,
-        "entry": 2024611,
-        "event": 4,
-        "time": "2026-09-05T23:03:24.478226Z"
-      },
-      {
-        "element_in": 367,
-        "element_in_cost": 71,
-        "element_out": 399,
-        "element_out_cost": 77,
-        "entry": 2024611,
-        "event": 4,
-        "time": "2026-09-05T23:03:24.478064Z"
-      },
-      {
-        "element_in": 643,
-        "element_in_cost": 45,
-        "element_out": 498,
-        "element_out_cost": 59,
-        "entry": 2024611,
-        "event": 4,
-        "time": "2026-09-05T23:03:24.477872Z"
-      },
-      {
-        "element_in": 391,
-        "element_in_cost": 56,
-        "element_out": 200,
-        "element_out_cost": 60,
-        "entry": 2024611,
-        "event": 4,
-        "time": "2026-09-05T23:03:24.477692Z"
-      },
-      {
-        "element_in": 282,
-        "element_in_cost": 40,
-        "element_out": 387,
-        "element_out_cost": 65,
-        "entry": 2024611,
-        "event": 4,
-        "time": "2026-09-05T23:03:24.477465Z"
-      },
-      {
-        "element_in": 321,
-        "element_in_cost": 45,
-        "element_out": 223,
-        "element_out_cost": 65,
-        "entry": 2024611,
-        "event": 3,
-        "time": "2026-08-29T11:29:00.916051Z"
-      },
-      {
-        "element_in": 399,
-        "element_in_cost": 76,
-        "element_out": 481,
-        "element_out_cost": 64,
-        "entry": 2024611,
-        "event": 3,
-        "time": "2026-08-29T11:29:00.909893Z"
-      }
-    ],
     "2026160": [
       {
         "element_in": 366,
@@ -50631,6 +50482,269 @@
         "entry": 2026160,
         "event": 2,
         "time": "2026-08-28T14:55:45.754628Z"
+      }
+    ],
+    "2024611": [
+      {
+        "element_in": 26,
+        "element_in_cost": 76,
+        "element_out": 224,
+        "element_out_cost": 52,
+        "entry": 2024611,
+        "event": 19,
+        "time": "2026-12-31T11:21:03.518239Z"
+      },
+      {
+        "element_in": 159,
+        "element_in_cost": 53,
+        "element_out": 95,
+        "element_out_cost": 64,
+        "entry": 2024611,
+        "event": 19,
+        "time": "2026-12-31T11:21:03.514691Z"
+      },
+      {
+        "element_in": 95,
+        "element_in_cost": 64,
+        "element_out": 156,
+        "element_out_cost": 65,
+        "entry": 2024611,
+        "event": 17,
+        "time": "2026-12-26T10:26:37.970388Z"
+      },
+      {
+        "element_in": 449,
+        "element_in_cost": 52,
+        "element_out": 8,
+        "element_out_cost": 55,
+        "entry": 2024611,
+        "event": 17,
+        "time": "2026-12-26T10:26:37.966458Z"
+      },
+      {
+        "element_in": 156,
+        "element_in_cost": 65,
+        "element_out": 68,
+        "element_out_cost": 66,
+        "entry": 2024611,
+        "event": 16,
+        "time": "2026-12-19T07:01:43.571289Z"
+      },
+      {
+        "element_in": 183,
+        "element_in_cost": 50,
+        "element_out": 154,
+        "element_out_cost": 96,
+        "entry": 2024611,
+        "event": 14,
+        "time": "2026-12-05T08:42:27.081503Z"
+      },
+      {
+        "element_in": 366,
+        "element_in_cost": 79,
+        "element_out": 286,
+        "element_out_cost": 51,
+        "entry": 2024611,
+        "event": 14,
+        "time": "2026-12-05T08:42:27.078158Z"
+      },
+      {
+        "element_in": 529,
+        "element_in_cost": 48,
+        "element_out": 497,
+        "element_out_cost": 39,
+        "entry": 2024611,
+        "event": 12,
+        "time": "2026-11-27T16:38:44.543739Z"
+      },
+      {
+        "element_in": 112,
+        "element_in_cost": 52,
+        "element_out": 391,
+        "element_out_cost": 55,
+        "entry": 2024611,
+        "event": 12,
+        "time": "2026-11-27T16:38:44.520689Z"
+      },
+      {
+        "element_in": 4,
+        "element_in_cost": 80,
+        "element_out": 282,
+        "element_out_cost": 40,
+        "entry": 2024611,
+        "event": 10,
+        "time": "2026-11-06T11:12:23.659016Z"
+      },
+      {
+        "element_in": 79,
+        "element_in_cost": 62,
+        "element_out": 165,
+        "element_out_cost": 76,
+        "entry": 2024611,
+        "event": 9,
+        "time": "2026-10-29T12:21:47.378041Z"
+      },
+      {
+        "element_in": 68,
+        "element_in_cost": 64,
+        "element_out": 12,
+        "element_out_cost": 95,
+        "entry": 2024611,
+        "event": 9,
+        "time": "2026-10-29T12:21:47.374277Z"
+      },
+      {
+        "element_in": 124,
+        "element_in_cost": 60,
+        "element_out": 51,
+        "element_out_cost": 45,
+        "entry": 2024611,
+        "event": 7,
+        "time": "2026-10-15T16:48:55.739292Z"
+      },
+      {
+        "element_in": 453,
+        "element_in_cost": 61,
+        "element_out": 367,
+        "element_out_cost": 71,
+        "entry": 2024611,
+        "event": 7,
+        "time": "2026-10-15T16:48:55.735631Z"
+      },
+      {
+        "element_in": 286,
+        "element_in_cost": 50,
+        "element_out": 454,
+        "element_out_cost": 61,
+        "entry": 2024611,
+        "event": 5,
+        "time": "2026-09-15T07:32:53.332337Z"
+      },
+      {
+        "element_in": 115,
+        "element_in_cost": 47,
+        "element_out": 643,
+        "element_out_cost": 45,
+        "entry": 2024611,
+        "event": 4,
+        "time": "2026-09-05T23:08:11.880419Z"
+      },
+      {
+        "element_in": 224,
+        "element_in_cost": 55,
+        "element_out": 321,
+        "element_out_cost": 45,
+        "entry": 2024611,
+        "event": 4,
+        "time": "2026-09-05T23:03:24.479214Z"
+      },
+      {
+        "element_in": 330,
+        "element_in_cost": 45,
+        "element_out": 259,
+        "element_out_cost": 40,
+        "entry": 2024611,
+        "event": 4,
+        "time": "2026-09-05T23:03:24.479058Z"
+      },
+      {
+        "element_in": 8,
+        "element_in_cost": 57,
+        "element_out": 423,
+        "element_out_cost": 45,
+        "entry": 2024611,
+        "event": 4,
+        "time": "2026-09-05T23:03:24.478886Z"
+      },
+      {
+        "element_in": 51,
+        "element_in_cost": 45,
+        "element_out": 212,
+        "element_out_cost": 45,
+        "entry": 2024611,
+        "event": 4,
+        "time": "2026-09-05T23:03:24.478731Z"
+      },
+      {
+        "element_in": 454,
+        "element_in_cost": 61,
+        "element_out": 368,
+        "element_out_cost": 70,
+        "entry": 2024611,
+        "event": 4,
+        "time": "2026-09-05T23:03:24.478574Z"
+      },
+      {
+        "element_in": 12,
+        "element_in_cost": 95,
+        "element_out": 480,
+        "element_out_cost": 79,
+        "entry": 2024611,
+        "event": 4,
+        "time": "2026-09-05T23:03:24.478410Z"
+      },
+      {
+        "element_in": 154,
+        "element_in_cost": 96,
+        "element_out": 40,
+        "element_out_cost": 75,
+        "entry": 2024611,
+        "event": 4,
+        "time": "2026-09-05T23:03:24.478226Z"
+      },
+      {
+        "element_in": 367,
+        "element_in_cost": 71,
+        "element_out": 399,
+        "element_out_cost": 77,
+        "entry": 2024611,
+        "event": 4,
+        "time": "2026-09-05T23:03:24.478064Z"
+      },
+      {
+        "element_in": 643,
+        "element_in_cost": 45,
+        "element_out": 498,
+        "element_out_cost": 59,
+        "entry": 2024611,
+        "event": 4,
+        "time": "2026-09-05T23:03:24.477872Z"
+      },
+      {
+        "element_in": 391,
+        "element_in_cost": 56,
+        "element_out": 200,
+        "element_out_cost": 60,
+        "entry": 2024611,
+        "event": 4,
+        "time": "2026-09-05T23:03:24.477692Z"
+      },
+      {
+        "element_in": 282,
+        "element_in_cost": 40,
+        "element_out": 387,
+        "element_out_cost": 65,
+        "entry": 2024611,
+        "event": 4,
+        "time": "2026-09-05T23:03:24.477465Z"
+      },
+      {
+        "element_in": 321,
+        "element_in_cost": 45,
+        "element_out": 223,
+        "element_out_cost": 65,
+        "entry": 2024611,
+        "event": 3,
+        "time": "2026-08-29T11:29:00.916051Z"
+      },
+      {
+        "element_in": 399,
+        "element_in_cost": 76,
+        "element_out": 481,
+        "element_out_cost": 64,
+        "entry": 2024611,
+        "event": 3,
+        "time": "2026-08-29T11:29:00.909893Z"
       }
     ],
     "2026484": [
@@ -52521,16 +52635,16 @@
           "avatar": "នរ"
         },
         {
-          "id": 2024611,
-          "name": "Vibol Dang",
-          "teamName": "The White Emperor",
-          "avatar": "VI"
-        },
-        {
           "id": 2026160,
           "name": "Piseth Nhim",
           "teamName": "DESSTRo",
           "avatar": "PI"
+        },
+        {
+          "id": 2024611,
+          "name": "Vibol Dang",
+          "teamName": "The White Emperor",
+          "avatar": "VI"
         },
         {
           "id": 2026484,
@@ -52547,8 +52661,8 @@
             "2019453": 41,
             "2067578": 66,
             "2023013": 52,
-            "2024611": 54,
             "2026160": 49,
+            "2024611": 54,
             "2026484": 61
           },
           "hits": {
@@ -52556,8 +52670,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
+            "2024611": 0,
             "2026484": 0
           },
           "transfers": {
@@ -52565,8 +52679,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
+            "2024611": 0,
             "2026484": 0
           },
           "benchPoints": {
@@ -52574,8 +52688,8 @@
             "2019453": 11,
             "2067578": 11,
             "2023013": 4,
-            "2024611": 3,
             "2026160": 0,
+            "2024611": 3,
             "2026484": 9
           },
           "captainPoints": {
@@ -52583,8 +52697,8 @@
             "2019453": 4,
             "2067578": 4,
             "2023013": 4,
-            "2024611": 4,
             "2026160": 4,
+            "2024611": 4,
             "2026484": 4
           },
           "chipsUsed": {
@@ -52595,8 +52709,8 @@
             "2019453": 41,
             "2067578": 66,
             "2023013": 52,
-            "2024611": 54,
             "2026160": 49,
+            "2024611": 54,
             "2026484": 61
           }
         },
@@ -52607,8 +52721,8 @@
             "2019453": 87,
             "2067578": 80,
             "2023013": 76,
-            "2024611": 73,
             "2026160": 76,
+            "2024611": 73,
             "2026484": 65
           },
           "hits": {
@@ -52616,8 +52730,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
+            "2024611": 0,
             "2026484": 0
           },
           "transfers": {
@@ -52625,8 +52739,8 @@
             "2019453": 0,
             "2067578": 1,
             "2023013": 1,
-            "2024611": 0,
             "2026160": 1,
+            "2024611": 0,
             "2026484": 0
           },
           "benchPoints": {
@@ -52634,8 +52748,8 @@
             "2019453": 3,
             "2067578": 11,
             "2023013": 6,
-            "2024611": 0,
             "2026160": 15,
+            "2024611": 0,
             "2026484": 2
           },
           "captainPoints": {
@@ -52643,8 +52757,8 @@
             "2019453": 26,
             "2067578": 26,
             "2023013": 26,
-            "2024611": 26,
             "2026160": 18,
+            "2024611": 26,
             "2026484": 18
           },
           "chipsUsed": {
@@ -52655,8 +52769,8 @@
             "2019453": 128,
             "2067578": 146,
             "2023013": 128,
-            "2024611": 127,
             "2026160": 125,
+            "2024611": 127,
             "2026484": 126
           }
         },
@@ -52667,8 +52781,8 @@
             "2019453": 63,
             "2067578": 55,
             "2023013": 74,
-            "2024611": 47,
             "2026160": 58,
+            "2024611": 47,
             "2026484": 44
           },
           "hits": {
@@ -52676,8 +52790,8 @@
             "2019453": 4,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
+            "2024611": 0,
             "2026484": 28
           },
           "transfers": {
@@ -52685,8 +52799,8 @@
             "2019453": 3,
             "2067578": 1,
             "2023013": 1,
-            "2024611": 2,
             "2026160": 1,
+            "2024611": 2,
             "2026484": 8
           },
           "benchPoints": {
@@ -52694,8 +52808,8 @@
             "2019453": 11,
             "2067578": 21,
             "2023013": 4,
-            "2024611": 0,
             "2026160": 5,
+            "2024611": 0,
             "2026484": 0
           },
           "captainPoints": {
@@ -52703,8 +52817,8 @@
             "2019453": 18,
             "2067578": 18,
             "2023013": 18,
-            "2024611": 18,
             "2026160": 18,
+            "2024611": 18,
             "2026484": 6
           },
           "chipsUsed": {
@@ -52715,8 +52829,8 @@
             "2019453": 187,
             "2067578": 201,
             "2023013": 202,
-            "2024611": 174,
             "2026160": 183,
+            "2024611": 174,
             "2026484": 142
           }
         },
@@ -52727,8 +52841,8 @@
             "2019453": 72,
             "2067578": 78,
             "2023013": 59,
-            "2024611": 102,
             "2026160": 60,
+            "2024611": 102,
             "2026484": 74
           },
           "hits": {
@@ -52736,8 +52850,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 4,
+            "2024611": 0,
             "2026484": 36
           },
           "transfers": {
@@ -52745,8 +52859,8 @@
             "2019453": 0,
             "2067578": 1,
             "2023013": 1,
-            "2024611": 0,
             "2026160": 2,
+            "2024611": 0,
             "2026484": 10
           },
           "benchPoints": {
@@ -52754,8 +52868,8 @@
             "2019453": 8,
             "2067578": 18,
             "2023013": 1,
-            "2024611": 4,
             "2026160": 4,
+            "2024611": 4,
             "2026484": 44
           },
           "captainPoints": {
@@ -52763,8 +52877,8 @@
             "2019453": 18,
             "2067578": 24,
             "2023013": 4,
-            "2024611": 18,
             "2026160": 24,
+            "2024611": 18,
             "2026484": 24
           },
           "chipsUsed": {
@@ -52776,8 +52890,8 @@
             "2019453": 259,
             "2067578": 279,
             "2023013": 261,
-            "2024611": 276,
             "2026160": 239,
+            "2024611": 276,
             "2026484": 180
           }
         },
@@ -52788,8 +52902,8 @@
             "2019453": 33,
             "2067578": 34,
             "2023013": 47,
-            "2024611": 35,
             "2026160": 52,
+            "2024611": 35,
             "2026484": 49
           },
           "hits": {
@@ -52797,8 +52911,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 4,
+            "2024611": 0,
             "2026484": 0
           },
           "transfers": {
@@ -52806,8 +52920,8 @@
             "2019453": 2,
             "2067578": 1,
             "2023013": 1,
-            "2024611": 1,
             "2026160": 2,
+            "2024611": 1,
             "2026484": 0
           },
           "benchPoints": {
@@ -52815,8 +52929,8 @@
             "2019453": 7,
             "2067578": 6,
             "2023013": 2,
-            "2024611": 7,
             "2026160": 2,
+            "2024611": 7,
             "2026484": 3
           },
           "captainPoints": {
@@ -52824,8 +52938,8 @@
             "2019453": 12,
             "2067578": 12,
             "2023013": 16,
-            "2024611": 12,
             "2026160": 12,
+            "2024611": 12,
             "2026484": 12
           },
           "chipsUsed": {
@@ -52836,8 +52950,8 @@
             "2019453": 292,
             "2067578": 313,
             "2023013": 308,
-            "2024611": 311,
             "2026160": 287,
+            "2024611": 311,
             "2026484": 229
           }
         },
@@ -52848,8 +52962,8 @@
             "2019453": 69,
             "2067578": 78,
             "2023013": 60,
-            "2024611": 60,
             "2026160": 76,
+            "2024611": 60,
             "2026484": 67
           },
           "hits": {
@@ -52857,8 +52971,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
+            "2024611": 0,
             "2026484": 8
           },
           "transfers": {
@@ -52866,8 +52980,8 @@
             "2019453": 0,
             "2067578": 1,
             "2023013": 1,
-            "2024611": 0,
             "2026160": 1,
+            "2024611": 0,
             "2026484": 3
           },
           "benchPoints": {
@@ -52875,8 +52989,8 @@
             "2019453": 4,
             "2067578": 9,
             "2023013": 0,
-            "2024611": 15,
             "2026160": 4,
+            "2024611": 15,
             "2026484": 17
           },
           "captainPoints": {
@@ -52884,8 +52998,8 @@
             "2019453": 24,
             "2067578": 12,
             "2023013": 0,
-            "2024611": 12,
             "2026160": 12,
+            "2024611": 12,
             "2026484": 12
           },
           "chipsUsed": {},
@@ -52894,8 +53008,8 @@
             "2019453": 361,
             "2067578": 391,
             "2023013": 368,
-            "2024611": 371,
             "2026160": 363,
+            "2024611": 371,
             "2026484": 288
           }
         },
@@ -52906,8 +53020,8 @@
             "2019453": 71,
             "2067578": 73,
             "2023013": 49,
-            "2024611": 47,
             "2026160": 57,
+            "2024611": 47,
             "2026484": 40
           },
           "hits": {
@@ -52915,8 +53029,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
+            "2024611": 0,
             "2026484": 0
           },
           "transfers": {
@@ -52924,8 +53038,8 @@
             "2019453": 0,
             "2067578": 1,
             "2023013": 1,
-            "2024611": 2,
             "2026160": 1,
+            "2024611": 2,
             "2026484": 1
           },
           "benchPoints": {
@@ -52933,8 +53047,8 @@
             "2019453": 5,
             "2067578": 11,
             "2023013": 3,
-            "2024611": 9,
             "2026160": 2,
+            "2024611": 9,
             "2026484": 4
           },
           "captainPoints": {
@@ -52942,8 +53056,8 @@
             "2019453": 26,
             "2067578": 26,
             "2023013": 4,
-            "2024611": 4,
             "2026160": 4,
+            "2024611": 4,
             "2026484": 10
           },
           "chipsUsed": {},
@@ -52952,8 +53066,8 @@
             "2019453": 432,
             "2067578": 464,
             "2023013": 417,
-            "2024611": 418,
             "2026160": 420,
+            "2024611": 418,
             "2026484": 328
           }
         },
@@ -52964,8 +53078,8 @@
             "2019453": 45,
             "2067578": 30,
             "2023013": 51,
-            "2024611": 35,
             "2026160": 51,
+            "2024611": 35,
             "2026484": 23
           },
           "hits": {
@@ -52973,8 +53087,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
+            "2024611": 0,
             "2026484": 76
           },
           "transfers": {
@@ -52982,8 +53096,8 @@
             "2019453": 1,
             "2067578": 1,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 1,
+            "2024611": 0,
             "2026484": 20
           },
           "benchPoints": {
@@ -52991,8 +53105,8 @@
             "2019453": 13,
             "2067578": 10,
             "2023013": 14,
-            "2024611": 1,
             "2026160": 9,
+            "2024611": 1,
             "2026484": 2
           },
           "captainPoints": {
@@ -53000,8 +53114,8 @@
             "2019453": 16,
             "2067578": 16,
             "2023013": 16,
-            "2024611": -2,
             "2026160": 16,
+            "2024611": -2,
             "2026484": 0
           },
           "chipsUsed": {
@@ -53012,8 +53126,8 @@
             "2019453": 477,
             "2067578": 494,
             "2023013": 468,
-            "2024611": 453,
             "2026160": 471,
+            "2024611": 453,
             "2026484": 275
           }
         },
@@ -53024,8 +53138,8 @@
             "2019453": 56,
             "2067578": 49,
             "2023013": 36,
-            "2024611": 47,
             "2026160": 55,
+            "2024611": 47,
             "2026484": 44
           },
           "hits": {
@@ -53033,8 +53147,8 @@
             "2019453": 0,
             "2067578": 4,
             "2023013": 4,
-            "2024611": 0,
             "2026160": 4,
+            "2024611": 0,
             "2026484": 40
           },
           "transfers": {
@@ -53042,8 +53156,8 @@
             "2019453": 3,
             "2067578": 2,
             "2023013": 2,
-            "2024611": 2,
             "2026160": 2,
+            "2024611": 2,
             "2026484": 11
           },
           "benchPoints": {
@@ -53051,8 +53165,8 @@
             "2019453": 14,
             "2067578": 16,
             "2023013": 8,
-            "2024611": 11,
             "2026160": 5,
+            "2024611": 11,
             "2026484": 20
           },
           "captainPoints": {
@@ -53060,8 +53174,8 @@
             "2019453": 4,
             "2067578": 4,
             "2023013": 4,
-            "2024611": 4,
             "2026160": 4,
+            "2024611": 4,
             "2026484": 6
           },
           "chipsUsed": {},
@@ -53070,8 +53184,8 @@
             "2019453": 533,
             "2067578": 539,
             "2023013": 500,
-            "2024611": 500,
             "2026160": 522,
+            "2024611": 500,
             "2026484": 279
           }
         },
@@ -53082,8 +53196,8 @@
             "2019453": 55,
             "2067578": 64,
             "2023013": 57,
-            "2024611": 56,
             "2026160": 61,
+            "2024611": 56,
             "2026484": 61
           },
           "hits": {
@@ -53091,8 +53205,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
+            "2024611": 0,
             "2026484": 60
           },
           "transfers": {
@@ -53100,8 +53214,8 @@
             "2019453": 0,
             "2067578": 1,
             "2023013": 1,
-            "2024611": 1,
             "2026160": 1,
+            "2024611": 1,
             "2026484": 16
           },
           "benchPoints": {
@@ -53109,8 +53223,8 @@
             "2019453": 23,
             "2067578": 13,
             "2023013": 7,
-            "2024611": 12,
             "2026160": 10,
+            "2024611": 12,
             "2026484": 20
           },
           "captainPoints": {
@@ -53118,8 +53232,8 @@
             "2019453": 4,
             "2067578": 4,
             "2023013": 4,
-            "2024611": 4,
             "2026160": 18,
+            "2024611": 4,
             "2026484": 4
           },
           "chipsUsed": {
@@ -53130,8 +53244,8 @@
             "2019453": 588,
             "2067578": 603,
             "2023013": 557,
-            "2024611": 556,
             "2026160": 583,
+            "2024611": 556,
             "2026484": 280
           }
         },
@@ -53142,8 +53256,8 @@
             "2019453": 64,
             "2067578": 42,
             "2023013": 35,
-            "2024611": 30,
             "2026160": 33,
+            "2024611": 30,
             "2026484": 43
           },
           "hits": {
@@ -53151,8 +53265,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
+            "2024611": 0,
             "2026484": 0
           },
           "transfers": {
@@ -53160,8 +53274,8 @@
             "2019453": 0,
             "2067578": 1,
             "2023013": 1,
-            "2024611": 0,
             "2026160": 1,
+            "2024611": 0,
             "2026484": 1
           },
           "benchPoints": {
@@ -53169,8 +53283,8 @@
             "2019453": 0,
             "2067578": 10,
             "2023013": 8,
-            "2024611": 18,
             "2026160": 22,
+            "2024611": 18,
             "2026484": 6
           },
           "captainPoints": {
@@ -53178,8 +53292,8 @@
             "2019453": 4,
             "2067578": 4,
             "2023013": 4,
-            "2024611": 4,
             "2026160": 4,
+            "2024611": 4,
             "2026484": 4
           },
           "chipsUsed": {
@@ -53190,8 +53304,8 @@
             "2019453": 652,
             "2067578": 645,
             "2023013": 592,
-            "2024611": 586,
             "2026160": 616,
+            "2024611": 586,
             "2026484": 323
           }
         },
@@ -53202,8 +53316,8 @@
             "2019453": 52,
             "2067578": 59,
             "2023013": 49,
-            "2024611": 52,
             "2026160": 52,
+            "2024611": 52,
             "2026484": 50
           },
           "hits": {
@@ -53211,8 +53325,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 4,
+            "2024611": 0,
             "2026484": 0
           },
           "transfers": {
@@ -53220,8 +53334,8 @@
             "2019453": 0,
             "2067578": 1,
             "2023013": 0,
-            "2024611": 2,
             "2026160": 2,
+            "2024611": 2,
             "2026484": 1
           },
           "benchPoints": {
@@ -53229,8 +53343,8 @@
             "2019453": 6,
             "2067578": 9,
             "2023013": 6,
-            "2024611": 11,
             "2026160": 7,
+            "2024611": 11,
             "2026484": 4
           },
           "captainPoints": {
@@ -53238,8 +53352,8 @@
             "2019453": 6,
             "2067578": 14,
             "2023013": 4,
-            "2024611": 4,
             "2026160": 4,
+            "2024611": 4,
             "2026484": 4
           },
           "chipsUsed": {
@@ -53250,8 +53364,8 @@
             "2019453": 704,
             "2067578": 704,
             "2023013": 641,
-            "2024611": 638,
             "2026160": 664,
+            "2024611": 638,
             "2026484": 373
           }
         },
@@ -53262,8 +53376,8 @@
             "2019453": 52,
             "2067578": 44,
             "2023013": 43,
-            "2024611": 44,
             "2026160": 45,
+            "2024611": 44,
             "2026484": 33
           },
           "hits": {
@@ -53271,8 +53385,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
+            "2024611": 0,
             "2026484": 0
           },
           "transfers": {
@@ -53280,8 +53394,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 2,
-            "2024611": 0,
             "2026160": 1,
+            "2024611": 0,
             "2026484": 0
           },
           "benchPoints": {
@@ -53289,8 +53403,8 @@
             "2019453": 5,
             "2067578": 27,
             "2023013": 2,
-            "2024611": 2,
             "2026160": 6,
+            "2024611": 2,
             "2026484": 16
           },
           "captainPoints": {
@@ -53298,8 +53412,8 @@
             "2019453": 16,
             "2067578": 16,
             "2023013": 4,
-            "2024611": 4,
             "2026160": 16,
+            "2024611": 4,
             "2026484": 4
           },
           "chipsUsed": {
@@ -53310,8 +53424,8 @@
             "2019453": 756,
             "2067578": 748,
             "2023013": 684,
-            "2024611": 682,
             "2026160": 709,
+            "2024611": 682,
             "2026484": 406
           }
         },
@@ -53322,8 +53436,8 @@
             "2019453": 34,
             "2067578": 43,
             "2023013": 40,
-            "2024611": 48,
             "2026160": 38,
+            "2024611": 48,
             "2026484": 48
           },
           "hits": {
@@ -53331,8 +53445,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
+            "2024611": 0,
             "2026484": 0
           },
           "transfers": {
@@ -53340,8 +53454,8 @@
             "2019453": 2,
             "2067578": 1,
             "2023013": 0,
-            "2024611": 2,
             "2026160": 1,
+            "2024611": 2,
             "2026484": 2
           },
           "benchPoints": {
@@ -53349,8 +53463,8 @@
             "2019453": 13,
             "2067578": 9,
             "2023013": 13,
-            "2024611": 13,
             "2026160": 19,
+            "2024611": 13,
             "2026484": 13
           },
           "captainPoints": {
@@ -53358,8 +53472,8 @@
             "2019453": 12,
             "2067578": 12,
             "2023013": 12,
-            "2024611": 4,
             "2026160": 4,
+            "2024611": 4,
             "2026484": 4
           },
           "chipsUsed": {
@@ -53370,8 +53484,8 @@
             "2019453": 790,
             "2067578": 791,
             "2023013": 724,
-            "2024611": 730,
             "2026160": 747,
+            "2024611": 730,
             "2026484": 454
           }
         },
@@ -53382,8 +53496,8 @@
             "2019453": 59,
             "2067578": 44,
             "2023013": 48,
-            "2024611": 45,
             "2026160": 35,
+            "2024611": 45,
             "2026484": 59
           },
           "hits": {
@@ -53391,8 +53505,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
+            "2024611": 0,
             "2026484": 4
           },
           "transfers": {
@@ -53400,8 +53514,8 @@
             "2019453": 0,
             "2067578": 1,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 1,
+            "2024611": 0,
             "2026484": 2
           },
           "benchPoints": {
@@ -53409,8 +53523,8 @@
             "2019453": 6,
             "2067578": 0,
             "2023013": 16,
-            "2024611": 7,
             "2026160": 15,
+            "2024611": 7,
             "2026484": 5
           },
           "captainPoints": {
@@ -53418,8 +53532,8 @@
             "2019453": 12,
             "2067578": 6,
             "2023013": 4,
-            "2024611": 12,
             "2026160": 12,
+            "2024611": 12,
             "2026484": 6
           },
           "chipsUsed": {},
@@ -53428,8 +53542,8 @@
             "2019453": 849,
             "2067578": 835,
             "2023013": 772,
-            "2024611": 775,
             "2026160": 782,
+            "2024611": 775,
             "2026484": 509
           }
         },
@@ -53440,8 +53554,8 @@
             "2019453": 99,
             "2067578": 98,
             "2023013": 83,
-            "2024611": 90,
             "2026160": 77,
+            "2024611": 90,
             "2026484": 72
           },
           "hits": {
@@ -53449,8 +53563,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
+            "2024611": 0,
             "2026484": 0
           },
           "transfers": {
@@ -53458,8 +53572,8 @@
             "2019453": 4,
             "2067578": 1,
             "2023013": 2,
-            "2024611": 1,
             "2026160": 0,
+            "2024611": 1,
             "2026484": 1
           },
           "benchPoints": {
@@ -53467,8 +53581,8 @@
             "2019453": 17,
             "2067578": 8,
             "2023013": 11,
-            "2024611": 5,
             "2026160": 19,
+            "2024611": 5,
             "2026484": 9
           },
           "captainPoints": {
@@ -53476,8 +53590,8 @@
             "2019453": 26,
             "2067578": 26,
             "2023013": 26,
-            "2024611": 26,
             "2026160": 26,
+            "2024611": 26,
             "2026484": 4
           },
           "chipsUsed": {
@@ -53488,8 +53602,8 @@
             "2019453": 948,
             "2067578": 933,
             "2023013": 855,
-            "2024611": 865,
             "2026160": 859,
+            "2024611": 865,
             "2026484": 581
           }
         },
@@ -53500,8 +53614,8 @@
             "2019453": 57,
             "2067578": 66,
             "2023013": 61,
-            "2024611": 50,
             "2026160": 74,
+            "2024611": 50,
             "2026484": 83
           },
           "hits": {
@@ -53509,8 +53623,8 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
+            "2024611": 0,
             "2026484": 0
           },
           "transfers": {
@@ -53518,8 +53632,8 @@
             "2019453": 0,
             "2067578": 1,
             "2023013": 2,
-            "2024611": 2,
             "2026160": 1,
+            "2024611": 2,
             "2026484": 1
           },
           "benchPoints": {
@@ -53527,8 +53641,8 @@
             "2019453": 13,
             "2067578": 26,
             "2023013": 12,
-            "2024611": 17,
             "2026160": 17,
+            "2024611": 17,
             "2026484": 9
           },
           "captainPoints": {
@@ -53536,8 +53650,8 @@
             "2019453": 24,
             "2067578": 24,
             "2023013": 24,
-            "2024611": 24,
             "2026160": 24,
+            "2024611": 24,
             "2026484": 24
           },
           "chipsUsed": {},
@@ -53546,8 +53660,8 @@
             "2019453": 1005,
             "2067578": 999,
             "2023013": 916,
-            "2024611": 915,
             "2026160": 933,
+            "2024611": 915,
             "2026484": 664
           }
         },
@@ -53558,8 +53672,8 @@
             "2019453": 69,
             "2067578": 44,
             "2023013": 72,
-            "2024611": 61,
             "2026160": 38,
+            "2024611": 61,
             "2026484": 63
           },
           "hits": {
@@ -53567,8 +53681,8 @@
             "2019453": 0,
             "2067578": 4,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
+            "2024611": 0,
             "2026484": 0
           },
           "transfers": {
@@ -53576,8 +53690,8 @@
             "2019453": 1,
             "2067578": 2,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 1,
+            "2024611": 0,
             "2026484": 0
           },
           "benchPoints": {
@@ -53585,8 +53699,8 @@
             "2019453": 20,
             "2067578": 31,
             "2023013": 14,
-            "2024611": 15,
             "2026160": 13,
+            "2024611": 15,
             "2026484": 10
           },
           "captainPoints": {
@@ -53594,8 +53708,8 @@
             "2019453": 4,
             "2067578": 4,
             "2023013": 4,
-            "2024611": 4,
             "2026160": 4,
+            "2024611": 4,
             "2026484": 4
           },
           "chipsUsed": {},
@@ -53604,29 +53718,29 @@
             "2019453": 1074,
             "2067578": 1039,
             "2023013": 988,
-            "2024611": 976,
             "2026160": 971,
+            "2024611": 976,
             "2026484": 727
           }
         },
         {
           "gw": 19,
           "scores": {
-            "2023789": 0,
-            "2019453": 0,
-            "2067578": 0,
-            "2023013": 0,
-            "2024611": 0,
-            "2026160": 0,
-            "2026484": 0
+            "2023789": 26,
+            "2019453": 16,
+            "2067578": 2,
+            "2023013": 4,
+            "2026160": 14,
+            "2024611": 4,
+            "2026484": 14
           },
           "hits": {
             "2023789": 0,
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 4,
+            "2024611": 0,
             "2026484": 24
           },
           "transfers": {
@@ -53634,8 +53748,8 @@
             "2019453": 17,
             "2067578": 1,
             "2023013": 2,
-            "2024611": 2,
             "2026160": 2,
+            "2024611": 2,
             "2026484": 8
           },
           "benchPoints": {
@@ -53643,30 +53757,30 @@
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
-            "2026484": 0
+            "2024611": 0,
+            "2026484": 2
           },
           "captainPoints": {
-            "2023789": 8,
+            "2023789": 24,
             "2019453": 0,
             "2067578": 0,
             "2023013": 0,
-            "2024611": 0,
             "2026160": 0,
+            "2024611": 0,
             "2026484": 0
           },
           "chipsUsed": {
             "2019453": "freehit"
           },
           "seasonTotals": {
-            "2023789": 1095,
-            "2019453": 1074,
-            "2067578": 1039,
-            "2023013": 988,
-            "2024611": 976,
-            "2026160": 971,
-            "2026484": 727
+            "2023789": 1121,
+            "2019453": 1090,
+            "2067578": 1041,
+            "2023013": 992,
+            "2026160": 981,
+            "2024611": 980,
+            "2026484": 717
           }
         },
         {
@@ -54489,7 +54603,7 @@
         {
           "gw": 19,
           "scores": {
-            "2019453": 0,
+            "2019453": 16,
             "145847": 0
           },
           "hits": {
@@ -54512,7 +54626,7 @@
             "2019453": "freehit"
           },
           "seasonTotals": {
-            "2019453": 1074,
+            "2019453": 1090,
             "145847": 1048
           }
         },
@@ -81325,37 +81439,53 @@
       "226": [
         [
           "minutes",
-          27,
-          1
+          90,
+          2
         ],
         [
           "goals_conceded",
-          2,
+          3,
           -1
+        ],
+        [
+          "saves",
+          3,
+          1
         ]
       ],
       "229": [
         [
           "minutes",
-          27,
-          1
+          90,
+          2
         ],
         [
           "goals_conceded",
-          2,
+          3,
           -1
         ]
       ],
-      "231": [],
+      "231": [
+        [
+          "minutes",
+          33,
+          1
+        ]
+      ],
       "233": [
         [
           "minutes",
-          27,
-          1
+          90,
+          2
         ],
         [
           "goals_conceded",
-          2,
+          3,
+          -1
+        ],
+        [
+          "yellow_cards",
+          1,
           -1
         ]
       ],
@@ -81363,14 +81493,31 @@
       "244": [
         [
           "minutes",
-          27,
+          90,
+          2
+        ],
+        [
+          "yellow_cards",
+          1,
+          -1
+        ]
+      ],
+      "249": [
+        [
+          "minutes",
+          45,
           1
         ]
       ],
-      "249": [],
       "250": [],
       "259": [],
-      "260": [],
+      "260": [
+        [
+          "minutes",
+          20,
+          1
+        ]
+      ],
       "272": [],
       "277": [],
       "279": [],
@@ -81389,42 +81536,57 @@
       "330": [
         [
           "minutes",
-          27,
-          1
+          90,
+          2
+        ],
+        [
+          "assists",
+          1,
+          3
+        ],
+        [
+          "yellow_cards",
+          1,
+          -1
         ]
       ],
       "331": [
         [
           "minutes",
-          27,
-          1
+          82,
+          2
         ]
       ],
       "332": [
         [
           "minutes",
-          27,
-          1
+          90,
+          2
         ]
       ],
       "334": [
         [
           "minutes",
-          27,
-          1
+          90,
+          2
         ]
       ],
       "337": [],
       "339": [
         [
           "minutes",
-          27,
-          1
+          69,
+          2
         ],
         [
           "goals_scored",
           1,
           5
+        ],
+        [
+          "clean_sheets",
+          1,
+          1
         ],
         [
           "bonus",
@@ -81435,12 +81597,22 @@
       "346": [
         [
           "minutes",
-          27,
-          1
+          90,
+          2
+        ],
+        [
+          "goals_scored",
+          1,
+          4
         ],
         [
           "assists",
           1,
+          3
+        ],
+        [
+          "bonus",
+          3,
           3
         ]
       ],
@@ -81456,8 +81628,8 @@
       "385": [
         [
           "minutes",
-          27,
-          1
+          90,
+          2
         ]
       ],
       "387": [],
